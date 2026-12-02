@@ -1008,14 +1008,40 @@ svg {
   font-weight: 600;
 }
 
+.job-summary-wrap {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  margin-bottom: 16px;
+}
+
 .job-excerpt {
-  font-size: 0.86rem;
+  font-size: 0.87rem;
+  line-height: 1.65;
   color: var(--text-body);
-  margin: 0 0 14px;
+  margin: 0;
   display: -webkit-box;
-  -webkit-line-clamp: 3;
+  -webkit-line-clamp: 4;
   -webkit-box-orient: vertical;
   overflow: hidden;
+}
+
+.job-card-highlights {
+  margin: 0;
+  padding: 10px 12px 10px 26px;
+  background: #ffffff;
+  border: 1px solid var(--border);
+  border-radius: var(--radius-sm);
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+  font-size: 0.8rem;
+  line-height: 1.45;
+  color: var(--navy);
+}
+
+.job-card-highlights li::marker {
+  color: var(--primary);
 }
 
 .job-tags {
@@ -1526,27 +1552,108 @@ svg {
   background: var(--bg-card);
   border: 1px solid var(--border);
   border-radius: var(--radius-md);
-  padding: 16px;
-  margin-bottom: 16px;
-  font-size: 0.9rem;
+  padding: 18px 20px;
+  margin-bottom: 18px;
+  font-size: 0.91rem;
+  line-height: 1.7;
 }
 
-.detail-reasons {
-  margin: 10px 0 0;
-  padding-left: 18px;
+.detail-summary-card {
+  background: #f5f8ff;
+  border-color: #d6e1fc;
+}
+
+.detail-section-title {
+  font-family: var(--font-display);
+  font-size: 0.96rem;
+  font-weight: 700;
+  color: var(--navy);
+  margin: 0 0 10px;
+}
+
+.detail-subhead {
+  font-size: 0.82rem;
+  font-weight: 700;
+  color: var(--navy);
+  margin: 14px 0 6px;
+}
+
+.detail-lead-p {
+  margin: 0;
+  color: var(--navy);
+  font-size: 0.93rem;
+  line-height: 1.7;
+}
+
+.detail-paragraphs {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.detail-paragraphs p {
+  margin: 0;
   color: var(--text-body);
-  font-size: 0.85rem;
+  line-height: 1.7;
+}
+
+.detail-reasons,
+.detail-bullets {
+  margin: 6px 0 0;
+  padding-left: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 7px;
+  color: var(--text-body);
+  font-size: 0.88rem;
+  line-height: 1.55;
+}
+
+.detail-reasons li::marker,
+.detail-bullets li::marker {
+  color: var(--primary);
+}
+
+.detail-info-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 10px;
+  margin-bottom: 18px;
+}
+
+.detail-info-item {
+  background: #ffffff;
+  border: 1px solid var(--border);
+  border-radius: var(--radius-sm);
+  padding: 10px 14px;
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+}
+
+.detail-info-label {
+  font-size: 0.74rem;
+  font-weight: 600;
+  color: var(--text-muted);
+  text-transform: uppercase;
+  letter-spacing: 0.03em;
+}
+
+.detail-info-item strong {
+  font-size: 0.86rem;
+  color: var(--navy);
+  word-break: break-word;
 }
 
 .pitch-box {
-  background: var(--bg-card);
+  background: #ffffff;
   border: 1px solid var(--border);
   border-radius: var(--radius-sm);
-  padding: 14px;
+  padding: 16px;
   white-space: pre-wrap;
-  font-size: 0.85rem;
+  font-size: 0.86rem;
   color: var(--navy);
-  line-height: 1.55;
+  line-height: 1.65;
   margin: 8px 0 0;
 }
 
@@ -1650,7 +1757,8 @@ svg {
   .toolbar-selects,
   .form-row-2,
   .profile-modal-grid,
-  .breakdown-grid {
+  .breakdown-grid,
+  .detail-info-grid {
     grid-template-columns: 1fr;
   }
 

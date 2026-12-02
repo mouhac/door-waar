@@ -143,6 +143,38 @@ export function sanitizeUrl(url) {
 }
 
 /**
+ * Vérifie qu'une URL pointe bien vers la page précise d'une offre (deep-link)
+ * et NON vers la page d'accueil ou une page catégorie générique d'un portail.
+ */
+export function isDirectOfferUrl(url) {
+  const clean = sanitizeUrl(url);
+  if (!clean || clean.startsWith('mailto:')) return false;
+  try {
+    const parsed = new URL(clean);
+    const p = parsed.pathname.replace(/\/+$/, '').toLowerCase();
+    // Rejeter la racine du site ("") ou les chemins génériques de listing/catégorie
+    if (!p || p === '') return false;
+    const genericPaths = new Set([
+      '/emploi',
+      '/emplois',
+      '/offres',
+      '/offres-d-emploi',
+      '/offres-d-emploi.php',
+      '/recherche-jobs-senegal',
+      '/categorie/offres-demploi',
+      '/jobs',
+      '/remote-jobs',
+      '/sn'
+    ]);
+    if (genericPaths.has(p)) return false;
+    if (/^\/emploi-[a-z-]+$/.test(p)) return false; // page catégorie Expat-Dakar
+    return p.length >= 6;
+  } catch {
+    return false;
+  }
+}
+
+/**
  * Détecte automatiquement les domaines d'une offre à partir de son titre et texte.
  */
 export function detectDomains(title = '', description = '', existingDomains = []) {
@@ -411,30 +443,101 @@ export function scoreJobForProfile(job, profile = DEFAULT_USER_PROFILE, now = ne
 }
 
 /**
- * Génère un résumé intelligent en français + angle d'attaque candidature.
+ * Génère un résumé intelligent, aéré et informatif en français.
  */
 export function buildSmartSummary(job, analysis) {
-  if (job.aiSummary && job.aiSummary.length > 30) {
-    return job.aiSummary;
+  const cleanDesc = String(job.description || '')
+    .replace(/\r\n/g, '\n')
+    .replace(/[ \t]+/g, ' ')
+    .replace(/\n{3,}/g, '\n\n')
+    .trim();
+
+  if (job.aiSummary && job.aiSummary.length > 55 && !/Consultez (la fiche|l'annonce) officielle/i.test(job.aiSummary)) {
+    return job.aiSummary.trim();
   }
-  const cleanDesc = String(job.description || '').replace(/\s+/g, ' ').trim();
-  const sentences = cleanDesc
+
+  // Extraire les 2 à 3 premières phrases riches de sens (sans couper trop court)
+  const flat = cleanDesc.replace(/\n+/g, ' ').replace(/•\s*/g, '').replace(/\s+/g, ' ').trim();
+  const sentences = flat
     .split(/(?<=[.!?])\s+/)
-    .filter((s) => s.length > 25);
+    .map((s) => s.trim())
+    .filter((s) => s.length >= 28 && !/^détails du produit/i.test(s));
 
-  const lead = sentences.slice(0, 2).join(' ');
-  if (lead.length >= 60 && lead.length <= 260) {
-    return lead;
+  const picked = [];
+  let len = 0;
+  for (const s of sentences) {
+    if (picked.length >= 3 || len + s.length > 320) break;
+    picked.push(s);
+    len += s.length;
   }
 
-  const topSkills = (analysis.skills || []).slice(0, 4).join(', ');
-  const modeLabel = job.workMode === 'remote'
-    ? 'en télétravail'
-    : job.workMode === 'hybrid'
-      ? 'en mode hybride'
-      : `basé à ${job.location || 'Dakar'}`;
+  if (picked.length > 0 && len >= 75) {
+    return picked.join(' ');
+  }
 
-  return `${job.company || 'Cette structure'} recherche un profil ${job.title} (${modeLabel}). Compétences clés détectées : ${topSkills || 'polyvalence digitale et maîtrise des outils numériques'}.`;
+  const topSkills = (analysis.skills || []).slice(0, 5).join(', ');
+  const modeLabel = job.workMode === 'remote'
+    ? 'en 100% télétravail'
+    : job.workMode === 'hybrid'
+      ? 'en format hybride'
+      : `basé à ${job.location || 'Dakar, Sénégal'}`;
+  const eduHint = analysis.education?.certificationsAccepted
+    ? 'Profil orienté compétences pratiques et certifications bienvenu.'
+    : `Niveau annoncé : ${analysis.education?.label || 'à vérifier sur la fiche'}.`;
+
+  return `${job.company || 'Cette structure'} recrute un(e) ${job.title} (${modeLabel}, ${job.contractType || 'CDI / CDD'}). Compétences clés repérées : ${topSkills || 'polyvalence digitale et outils numériques'}. ${eduHint}`;
+}
+
+/**
+ * Découpe une description brute en paragraphes aérés et points clés lisibles
+ * pour éviter les blocs de texte compressés dans la modale détail.
+ */
+export function formatStructuredDescription(rawText = '') {
+  let text = String(rawText || '')
+    .replace(/\r\n/g, '\n')
+    .replace(/\u00A0/g, ' ')
+    .trim();
+
+  if (!text) return { paragraphs: [], bullets: [] };
+
+  // Insérer des sauts de ligne propres devant les rubriques fréquentes d'annonces francophones
+  text = text.replace(
+    /\s+(?=(?:Missions principales|Missions|Vos missions|Responsabilités|Profil recherché|Profil|Compétences requises|Compétences|Qualifications|Conditions|Avantages|Pour postuler|Candidature|Lieu|Contrat)\s*:)/gi,
+    '\n\n'
+  );
+
+  // Transformer les tirets ou puces en sauts de ligne lisibles
+  text = text.replace(/\s+[•▪●]\s+/g, '\n• ');
+  text = text.replace(/\s+-\s+(?=[A-ZÉÈÊÀÂÎÔÙ])/g, '\n• ');
+
+  const lines = text
+    .split(/\n+/)
+    .map((l) => l.trim())
+    .filter((l) => l.length > 2);
+
+  const paragraphs = [];
+  const bullets = [];
+
+  for (const line of lines) {
+    if (/^[•\-–*]/.test(line)) {
+      const cleaned = line.replace(/^[•\-–*]\s*/, '').trim();
+      if (cleaned.length > 4) bullets.push(cleaned);
+    } else if (line.length > 290) {
+      // Découper les très longs paragraphes par groupes de 2 phrases pour aérer la lecture
+      const sents = line.split(/(?<=[.!?])\s+/).filter(Boolean);
+      for (let i = 0; i < sents.length; i += 2) {
+        const chunk = sents.slice(i, i + 2).join(' ').trim();
+        if (chunk) paragraphs.push(chunk);
+      }
+    } else {
+      paragraphs.push(line);
+    }
+  }
+
+  return {
+    paragraphs: paragraphs.slice(0, 8),
+    bullets: bullets.slice(0, 10)
+  };
 }
 
 /**

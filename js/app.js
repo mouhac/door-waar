@@ -4,7 +4,9 @@ import {
   filterAndRankJobs,
   generateApplicationPitch,
   analyzeRawJobPost,
-  sanitizeUrl
+  sanitizeUrl,
+  isDirectOfferUrl,
+  formatStructuredDescription
 } from './scoring.js';
 import { buildSocialRadarChannels } from './social-radar.js';
 import { iconSvg } from './icons.js';
@@ -313,14 +315,15 @@ function renderJobs() {
 }
 
 function renderJobCard(job, index) {
-  const { score, skills, education, ageDays } = job._analysis;
+  const { score, skills, education, ageDays, reasons } = job._analysis;
   const tracked = state.tracker[job.id] || {};
   const safeUrl = sanitizeUrl(job.url);
+  const directOfferUrl = isDirectOfferUrl(safeUrl) ? safeUrl : '';
   const mailtoHref = job.applyEmail
     ? `mailto:${encodeURIComponent(job.applyEmail)}?subject=${encodeURIComponent(`Candidature — ${job.title}`)}`
     : '';
-  const applyHref = mailtoHref || safeUrl;
-  const applyLabel = mailtoHref ? 'Email' : 'Postuler';
+  const applyHref = directOfferUrl || mailtoHref || safeUrl;
+  const applyLabel = directOfferUrl ? 'Postuler' : mailtoHref ? 'Email' : 'Voir';
 
   const matchClass = score >= 84 ? 'match-top' : score >= 72 ? 'match-high' : 'match-good';
   const isStrictMaster = education.level === 'master' && !education.certificationsAccepted;
@@ -388,11 +391,18 @@ function renderJobCard(job, index) {
         </span>
       </div>
 
-      <p class="job-excerpt">${escapeHtml(job._summary)}</p>
+      <div class="job-summary-wrap">
+        <p class="job-excerpt">${escapeHtml(job._summary)}</p>
+        ${reasons.length > 0 ? `
+          <ul class="job-card-highlights">
+            ${reasons.slice(0, 2).map((r) => `<li>${escapeHtml(r)}</li>`).join('')}
+          </ul>
+        ` : ''}
+      </div>
 
       ${skills.length > 0 ? `
         <div class="job-tags">
-          ${skills.slice(0, 3).map((sk) => `<span class="job-tag">${escapeHtml(sk)}</span>`).join('')}
+          ${skills.slice(0, 4).map((sk) => `<span class="job-tag">${escapeHtml(sk)}</span>`).join('')}
         </div>
       ` : ''}
 
@@ -427,7 +437,7 @@ function renderJobCard(job, index) {
             <a
               class="btn btn-soft btn-card"
               href="${escapeHtml(applyHref)}"
-              ${mailtoHref ? '' : 'target="_blank" rel="noopener noreferrer"'}
+              ${applyHref.startsWith('mailto:') ? '' : 'target="_blank" rel="noopener noreferrer"'}
             >
               <span>${applyLabel}</span>
             </a>
@@ -449,6 +459,12 @@ function openJobDetailModal(jobId) {
   const tracked = state.tracker[job.id] || {};
   const pitch = generateApplicationPitch(job, job._analysis, state.profile);
   const safeUrl = sanitizeUrl(job.url);
+  const structured = formatStructuredDescription(job.description || job._summary);
+  const modeLabel = job.workMode === 'remote'
+    ? '100% Télétravail'
+    : job.workMode === 'hybrid'
+      ? 'Hybride'
+      : 'Sur site';
 
   const body = document.getElementById('modal-detail-body');
   body.innerHTML = `
@@ -471,30 +487,69 @@ function openJobDetailModal(jobId) {
       ${renderBar('Polyvalence et modalité', breakdown.versatilityAndMode, 12)}
     </div>
 
-    <div class="detail-section">
-      <strong>Détails de l'offre</strong>
-      <p style="margin: 8px 0 0;">${escapeHtml(job.description || job._summary)}</p>
+    <div class="detail-section detail-summary-card">
+      <h3 class="detail-section-title">Résumé clair de l'opportunité</h3>
+      <p class="detail-lead-p">${escapeHtml(job._summary)}</p>
       ${reasons.length ? `
+        <div class="detail-subhead">Pourquoi cette offre vous correspond</div>
         <ul class="detail-reasons">
           ${reasons.map((r) => `<li>${escapeHtml(r)}</li>`).join('')}
         </ul>
       ` : ''}
-      <div style="margin-top: 12px; font-size: 0.84rem; color: var(--navy);">
-        <div><strong>Accès diplôme :</strong> ${escapeHtml(education.label)}</div>
-        ${job.applyEmail ? `<div><strong>Email direct :</strong> <code>${escapeHtml(job.applyEmail)}</code></div>` : ''}
-        ${job.applyPhone ? `<div><strong>Téléphone / WhatsApp :</strong> <code>${escapeHtml(job.applyPhone)}</code></div>` : ''}
-        ${job.deadline ? `<div><strong>Date limite :</strong> ${escapeHtml(job.deadline)}</div>` : ''}
+    </div>
+
+    <div class="detail-section">
+      <h3 class="detail-section-title">Description et informations clés</h3>
+      <div class="detail-paragraphs">
+        ${structured.paragraphs.map((p) => `<p>${escapeHtml(p)}</p>`).join('')}
       </div>
+      ${structured.bullets.length ? `
+        <div class="detail-subhead">Points et missions relevés</div>
+        <ul class="detail-bullets">
+          ${structured.bullets.map((b) => `<li>${escapeHtml(b)}</li>`).join('')}
+        </ul>
+      ` : ''}
+    </div>
+
+    <div class="detail-info-grid">
+      <div class="detail-info-item">
+        <span class="detail-info-label">Contrat &amp; Modalité</span>
+        <strong>${escapeHtml(job.contractType || 'CDI / CDD')} • ${escapeHtml(modeLabel)}</strong>
+      </div>
+      <div class="detail-info-item">
+        <span class="detail-info-label">Accès diplôme / certifications</span>
+        <strong>${escapeHtml(education.label)}</strong>
+      </div>
+      <div class="detail-info-item">
+        <span class="detail-info-label">Localisation</span>
+        <strong>${escapeHtml(job.location || 'Dakar, Sénégal')}</strong>
+      </div>
+      <div class="detail-info-item">
+        <span class="detail-info-label">Date limite / Source</span>
+        <strong>${escapeHtml(job.deadline || 'En cours')} (${escapeHtml(job.source)})</strong>
+      </div>
+      ${job.applyEmail ? `
+        <div class="detail-info-item">
+          <span class="detail-info-label">Email direct</span>
+          <strong><code>${escapeHtml(job.applyEmail)}</code></strong>
+        </div>
+      ` : ''}
+      ${job.applyPhone ? `
+        <div class="detail-info-item">
+          <span class="detail-info-label">Téléphone / WhatsApp</span>
+          <strong><code>${escapeHtml(job.applyPhone)}</code></strong>
+        </div>
+      ` : ''}
     </div>
 
     ${skills.length ? `
-      <div class="job-tags" style="margin-bottom: 16px;">
+      <div class="job-tags" style="margin-bottom: 18px;">
         ${skills.map((s) => `<span class="job-tag">${escapeHtml(s)}</span>`).join('')}
       </div>
     ` : ''}
 
-    <div>
-      <strong style="color: var(--navy); font-size: 0.92rem;">Message de candidature prêt à envoyer (Email / LinkedIn / WhatsApp)</strong>
+    <div class="detail-section">
+      <h3 class="detail-section-title">Message de candidature prêt à envoyer (Email / LinkedIn / WhatsApp)</h3>
       <div id="pitch-content" class="pitch-box">${escapeHtml(pitch)}</div>
     </div>
 

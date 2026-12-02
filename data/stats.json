@@ -1,8 +1,9 @@
 {
   "platform": "Door Waar",
-  "updatedAt": "2026-12-02T22:27:19.045Z",
-  "totalJobs": 85,
-  "liveFetchedCount": 63,
+  "updatedAt": "2026-12-02T22:58:19.816Z",
+  "totalJobs": 105,
+  "liveFetchedCount": 101,
+  "allDirectLinks": true,
   "prioritySites": [
     "https://senjob.com/",
     "https://www.expat-dakar.com/emploi",
@@ -14,36 +15,36 @@
       "name": "Senjob",
       "tier": 1,
       "status": "ok",
-      "count": 16,
-      "liveCount": 12
+      "count": 20,
+      "liveCount": 18
     },
     {
       "name": "Expat-Dakar",
       "tier": 1,
       "status": "ok",
-      "count": 13,
-      "liveCount": 10
+      "count": 16,
+      "liveCount": 16
     },
     {
       "name": "CoinAfrique",
       "tier": 1,
       "status": "ok",
-      "count": 10,
-      "liveCount": 10
+      "count": 14,
+      "liveCount": 14
     },
     {
       "name": "Concoursn",
       "tier": 2,
       "status": "ok",
-      "count": 12,
-      "liveCount": 9
+      "count": 31,
+      "liveCount": 31
     },
     {
-      "name": "Remotive",
+      "name": "Arbeitnow",
       "tier": 2,
       "status": "ok",
       "count": 8,
-      "liveCount": 8
+      "liveCount": 6
     },
     {
       "name": "Jobicy",
@@ -53,46 +54,11 @@
       "liveCount": 8
     },
     {
-      "name": "Arbeitnow",
+      "name": "Remotive",
       "tier": 2,
       "status": "ok",
-      "count": 6,
-      "liveCount": 6
-    },
-    {
-      "name": "EmploiDakar",
-      "tier": 2,
-      "status": "fallback",
-      "count": 4,
-      "liveCount": 0
-    },
-    {
-      "name": "OpportunitesAuSenegal",
-      "tier": 2,
-      "status": "fallback",
-      "count": 3,
-      "liveCount": 0
-    },
-    {
-      "name": "Emploi.sn",
-      "tier": 2,
-      "status": "cached",
-      "count": 2,
-      "liveCount": 0
-    },
-    {
-      "name": "Remote International",
-      "tier": 2,
-      "status": "cached",
-      "count": 2,
-      "liveCount": 0
-    },
-    {
-      "name": "Samataf",
-      "tier": 2,
-      "status": "cached",
-      "count": 1,
-      "liveCount": 0
+      "count": 8,
+      "liveCount": 8
     }
   ]
 }

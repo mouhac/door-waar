@@ -6,6 +6,8 @@ import {
   filterAndRankJobs,
   analyzeRawJobPost,
   sanitizeUrl,
+  isDirectOfferUrl,
+  formatStructuredDescription,
   generateApplicationPitch
 } from '../js/scoring.js';
 
@@ -89,4 +91,23 @@ test('Génère un pitch de candidature personnalisé cohérent', () => {
   const pitch = generateApplicationPitch(job, analysis, DEFAULT_USER_PROFILE);
   assert.match(pitch, /Agence Digital Dakar/);
   assert.match(pitch, /Développeur Automatisation IA & WordPress/);
+});
+
+test('Rejette les pages d accueil génériques et accepte uniquement les vrais liens directs d offre', () => {
+  assert.equal(isDirectOfferUrl('https://senjob.com/'), false);
+  assert.equal(isDirectOfferUrl('https://www.expat-dakar.com/emploi'), false);
+  assert.equal(isDirectOfferUrl('https://www.expat-dakar.com/emploi-informatique'), false);
+  assert.equal(isDirectOfferUrl('https://www.emploidakar.com/'), false);
+  assert.equal(isDirectOfferUrl('https://sn.coinafrique.com/categorie/offres-demploi'), false);
+
+  assert.equal(isDirectOfferUrl('https://senjob.com/jobseekers/expert-informatique-web-designer_e_165097.html'), true);
+  assert.equal(isDirectOfferUrl('https://www.expat-dakar.com/annonce/offre-demploi-webmaster-6874061'), true);
+  assert.equal(isDirectOfferUrl('https://sn.coinafrique.com/annonce/offres-demploi/community-manager-5947984'), true);
+});
+
+test('Structure une description brute en paragraphes aérés et puces lisibles', () => {
+  const raw = 'Entreprise basée à Dakar recrute un profil polyvalent. Missions : - Gérer les réseaux sociaux - Créer des sites WordPress. Profil : Bac+2 ou certifications pratiques.';
+  const res = formatStructuredDescription(raw);
+  assert.ok(res.paragraphs.length >= 2);
+  assert.ok(res.bullets.length >= 2);
 });
