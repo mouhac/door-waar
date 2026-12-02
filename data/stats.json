@@ -1,0 +1,98 @@
+{
+  "platform": "Door Waar",
+  "updatedAt": "2026-12-02T22:27:19.045Z",
+  "totalJobs": 85,
+  "liveFetchedCount": 63,
+  "prioritySites": [
+    "https://senjob.com/",
+    "https://www.expat-dakar.com/emploi",
+    "https://www.emploisenegal.com/",
+    "https://sn.coinafrique.com/categorie/offres-demploi"
+  ],
+  "sources": [
+    {
+      "name": "Senjob",
+      "tier": 1,
+      "status": "ok",
+      "count": 16,
+      "liveCount": 12
+    },
+    {
+      "name": "Expat-Dakar",
+      "tier": 1,
+      "status": "ok",
+      "count": 13,
+      "liveCount": 10
+    },
+    {
+      "name": "CoinAfrique",
+      "tier": 1,
+      "status": "ok",
+      "count": 10,
+      "liveCount": 10
+    },
+    {
+      "name": "Concoursn",
+      "tier": 2,
+      "status": "ok",
+      "count": 12,
+      "liveCount": 9
+    },
+    {
+      "name": "Remotive",
+      "tier": 2,
+      "status": "ok",
+      "count": 8,
+      "liveCount": 8
+    },
+    {
+      "name": "Jobicy",
+      "tier": 2,
+      "status": "ok",
+      "count": 8,
+      "liveCount": 8
+    },
+    {
+      "name": "Arbeitnow",
+      "tier": 2,
+      "status": "ok",
+      "count": 6,
+      "liveCount": 6
+    },
+    {
+      "name": "EmploiDakar",
+      "tier": 2,
+      "status": "fallback",
+      "count": 4,
+      "liveCount": 0
+    },
+    {
+      "name": "OpportunitesAuSenegal",
+      "tier": 2,
+      "status": "fallback",
+      "count": 3,
+      "liveCount": 0
+    },
+    {
+      "name": "Emploi.sn",
+      "tier": 2,
+      "status": "cached",
+      "count": 2,
+      "liveCount": 0
+    },
+    {
+      "name": "Remote International",
+      "tier": 2,
+      "status": "cached",
+      "count": 2,
+      "liveCount": 0
+    },
+    {
+      "name": "Samataf",
+      "tier": 2,
+      "status": "cached",
+      "count": 1,
+      "liveCount": 0
+    }
+  ]
+}

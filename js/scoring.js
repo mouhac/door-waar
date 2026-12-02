@@ -1,0 +1,622 @@
+/**
+ * Door Waar — Moteur d'analyse NLP, de scoring par priorité et de filtrage
+ * Partagé entre l'application Web (frontend) et le bot d'agrégation (Node.js).
+ * Zéro dépendance externe, 100% déterministe avec enrichissement IA optionnel.
+ */
+
+export const DOMAIN_CATALOG = [
+  {
+    id: 'community-social',
+    label: 'Community & Social Media',
+    shortLabel: 'Social Media',
+    icon: 'megaphone',
+    color: '#3C65F5',
+    keywords: [
+      'community manager', 'social media', 'réseaux sociaux', 'reseaux sociaux',
+      'tiktok', 'instagram', 'facebook', 'meta ads', 'publicité', 'publicite',
+      'calendrier éditorial', 'calendrier editorial', 'créateur de contenu',
+      'createur de contenu', 'animation communauté', 'communication digitale',
+      'marketing digital', 'ads', 'live', 'influence'
+    ]
+  },
+  {
+    id: 'wordpress-web',
+    label: 'WordPress & Sites Web',
+    shortLabel: 'WordPress',
+    icon: 'globe',
+    color: '#3C65F5',
+    keywords: [
+      'wordpress', 'woocommerce', 'elementor', 'webmaster', 'site web',
+      'site internet', 'cms', 'seo', 'référencement', 'referencement',
+      'landing page', 'tunnel de vente', 'e-commerce', 'ecommerce', 'vitrine'
+    ]
+  },
+  {
+    id: 'ia-automatisation',
+    label: 'IA & Automatisation',
+    shortLabel: 'IA & Auto',
+    icon: 'cpu',
+    color: '#3C65F5',
+    keywords: [
+      'intelligence artificielle', 'ia', 'ai', 'llm', 'chatgpt', 'rag',
+      'automatisation', 'automation', 'n8n', 'make', 'zapier', 'no-code',
+      'nocode', 'agent ia', 'chatbot', 'assistant conversationnel', 'prompt',
+      'machine learning', 'deep learning', 'nlp', 'ia générative', 'generative ai'
+    ]
+  },
+  {
+    id: 'video-motion',
+    label: 'Montage Vidéo & Motion',
+    shortLabel: 'Vidéo & Motion',
+    icon: 'film-strip',
+    color: '#3C65F5',
+    keywords: [
+      'montage vidéo', 'montage video', 'monteur vidéo', 'monteur video',
+      'motion design', 'motion designer', 'after effects', 'premiere pro',
+      'capcut', 'reels', 'shorts', 'vidéo', 'video', 'audiovisuel',
+      'graphiste', 'designer digital', 'canva', 'adobe', 'tournage'
+    ]
+  },
+  {
+    id: 'dev-apps',
+    label: 'Développement Apps & Web',
+    shortLabel: 'Dev Apps',
+    icon: 'code',
+    color: '#3C65F5',
+    keywords: [
+      'développeur', 'developpeur', 'developer', 'application', 'app mobile',
+      'full stack', 'fullstack', 'frontend', 'backend', 'javascript', 'react',
+      'flutter', 'node', 'python', 'php', 'laravel', 'api', 'html', 'css',
+      'informatique', 'software', 'technicien informatique'
+    ]
+  },
+  {
+    id: 'data-bi',
+    label: 'Data, Excel & Power BI',
+    shortLabel: 'Data & BI',
+    icon: 'chart-bar',
+    color: '#3C65F5',
+    keywords: [
+      'power bi', 'powerbi', 'excel', 'data scientist', 'data analyst',
+      'données', 'donnees', 'reporting', 'tableau de bord', 'tableaux de bord',
+      'kpi', 'bi', 'business intelligence', 'sql', 'power platform', 'statistique',
+      'contrôle de gestion', 'base de données'
+    ]
+  },
+  {
+    id: 'polyvalent-digital',
+    label: 'Polyvalent, PME & Écoles',
+    shortLabel: 'Polyvalent',
+    icon: 'briefcase',
+    color: '#3C65F5',
+    keywords: [
+      'polyvalent', 'polyvalente', 'assistant digital', 'chargé de communication',
+      'charge de communication', 'école', 'ecole', 'institut', 'formation',
+      'appui aux programmes', 'pme', 'startup', 'agence', 'couteau suisse',
+      'digital', 'multimédia', 'multimedia', 'communication'
+    ]
+  }
+];
+
+export const DEFAULT_USER_PROFILE = {
+  name: 'Profil Polyvalent Tech & Digital (Bac–Licence + Certifications)',
+  selectedDomains: [
+    'community-social',
+    'wordpress-web',
+    'ia-automatisation',
+    'video-motion',
+    'dev-apps',
+    'data-bi',
+    'polyvalent-digital'
+  ],
+  customSkills: [
+    'IA', 'Automatisation', 'WordPress', 'After Effects', 'Montage vidéo',
+    'Community Manager', 'Power BI', 'Excel', 'Publicité', 'Applications'
+  ],
+  educationMode: 'bac-licence-certifs', // 'sans-diplome' | 'bac-licence-certifs' | 'master' | 'all'
+  prioritizeCertifications: true,
+  prioritizePolyvalence: true,
+  preferredLocations: ['dakar', 'senegal', 'remote', 'international']
+};
+
+/**
+ * Normalise un texte (minuscules + suppression des accents pour matching robuste).
+ */
+export function normalizeText(str = '') {
+  return String(str)
+    .toLowerCase()
+    .normalize('NFD')
+    .replace(/[\u0300-\u036f]/g, '')
+    .replace(/\s+/g, ' ')
+    .trim();
+}
+
+/**
+ * Sécurise une URL externe pour éviter toute injection javascript: ou data:.
+ */
+export function sanitizeUrl(url) {
+  if (!url || typeof url !== 'string') return '';
+  const trimmed = url.trim();
+  if (/^https?:\/\//i.test(trimmed)) return trimmed;
+  if (/^mailto:[^\s@]+@[^\s@]+\.[^\s@]+$/i.test(trimmed)) return trimmed;
+  return '';
+}
+
+/**
+ * Détecte automatiquement les domaines d'une offre à partir de son titre et texte.
+ */
+export function detectDomains(title = '', description = '', existingDomains = []) {
+  const normTitle = normalizeText(title);
+  const normBody = normalizeText(`${title} ${description}`);
+  const detected = new Set(Array.isArray(existingDomains) ? existingDomains : []);
+
+  for (const domain of DOMAIN_CATALOG) {
+    let hits = 0;
+    for (const kw of domain.keywords) {
+      const nkw = normalizeText(kw);
+      // Eviter faux positifs sur mots tres courts comme "ia", "ai", "bi"
+      const regex = nkw.length <= 3
+        ? new RegExp(`(^|[^a-z0-9])${escapeRegExp(nkw)}([^a-z0-9]|$)`, 'i')
+        : new RegExp(escapeRegExp(nkw), 'i');
+      if (regex.test(normTitle)) hits += 2;
+      else if (regex.test(normBody)) hits += 1;
+    }
+    if (hits >= 1) {
+      detected.add(domain.id);
+    }
+  }
+
+  if (detected.size === 0) {
+    detected.add('polyvalent-digital');
+  }
+  return Array.from(detected);
+}
+
+/**
+ * Détecte les compétences clés mentionnées dans l'offre.
+ */
+export function extractSkills(text = '') {
+  const skillBank = [
+    'WordPress', 'WooCommerce', 'Elementor', 'SEO',
+    'Community Management', 'Social Media', 'TikTok', 'Instagram', 'Meta Ads', 'Publicité digitale',
+    'Montage Vidéo', 'After Effects', 'Motion Design', 'Premiere Pro', 'CapCut', 'Canva',
+    'IA Générative', 'ChatGPT / LLM', 'Automatisation', 'n8n', 'Make', 'Zapier', 'Python',
+    'Excel avancé', 'Power BI', 'Power Platform', 'SQL', 'Data Analytics',
+    'Développement Web', 'Applications Mobiles', 'JavaScript', 'React', 'PHP / Laravel',
+    'Graphisme', 'Polyvalence', 'Reporting KPI', 'E-commerce'
+  ];
+
+  const norm = normalizeText(text);
+  const found = [];
+
+  const aliasMap = {
+    'ChatGPT / LLM': ['chatgpt', 'llm', 'claude', 'openai', 'rag', 'prompt'],
+    'IA Générative': ['ia generative', 'intelligence artificielle', 'generative ai', 'outils ia', 'contenu ia'],
+    'Community Management': ['community manager', 'community management', 'animation des reseaux', 'moderation'],
+    'Social Media': ['social media', 'reseaux sociaux', 'calendrier editorial'],
+    'Montage Vidéo': ['montage video', 'monteur video', 'reels', 'shorts', 'video'],
+    'Publicité digitale': ['publicite', 'meta ads', 'facebook ads', 'campagnes sponsorisees', 'ads'],
+    'Excel avancé': ['excel', 'tableur', 'bureautique'],
+    'Développement Web': ['developpeur web', 'webmaster', 'site web', 'html', 'css'],
+    'Applications Mobiles': ['application mobile', 'app mobile', 'flutter', 'react native'],
+    'PHP / Laravel': ['php', 'laravel'],
+    'Polyvalence': ['polyvalent', 'polyvalente', 'multitache', 'appui aux programmes'],
+    'Reporting KPI': ['kpi', 'reporting', 'tableau de bord', 'tableaux de bord']
+  };
+
+  for (const skill of skillBank) {
+    const aliases = aliasMap[skill] || [normalizeText(skill)];
+    const matched = aliases.some((a) => {
+      const na = normalizeText(a);
+      if (na.length <= 3) {
+        return new RegExp(`(^|[^a-z0-9])${escapeRegExp(na)}([^a-z0-9]|$)`).test(norm);
+      }
+      return norm.includes(na);
+    });
+    if (matched) found.push(skill);
+  }
+
+  return found.slice(0, 8);
+}
+
+/**
+ * Détecte le niveau de diplôme exigé et si les certifications/portfolio compensent.
+ */
+export function detectEducationRequirements(text = '') {
+  const norm = normalizeText(text);
+
+  const portfolioOrCertifs =
+    /portfolio|certif|experience pratique|realisation|projets concrets|autodidacte|competences prime|preuve|behance|github|reel|demo|prestation|freelance|stage/.test(norm);
+
+  if (/bac\s*\+\s*5|master\s*2|ingenieur\s+diplome|doctorat|phd/.test(norm)) {
+    return {
+      level: 'master',
+      label: 'Master / Bac+5',
+      certificationsAccepted: portfolioOrCertifs,
+      diplomaStrict: !portfolioOrCertifs
+    };
+  }
+  if (/bac\s*\+\s*3|bac\s*\+\s*4|licence|bachelor/.test(norm)) {
+    return {
+      level: 'licence',
+      label: 'Licence / Bac+3',
+      certificationsAccepted: true,
+      diplomaStrict: false
+    };
+  }
+  if (/bac\s*\+\s*2|bts|dut|baccalaureat|niveau bac/.test(norm)) {
+    return {
+      level: 'bac',
+      label: 'Bac / Bac+2',
+      certificationsAccepted: true,
+      diplomaStrict: false
+    };
+  }
+  return {
+    level: 'sans-diplome',
+    label: 'Compétences & Portfolio prioritaires',
+    certificationsAccepted: true,
+    diplomaStrict: false
+  };
+}
+
+/**
+ * Calcule l'âge d'une offre en jours par rapport à une date de référence.
+ */
+export function getJobAgeDays(publishedAt, now = new Date()) {
+  if (!publishedAt) return 15;
+  const pub = new Date(publishedAt);
+  if (Number.isNaN(pub.getTime())) return 15;
+  const diffMs = now.getTime() - pub.getTime();
+  return Math.max(0, Math.floor(diffMs / (1000 * 60 * 60 * 24)));
+}
+
+/**
+ * Calcule le score de priorité (0 à 100) et explique les raisons du classement.
+ */
+export function scoreJobForProfile(job, profile = DEFAULT_USER_PROFILE, now = new Date()) {
+  const domains = detectDomains(job.title, job.description, job.domains);
+  const skills = job.skills && job.skills.length > 0
+    ? job.skills
+    : extractSkills(`${job.title} ${job.description}`);
+
+  const edu = job.educationLevel
+    ? {
+        level: job.educationLevel,
+        label: job.educationLabel || mapEduLabel(job.educationLevel),
+        certificationsAccepted: job.certificationsAccepted ?? true,
+        diplomaStrict: job.diplomaStrict ?? (job.educationLevel === 'master' && !job.certificationsAccepted)
+      }
+    : detectEducationRequirements(`${job.title} ${job.description}`);
+
+  // 1. Adéquation Domaines & Compétences (max 42 pts)
+  const selectedDomains = new Set(profile.selectedDomains || []);
+  const matchingDomains = domains.filter((d) => selectedDomains.has(d));
+  let domainScore = 0;
+  if (selectedDomains.size === 0) {
+    domainScore = 24;
+  } else if (matchingDomains.length >= 2) {
+    domainScore = 34; // Bonus polyvalence multi-domaines!
+  } else if (matchingDomains.length === 1) {
+    domainScore = 26;
+  } else {
+    domainScore = 6;
+  }
+
+  // Bonus mots-clés custom du profil (max 10 pts)
+  const customSkills = profile.customSkills || [];
+  const fullNorm = normalizeText(`${job.title} ${job.description} ${skills.join(' ')}`);
+  let customHits = 0;
+  for (const cs of customSkills) {
+    const ncs = normalizeText(cs);
+    if (!ncs) continue;
+    const matched = ncs.length <= 3
+      ? new RegExp(`(^|[^a-z0-9])${escapeRegExp(ncs)}([^a-z0-9]|$)`).test(fullNorm)
+      : fullNorm.includes(ncs);
+    if (matched) customHits += 1;
+  }
+  const skillBonus = Math.min(12, customHits * 3);
+
+  // 2. Accessibilité Diplôme / Certifications (max 24 pts)
+  let eduScore = 18;
+  const mode = profile.educationMode || 'bac-licence-certifs';
+  if (mode === 'bac-licence-certifs' || mode === 'sans-diplome') {
+    if (edu.level === 'sans-diplome' || edu.level === 'bac') {
+      eduScore = 24;
+    } else if (edu.level === 'licence') {
+      eduScore = edu.certificationsAccepted ? 22 : 17;
+    } else if (edu.level === 'master') {
+      // Pénalise les offres strictement Bac+5, mais garde un bon score si portfolio/certifs valorisés
+      eduScore = edu.certificationsAccepted ? 13 : 5;
+    }
+  } else if (mode === 'master') {
+    eduScore = 22;
+  }
+
+  if (profile.prioritizeCertifications && edu.certificationsAccepted) {
+    eduScore = Math.min(24, eduScore + 2);
+  }
+
+  // 3. Fraîcheur de l'offre (max 18 pts)
+  const ageDays = getJobAgeDays(job.publishedAt, now);
+  let freshnessScore = 6;
+  if (ageDays <= 1) freshnessScore = 18;
+  else if (ageDays <= 3) freshnessScore = 16;
+  else if (ageDays <= 7) freshnessScore = 14;
+  else if (ageDays <= 14) freshnessScore = 10;
+  else if (ageDays <= 30) freshnessScore = 7;
+
+  // 4. Bonus Polyvalence & Accessibilité géographique (max 12 pts)
+  let contextScore = 6;
+  if (profile.prioritizePolyvalence && (matchingDomains.length >= 2 || /polyvalent|crea|multi|couteau suisse|pme|agence/.test(fullNorm))) {
+    contextScore += 4;
+  }
+  if (job.workMode === 'remote' || job.workMode === 'hybrid' || /dakar|senegal/.test(normalizeText(job.location))) {
+    contextScore += 2;
+  }
+
+  // Score total borné 0-100
+  const totalScore = Math.max(12, Math.min(99, Math.round(domainScore + skillBonus + eduScore + freshnessScore + contextScore)));
+
+  let tier = { id: 'explore', label: 'À explorer', badgeClass: 'tier-explore', icon: 'bookmark-simple' };
+  if (totalScore >= 84) {
+    tier = { id: 'top', label: 'Priorité haute', badgeClass: 'tier-top', icon: 'lightning' };
+  } else if (totalScore >= 72) {
+    tier = { id: 'high', label: 'Très recommandé', badgeClass: 'tier-high', icon: 'star' };
+  } else if (totalScore >= 58) {
+    tier = { id: 'good', label: 'Bon match', badgeClass: 'tier-good', icon: 'check-circle' };
+  }
+
+  // Raisons explicites affichées à l'utilisateur
+  const reasons = [];
+  if (matchingDomains.length >= 2) {
+    reasons.push(`Valorise ta polyvalence (${matchingDomains.length} domaines combinés)`);
+  } else if (matchingDomains.length === 1) {
+    const dObj = DOMAIN_CATALOG.find((d) => d.id === matchingDomains[0]);
+    if (dObj) reasons.push(`Cœur de cible : ${dObj.label}`);
+  }
+  if (edu.level === 'sans-diplome' || edu.level === 'bac' || edu.level === 'licence') {
+    reasons.push(`Accessible avec Bac/Licence & certifications (${edu.label})`);
+  } else if (edu.certificationsAccepted) {
+    reasons.push('Demande Bac+5 mais ouvert aux profils pratiques & portfolio solide');
+  } else {
+    reasons.push('Diplôme Bac+5 exigé — à tenter avec un portfolio percutant');
+  }
+  if (ageDays <= 3) {
+    reasons.push('Offre très récente — postule vite pour passer dans les premiers CV');
+  } else if (ageDays <= 7) {
+    reasons.push('Publiée cette semaine — toujours chaude');
+  }
+  if (job.workMode === 'remote') {
+    reasons.push('100% Télétravail accessible depuis le Sénégal');
+  } else if (job.workMode === 'hybrid') {
+    reasons.push('Format hybride flexible');
+  }
+
+  return {
+    score: totalScore,
+    tier,
+    domains,
+    skills,
+    education: edu,
+    ageDays,
+    reasons: reasons.slice(0, 3),
+    breakdown: {
+      domainAndSkills: Math.min(46, domainScore + skillBonus),
+      diplomaFit: eduScore,
+      freshness: freshnessScore,
+      versatilityAndMode: contextScore
+    }
+  };
+}
+
+/**
+ * Génère un résumé intelligent en français + angle d'attaque candidature.
+ */
+export function buildSmartSummary(job, analysis) {
+  if (job.aiSummary && job.aiSummary.length > 30) {
+    return job.aiSummary;
+  }
+  const cleanDesc = String(job.description || '').replace(/\s+/g, ' ').trim();
+  const sentences = cleanDesc
+    .split(/(?<=[.!?])\s+/)
+    .filter((s) => s.length > 25);
+
+  const lead = sentences.slice(0, 2).join(' ');
+  if (lead.length >= 60 && lead.length <= 260) {
+    return lead;
+  }
+
+  const topSkills = (analysis.skills || []).slice(0, 4).join(', ');
+  const modeLabel = job.workMode === 'remote'
+    ? 'en télétravail'
+    : job.workMode === 'hybrid'
+      ? 'en mode hybride'
+      : `basé à ${job.location || 'Dakar'}`;
+
+  return `${job.company || 'Cette structure'} recherche un profil ${job.title} (${modeLabel}). Compétences clés détectées : ${topSkills || 'polyvalence digitale et maîtrise des outils numériques'}.`;
+}
+
+/**
+ * Génère un message court de candidature personnalisé (Email / WhatsApp / LinkedIn).
+ */
+export function generateApplicationPitch(job, analysis, candidateContext = {}) {
+  const candidateSkills = candidateContext.customSkills?.slice(0, 5).join(', ')
+    || 'IA & Automatisation, WordPress, Montage Vidéo / Motion Design, Social Media et Power BI / Excel';
+
+  const matchedSkills = (analysis.skills || []).slice(0, 4).join(', ') || 'polyvalence digitale';
+  const greeting = job.company && !/confidentiel|entreprise locale|société de la place/i.test(job.company)
+    ? `Bonjour l'équipe ${job.company},`
+    : 'Bonjour Madame, Monsieur,';
+
+  return `${greeting}
+
+Votre offre pour le poste de "${job.title}" a retenu toute mon attention. Profil résolument polyvalent et orienté résultats (formé en IA, développement d'applications, WordPress, création de contenu/montage vidéo et analyse de données), je maîtrise directement les leviers recherchés : ${matchedSkills}.
+
+Au-delà de mes certifications, j'ai déjà conçu des solutions concrètes (applications dopées à l'IA, sites WordPress complets, campagnes digitales, montages vidéo et automatisations) qui me permettent d'être opérationnel immédiatement et d'apporter une vraie valeur ajoutée à votre équipe.
+
+Vous trouverez ci-joint mon CV ainsi que des exemples concrets de mes réalisations (${candidateSkills}). Je suis disponible dès maintenant pour un échange rapide ou un test pratique.
+
+Bien cordialement,
+[Ton Prénom & Nom]
+[Ton Téléphone / WhatsApp] — [Lien Portfolio / LinkedIn]`;
+}
+
+/**
+ * Analyse instantanément une offre copiée-collée depuis Facebook, Instagram, WhatsApp ou LinkedIn.
+ */
+export function analyzeRawJobPost(rawText, options = {}) {
+  const text = String(rawText || '').trim();
+  const lines = text.split(/\r?\n/).map((l) => l.trim()).filter(Boolean);
+
+  const emailMatch = text.match(/[a-zA-Z0-9._%+-]+@[a-zA-Z0-9.-]+\.[a-zA-Z]{2,}/);
+  const urlMatch = text.match(/https?:\/\/[^\s)]+/);
+  const phoneMatch = text.match(/(?:\+221|00221)?\s*(?:7[05678]\s*\d{3}\s*\d{2}\s*\d{2})/);
+  const deadlineMatch = text.match(/(?:date limite|avant le|jusqu'au|deadline)\s*:?\s*([^\n.,;@]+?)(?:\s+(?:à|au|sur|par|via|pour)\b|[.,;\n]|$)/i);
+
+  const title = options.title?.trim()
+    || (lines[0] && lines[0].length <= 95 ? lines[0].replace(/^[\p{Emoji}\s•\-–]+/u, '') : 'Offre détectée sur réseau social');
+
+  const isRemote = /télétravail|teletravail|remote|à distance|a distance|full remote/i.test(text);
+  const isHybrid = /hybride|hybrid/i.test(text);
+
+  const job = {
+    id: `custom-${Date.now()}`,
+    title,
+    company: options.company?.trim() || 'Recruteur (Post Réseau Social)',
+    location: options.location?.trim() || (isRemote ? 'Télétravail / Sénégal' : 'Dakar, Sénégal'),
+    workMode: isRemote ? 'remote' : isHybrid ? 'hybrid' : 'onsite',
+    contractType: detectContractType(text),
+    source: options.source || 'Facebook / Réseau Social',
+    sourceCategory: 'social',
+    publishedAt: new Date().toISOString().slice(0, 10),
+    deadline: deadlineMatch ? deadlineMatch[1].trim() : null,
+    url: sanitizeUrl(options.url || (urlMatch ? urlMatch[0] : '')),
+    applyEmail: emailMatch ? emailMatch[0] : null,
+    applyPhone: phoneMatch ? phoneMatch[0].trim() : null,
+    description: text,
+    isUserImported: true
+  };
+
+  const analysis = scoreJobForProfile(job, options.profile || DEFAULT_USER_PROFILE);
+  return {
+    ...job,
+    domains: analysis.domains,
+    skills: analysis.skills,
+    educationLevel: analysis.education.level,
+    educationLabel: analysis.education.label,
+    certificationsAccepted: analysis.education.certificationsAccepted,
+    aiSummary: buildSmartSummary(job, analysis)
+  };
+}
+
+/**
+ * Filtre et trie une liste d'offres selon les critères utilisateur.
+ */
+export function filterAndRankJobs(jobs, filters = {}, profile = DEFAULT_USER_PROFILE, now = new Date()) {
+  const {
+    search = '',
+    timeframe = 'all',      // 'today' | 'week' | 'month' | 'all'
+    domain = 'all',
+    workMode = 'all',       // 'all' | 'onsite' | 'hybrid' | 'remote' | 'international'
+    source = 'all',
+    educationFilter = 'all', // 'all' | 'accessible' | 'certifs-ok' | 'master'
+    sortBy = 'priority'     // 'priority' | 'recent' | 'deadline'
+  } = filters;
+
+  const normSearch = normalizeText(search);
+
+  const enriched = jobs.map((job) => {
+    const analysis = scoreJobForProfile(job, profile, now);
+    const summary = buildSmartSummary(job, analysis);
+    return {
+      ...job,
+      _analysis: analysis,
+      _summary: summary
+    };
+  });
+
+  const filtered = enriched.filter((job) => {
+    const { ageDays, domains, education } = job._analysis;
+
+    // 1. Période (jour / semaine / mois)
+    if (timeframe === 'today' && ageDays > 1) return false;
+    if (timeframe === 'week' && ageDays > 7) return false;
+    if (timeframe === 'month' && ageDays > 31) return false;
+
+    // 2. Domaine
+    if (domain !== 'all' && !domains.includes(domain)) return false;
+
+    // 3. Modalité / Zone
+    if (workMode === 'remote' && job.workMode !== 'remote') return false;
+    if (workMode === 'hybrid' && job.workMode !== 'hybrid') return false;
+    if (workMode === 'onsite' && job.workMode !== 'onsite') return false;
+    if (workMode === 'international' && job.region !== 'international') return false;
+    if (workMode === 'senegal' && job.region === 'international') return false;
+
+    // 4. Source
+    if (source !== 'all' && normalizeText(job.source) !== normalizeText(source)) return false;
+
+    // 5. Diplôme / Certifications
+    if (educationFilter === 'accessible' && education.level === 'master' && !education.certificationsAccepted) {
+      return false;
+    }
+    if (educationFilter === 'no-master' && education.level === 'master') {
+      return false;
+    }
+    if (educationFilter === 'certifs-ok' && !education.certificationsAccepted) {
+      return false;
+    }
+
+    // 6. Recherche texte libre
+    if (normSearch) {
+      const haystack = normalizeText(
+        `${job.title} ${job.company} ${job.location} ${job.source} ${job.description} ${(job._analysis.skills || []).join(' ')}`
+      );
+      const terms = normSearch.split(' ').filter(Boolean);
+      if (!terms.every((t) => haystack.includes(t))) return false;
+    }
+
+    return true;
+  });
+
+  filtered.sort((a, b) => {
+    if (sortBy === 'recent') {
+      return new Date(b.publishedAt || 0) - new Date(a.publishedAt || 0) || b._analysis.score - a._analysis.score;
+    }
+    if (sortBy === 'deadline') {
+      const da = a.deadlineIso ? new Date(a.deadlineIso).getTime() : Number.MAX_SAFE_INTEGER;
+      const db = b.deadlineIso ? new Date(b.deadlineIso).getTime() : Number.MAX_SAFE_INTEGER;
+      return da - db || b._analysis.score - a._analysis.score;
+    }
+    // Par défaut : Score de priorité décroissant, puis fraîcheur
+    return b._analysis.score - a._analysis.score || a._analysis.ageDays - b._analysis.ageDays;
+  });
+
+  return filtered;
+}
+
+function detectContractType(text) {
+  const norm = normalizeText(text);
+  if (/\bcdi\b/.test(norm)) return 'CDI';
+  if (/\bcdd\b/.test(norm)) return 'CDD';
+  if (/pre-embauche|preembauche/.test(norm)) return 'Stage pré-embauche';
+  if (/stage|stagiaire/.test(norm)) return 'Stage';
+  if (/freelance|prestation|mission|consultant/.test(norm)) return 'Freelance / Prestation';
+  if (/temps partiel|part-time/.test(norm)) return 'Temps partiel';
+  return 'CDI / CDD / Mission';
+}
+
+function mapEduLabel(level) {
+  const map = {
+    'sans-diplome': 'Compétences & Portfolio prioritaires',
+    bac: 'Bac / Bac+2',
+    licence: 'Licence / Bac+3',
+    master: 'Master / Bac+5'
+  };
+  return map[level] || 'Tous niveaux';
+}
+
+function escapeRegExp(s) {
+  return s.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
+}

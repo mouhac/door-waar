@@ -1,0 +1,57 @@
+name: Door Waar — Mise à jour automatique des offres
+
+on:
+  schedule:
+    # Exécution automatique toutes les 6 heures (UTC)
+    - cron: '0 */6 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  aggregate-jobs:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Cloner le dépôt
+        uses: actions/checkout@v4
+
+      - name: Configurer Node.js 22
+        uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+
+      - name: Collecter les offres (Sénégal + Remote APIs)
+        env:
+          HF_TOKEN: ${{ secrets.HF_TOKEN }}
+        run: node scraper/fetch-jobs.mjs
+
+      - name: Configurer Python 3.11 (JobSpy + Hugging Face)
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - name: Installer JobSpy & Hugging Face Hub (optionnel)
+        continue-on-error: true
+        run: pip install --no-cache-dir -r scraper/requirements.txt
+
+      - name: Enrichir via LinkedIn / Google Jobs / Indeed (JobSpy)
+        continue-on-error: true
+        env:
+          HF_TOKEN: ${{ secrets.HF_TOKEN }}
+        run: python scraper/jobspy_hf_enricher.py
+
+      - name: Recalculer les scores de priorité
+        run: node scraper/fetch-jobs.mjs
+
+      - name: Publier les nouvelles offres sur GitHub Pages
+        run: |
+          git config user.name "Door Waar Bot"
+          git config user.email "bot@door-waar.local"
+          git add data/jobs.json data/stats.json
+          if git diff --cached --quiet; then
+            echo "Aucune nouvelle offre à publier."
+          else
+            git commit -m "chore(bot): mise à jour automatique des offres d'emploi"
+            git push
+          fi

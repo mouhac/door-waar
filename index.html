@@ -1,0 +1,572 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta
+    http-equiv="Content-Security-Policy"
+    content="default-src 'self'; img-src 'self' data: https:; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; connect-src 'self' https://remotive.com https://jobicy.com https://www.arbeitnow.com; script-src 'self';"
+  />
+  <meta
+    name="description"
+    content="Door Waar — Portail intelligent d'offres d'emploi au Sénégal (Dakar) et en télétravail international. Résumés automatiques et classement par priorité sans inscription."
+  />
+  <title>Door Waar — Emploi Sénégal &amp; Télétravail International</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <!-- Header / Navigation (JobBox Clean Sticky Bar) -->
+  <header class="site-header" id="top">
+    <div class="container header-inner">
+      <a href="#top" class="brand" aria-label="Door Waar Accueil">
+        <span class="brand-mark" aria-hidden="true">
+          <svg width="22" height="22" focusable="false">
+            <use href="assets/icons-sprite.svg#ph-cube"></use>
+          </svg>
+        </span>
+        <span class="brand-name">Door Waar</span>
+      </a>
+
+      <nav class="main-nav" id="main-nav" aria-label="Navigation principale">
+        <a href="#categories" class="nav-link">Catégories</a>
+        <a href="#offres" class="nav-link">Offres du jour</a>
+        <a href="#radar" class="nav-link">Radar Réseaux</a>
+        <button type="button" class="nav-link nav-link-btn" id="nav-open-profile">
+          Mon Profil
+        </button>
+      </nav>
+
+      <div class="header-actions">
+        <button id="btn-open-importer" class="btn btn-outline btn-sm" type="button">
+          <svg class="icon" width="16" height="16" aria-hidden="true">
+            <use href="assets/icons-sprite.svg#ph-clipboard-text"></use>
+          </svg>
+          <span>Analyser un post</span>
+        </button>
+        <button id="btn-live-sync" class="btn btn-primary btn-sm" type="button">
+          <svg class="icon" width="16" height="16" aria-hidden="true">
+            <use href="assets/icons-sprite.svg#ph-arrows-clockwise"></use>
+          </svg>
+          <span>Actualiser</span>
+        </button>
+        <button
+          id="btn-mobile-menu"
+          class="btn-menu-toggle"
+          type="button"
+          aria-expanded="false"
+          aria-controls="main-nav"
+          aria-label="Ouvrir le menu"
+        >
+          <svg class="icon" width="22" height="22" aria-hidden="true">
+            <use href="assets/icons-sprite.svg#ph-sliders-horizontal"></use>
+          </svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero Section (Inspired by JobBox Clean Light Hero) -->
+    <section class="hero-section">
+      <div class="container hero-grid">
+        <div class="hero-content">
+          <h1 class="hero-title">
+            La façon la <span class="hero-accent">plus simple</span> de décrocher votre prochain emploi
+          </h1>
+          <p class="hero-lead">
+            Toutes les offres récentes à Dakar, au Sénégal et en télétravail international —
+            centralisées, résumées et classées selon vos compétences, vos certifications et votre polyvalence.
+            Sans création de compte.
+          </p>
+
+          <!-- Unified JobBox-style Floating Search Bar -->
+          <form id="hero-search-form" class="hero-search-bar" role="search" aria-label="Rechercher une offre d'emploi">
+            <div class="search-field">
+              <svg class="field-icon" width="18" height="18" aria-hidden="true">
+                <use href="assets/icons-sprite.svg#ph-briefcase"></use>
+              </svg>
+              <select id="hero-domain-select" aria-label="Domaine d'activité">
+                <option value="all">Tous les domaines</option>
+              </select>
+            </div>
+
+            <div class="search-divider" aria-hidden="true"></div>
+
+            <div class="search-field">
+              <svg class="field-icon" width="18" height="18" aria-hidden="true">
+                <use href="assets/icons-sprite.svg#ph-map-pin"></use>
+              </svg>
+              <select id="hero-zone-select" aria-label="Localisation ou télétravail">
+                <option value="all">Sénégal &amp; Remote</option>
+                <option value="senegal">Dakar / Sénégal</option>
+                <option value="remote">100% Télétravail</option>
+                <option value="hybrid">Mode Hybride</option>
+                <option value="onsite">Sur site</option>
+                <option value="international">International Remote</option>
+              </select>
+            </div>
+
+            <div class="search-divider" aria-hidden="true"></div>
+
+            <div class="search-field search-field-grow">
+              <svg class="field-icon" width="18" height="18" aria-hidden="true">
+                <use href="assets/icons-sprite.svg#ph-magnifying-glass"></use>
+              </svg>
+              <input
+                id="search-input"
+                type="search"
+                placeholder="WordPress, Power BI, ORCA..."
+                autocomplete="off"
+              />
+            </div>
+
+            <button type="submit" class="btn btn-primary hero-search-btn">
+              Rechercher
+            </button>
+          </form>
+
+          <!-- Popular Searches -->
+          <div class="popular-searches" aria-label="Recherches populaires">
+            <span class="popular-label">Recherches populaires :</span>
+            <button type="button" class="popular-link" data-quick-search="Community Manager">Community Manager</button>
+            <button type="button" class="popular-link" data-quick-search="WordPress">WordPress</button>
+            <button type="button" class="popular-link" data-quick-search="Power BI">Power BI &amp; Excel</button>
+            <button type="button" class="popular-link" data-quick-search="Montage">Montage vidéo</button>
+            <button type="button" class="popular-link" data-quick-search="IA">IA &amp; Automatisation</button>
+            <button type="button" class="popular-link" data-quick-search="Polyvalent">Polyvalent</button>
+          </div>
+
+          <!-- Compact Trust Metrics Strip -->
+          <div class="hero-metrics" aria-label="Chiffres clés">
+            <div class="metric-item">
+              <strong id="stat-total">0</strong>
+              <span>Offres actives</span>
+            </div>
+            <div class="metric-sep" aria-hidden="true"></div>
+            <div class="metric-item">
+              <strong id="stat-top">0</strong>
+              <span>Priorité haute</span>
+            </div>
+            <div class="metric-sep" aria-hidden="true"></div>
+            <div class="metric-item">
+              <strong id="stat-accessible">0</strong>
+              <span>Bac / Licence / Certifs OK</span>
+            </div>
+            <div class="metric-sep" aria-hidden="true"></div>
+            <div class="metric-item">
+              <strong id="stat-applied">0</strong>
+              <span>Candidatures suivies</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Editorial Two-Photo Collage (JobBox Hero Right Column) -->
+        <div class="hero-media" aria-hidden="false">
+          <div class="hero-dots" aria-hidden="true"></div>
+          <figure class="hero-photo hero-photo-primary">
+            <img
+              src="assets/hero-team-dakar.jpg"
+              alt="Équipe de jeunes professionnels du numérique travaillant ensemble dans un bureau lumineux à Dakar"
+              width="600"
+              height="450"
+              loading="eager"
+            />
+          </figure>
+          <figure class="hero-photo hero-photo-secondary">
+            <img
+              src="assets/hero-workspace-dakar.jpg"
+              alt="Professionnelle du digital travaillant sur ordinateur portable à Dakar"
+              width="440"
+              height="330"
+              loading="eager"
+            />
+          </figure>
+          <div class="hero-sync-card">
+            <span class="hero-sync-icon" aria-hidden="true">
+              <svg width="20" height="20" focusable="false">
+                <use href="assets/icons-sprite.svg#ph-seal-check"></use>
+              </svg>
+            </span>
+            <div>
+              <strong>Sources vérifiées</strong>
+              <span id="meta-updated-label">Dernière mise à jour : aujourd'hui</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 2: Browse by Category (JobBox 2-Row Clean White Grid) -->
+    <section id="categories" class="section">
+      <div class="container">
+        <div class="section-head">
+          <h2>Explorer par catégorie</h2>
+          <p>Cliquez sur un domaine pour filtrer immédiatement les offres correspondantes.</p>
+        </div>
+
+        <div id="category-grid" class="category-grid" role="group" aria-label="Filtrer par catégorie">
+          <!-- Injecté dynamiquement par js/app.js -->
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 3: Compact Profile & Facebook Post Banner (JobBox Horizontal Card) -->
+    <section class="section section-tight">
+      <div class="container">
+        <div class="profile-banner">
+          <div class="profile-banner-left">
+            <div class="banner-icon-box" aria-hidden="true">
+              <svg width="28" height="28" focusable="false">
+                <use href="assets/icons-sprite.svg#ph-graduation-cap"></use>
+              </svg>
+            </div>
+            <div>
+              <div class="banner-eyebrow">CALAGE INTELLIGENT SANS COMPTE</div>
+              <h3 class="banner-title">Priorité aux compétences, certifications et polyvalence</h3>
+              <p id="profile-summary-line" class="banner-desc">
+                Mode actif : Bac / Licence + Certifications • 7 domaines actifs • 10 outils suivis
+              </p>
+            </div>
+          </div>
+
+          <div class="profile-banner-actions">
+            <button id="btn-open-profile" type="button" class="btn btn-primary">
+              <svg class="icon" width="16" height="16" aria-hidden="true">
+                <use href="assets/icons-sprite.svg#ph-sliders-horizontal"></use>
+              </svg>
+              <span>Personnaliser mon profil</span>
+            </button>
+            <button id="btn-banner-importer" type="button" class="btn btn-outline">
+              <svg class="icon" width="16" height="16" aria-hidden="true">
+                <use href="assets/icons-sprite.svg#ph-facebook-logo"></use>
+              </svg>
+              <span>Coller une offre Facebook</span>
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 4: Jobs of the Day (JobBox Signature 3-Column Grid) -->
+    <section id="offres" class="section">
+      <div class="container">
+        <div class="section-head">
+          <h2 id="results-title">Offres du jour</h2>
+          <p id="results-subtitle">
+            Classées par ordre de priorité selon l'adéquation avec votre profil et l'ouverture aux certifications.
+          </p>
+        </div>
+
+        <!-- Timeframe & Saved Tabs -->
+        <div class="tabs-bar" role="tablist" aria-label="Filtrer par période de publication">
+          <button class="tab-btn active" data-timeframe="all" type="button" role="tab" aria-selected="true">
+            Toutes les offres
+          </button>
+          <button class="tab-btn" data-timeframe="today" type="button" role="tab" aria-selected="false">
+            Aujourd'hui
+          </button>
+          <button class="tab-btn" data-timeframe="week" type="button" role="tab" aria-selected="false">
+            Cette semaine
+          </button>
+          <button class="tab-btn" data-timeframe="month" type="button" role="tab" aria-selected="false">
+            Ce mois
+          </button>
+          <button id="btn-only-saved" class="tab-btn tab-btn-saved" type="button" aria-pressed="false">
+            <svg class="icon" width="15" height="15" aria-hidden="true">
+              <use href="assets/icons-sprite.svg#ph-bookmark-simple"></use>
+            </svg>
+            <span>Favoris &amp; Suivies (<span id="saved-count">0</span>)</span>
+          </button>
+        </div>
+
+        <!-- Clean Filter Toolbar -->
+        <div class="toolbar-row" aria-label="Filtres avancés">
+          <div class="toolbar-selects">
+            <div class="select-wrap">
+              <svg class="select-icon" width="16" height="16" aria-hidden="true">
+                <use href="assets/icons-sprite.svg#ph-map-pin"></use>
+              </svg>
+              <select id="filter-workmode" aria-label="Filtrer par zone">
+                <option value="all">Toutes les zones</option>
+                <option value="senegal">Dakar / Sénégal</option>
+                <option value="remote">100% Télétravail</option>
+                <option value="hybrid">Hybride</option>
+                <option value="onsite">Sur site</option>
+                <option value="international">International Remote</option>
+              </select>
+            </div>
+
+            <div class="select-wrap">
+              <svg class="select-icon" width="16" height="16" aria-hidden="true">
+                <use href="assets/icons-sprite.svg#ph-graduation-cap"></use>
+              </svg>
+              <select id="filter-education" aria-label="Filtrer par niveau de diplôme">
+                <option value="all">Tous niveaux de diplôme</option>
+                <option value="accessible">Accessibles Bac / Licence / Certifs</option>
+                <option value="no-master">Sans Master exigé</option>
+                <option value="certifs-ok">Certifications &amp; Portfolio valorisés</option>
+              </select>
+            </div>
+
+            <div class="select-wrap">
+              <svg class="select-icon" width="16" height="16" aria-hidden="true">
+                <use href="assets/icons-sprite.svg#ph-globe"></use>
+              </svg>
+              <select id="filter-source" aria-label="Filtrer par source">
+                <option value="all">Toutes les sources</option>
+              </select>
+            </div>
+
+            <div class="select-wrap">
+              <svg class="select-icon" width="16" height="16" aria-hidden="true">
+                <use href="assets/icons-sprite.svg#ph-funnel"></use>
+              </svg>
+              <select id="filter-sort" aria-label="Trier les résultats">
+                <option value="priority">Tri : Meilleur match prioritaire</option>
+                <option value="recent">Tri : Plus récentes</option>
+                <option value="deadline">Tri : Date limite proche</option>
+              </select>
+            </div>
+          </div>
+
+          <div class="toolbar-meta">
+            <span id="results-count-badge" class="count-pill">0 offre</span>
+            <button id="btn-reset-filters-inline" type="button" class="link-reset" hidden>
+              Effacer les filtres
+            </button>
+          </div>
+        </div>
+
+        <div id="sync-toast" class="sync-notice" role="status" aria-live="polite" hidden></div>
+
+        <!-- Job Cards Grid -->
+        <div id="jobs-grid" class="jobs-grid" aria-live="polite">
+          <!-- Cartes rendues dynamiquement par js/app.js -->
+        </div>
+
+        <!-- Empty State -->
+        <div id="empty-state" class="empty-state" hidden>
+          <div class="empty-icon-box" aria-hidden="true">
+            <svg width="32" height="32" focusable="false">
+              <use href="assets/icons-sprite.svg#ph-magnifying-glass"></use>
+            </svg>
+          </div>
+          <h3>Aucune offre ne correspond à cette combinaison de filtres</h3>
+          <p>
+            Essayez d'élargir la période à « Ce mois » ou de réinitialiser les filtres pour
+            afficher toutes les opportunités actives.
+          </p>
+          <button id="btn-clear-filters" class="btn btn-primary" type="button">
+            Réinitialiser tous les filtres
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 5: Multi-Source Direct Radar -->
+    <section id="radar" class="section section-tint">
+      <div class="container">
+        <div class="section-head">
+          <h2>Radar direct multi-plateformes</h2>
+          <p>
+            Ouvrez en un clic les recherches filtrées sur Facebook, Instagram, Google Jobs, LinkedIn,
+            Expat-Dakar, CoinAfrique et Emploi.sn, puis collez toute annonce trouvée dans l'analyseur.
+          </p>
+        </div>
+
+        <div id="social-radar-grid" class="radar-grid">
+          <!-- Injecté par js/app.js -->
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Clean Editorial Footer -->
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <a href="#top" class="brand">
+          <span class="brand-mark" aria-hidden="true">
+            <svg width="20" height="20" focusable="false">
+              <use href="assets/icons-sprite.svg#ph-cube"></use>
+            </svg>
+          </span>
+          <span class="brand-name">Door Waar</span>
+        </a>
+        <p class="footer-desc">
+          Plateforme gratuite d'agrégation et de priorisation d'offres d'emploi au Sénégal et en télétravail.
+          Hébergeable gratuitement sur GitHub Pages avec mise à jour automatique via GitHub Actions.
+        </p>
+      </div>
+
+      <div class="footer-sources-wrap">
+        <h4>Sources suivies</h4>
+        <div id="footer-sources" class="footer-sources"></div>
+      </div>
+    </div>
+
+    <div class="container footer-bottom">
+      <span>Door Waar — Sans compte, open-source et conçu pour l'efficacité.</span>
+      <div class="footer-links">
+        <a href="#categories">Catégories</a>
+        <a href="#offres">Offres du jour</a>
+        <a href="#radar">Radar Réseaux</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Modal 1: Détail de l'offre & Préparation de candidature -->
+  <div id="modal-detail" class="modal-backdrop" hidden role="dialog" aria-modal="true" aria-labelledby="modal-detail-title">
+    <div class="modal-dialog modal-dialog-lg">
+      <button class="modal-close" data-close-modal="modal-detail" type="button" aria-label="Fermer la fenêtre">
+        <svg class="icon" width="18" height="18" aria-hidden="true">
+          <use href="assets/icons-sprite.svg#ph-x"></use>
+        </svg>
+      </button>
+      <div id="modal-detail-body"></div>
+    </div>
+  </div>
+
+  <!-- Modal 2: Calibration du Profil Radar (Sans compte) -->
+  <div id="modal-profile" class="modal-backdrop" hidden role="dialog" aria-modal="true" aria-labelledby="modal-profile-title">
+    <div class="modal-dialog modal-dialog-lg">
+      <button class="modal-close" data-close-modal="modal-profile" type="button" aria-label="Fermer le profil">
+        <svg class="icon" width="18" height="18" aria-hidden="true">
+          <use href="assets/icons-sprite.svg#ph-x"></use>
+        </svg>
+      </button>
+
+      <div class="modal-header-block">
+        <h2 id="modal-profile-title">Personnaliser mon profil de recherche</h2>
+        <p class="modal-subtitle">
+          Ces réglages restent enregistrés localement sur votre appareil et recalculent en direct l'ordre de priorité des offres.
+        </p>
+      </div>
+
+      <div class="profile-modal-section">
+        <label class="form-label">Domaines ciblés</label>
+        <div id="domain-chips" class="domain-chips" role="group" aria-label="Domaines ciblés"></div>
+      </div>
+
+      <div class="profile-modal-grid">
+        <div>
+          <label for="profile-edu-mode" class="form-label">Stratégie diplôme &amp; certifications</label>
+          <select id="profile-edu-mode" class="form-control">
+            <option value="bac-licence-certifs">Bac / Licence + Certifications (Recommandé)</option>
+            <option value="sans-diplome">Sans condition de diplôme (Compétences d'abord)</option>
+            <option value="master">Master / Bac+5 inclus sans pénalité</option>
+          </select>
+        </div>
+
+        <div>
+          <label for="skill-input" class="form-label">Vos outils et compétences clés</label>
+          <div class="inline-input-group">
+            <input
+              id="skill-input"
+              type="text"
+              class="form-control"
+              placeholder="Ex : After Effects, n8n, WordPress..."
+              autocomplete="off"
+            />
+            <button id="btn-add-skill" type="button" class="btn btn-outline btn-sm">
+              <svg class="icon" width="15" height="15" aria-hidden="true">
+                <use href="assets/icons-sprite.svg#ph-plus"></use>
+              </svg>
+              <span>Ajouter</span>
+            </button>
+          </div>
+          <div id="custom-skills-list" class="skills-removable-wrap" aria-live="polite"></div>
+        </div>
+      </div>
+
+      <div class="profile-checks">
+        <label class="checkbox-row">
+          <input id="toggle-certifs" type="checkbox" checked />
+          <span>Prioriser les offres ouvertes aux certifications et au portfolio pratique</span>
+        </label>
+        <label class="checkbox-row">
+          <input id="toggle-polyvalence" type="checkbox" checked />
+          <span>Mettre en avant les entreprises cherchant un profil polyvalent</span>
+        </label>
+      </div>
+
+      <div class="modal-footer-actions">
+        <button id="btn-reset-profile" type="button" class="btn btn-outline">
+          Réinitialiser par défaut
+        </button>
+        <button type="button" class="btn btn-primary" data-close-modal="modal-profile">
+          Appliquer et voir mes offres
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Modal 3: Analyseur de post Facebook / Instagram / WhatsApp / LinkedIn -->
+  <div id="modal-importer" class="modal-backdrop" hidden role="dialog" aria-modal="true" aria-labelledby="modal-importer-title">
+    <div class="modal-dialog">
+      <button class="modal-close" data-close-modal="modal-importer" type="button" aria-label="Fermer l'analyseur">
+        <svg class="icon" width="18" height="18" aria-hidden="true">
+          <use href="assets/icons-sprite.svg#ph-x"></use>
+        </svg>
+      </button>
+
+      <div class="modal-header-block">
+        <h2 id="modal-importer-title">Analyser une offre Facebook, Instagram, WhatsApp ou LinkedIn</h2>
+        <p class="modal-subtitle">
+          Collez le texte d'une publication : Door Waar extrait automatiquement l'email, le numéro,
+          la date limite, les compétences et calcule son score de priorité.
+        </p>
+      </div>
+
+      <form id="importer-form" class="importer-form">
+        <div class="form-row-2">
+          <div>
+            <label for="imp-source" class="form-label">Plateforme d'origine</label>
+            <select id="imp-source" class="form-control">
+              <option value="Facebook">Facebook</option>
+              <option value="LinkedIn">LinkedIn</option>
+              <option value="Instagram">Instagram</option>
+              <option value="WhatsApp">WhatsApp</option>
+              <option value="Expat-Dakar">Expat-Dakar</option>
+              <option value="CoinAfrique">CoinAfrique</option>
+            </select>
+          </div>
+          <div>
+            <label for="imp-company" class="form-label">Entreprise ou école (optionnel)</label>
+            <input id="imp-company" type="text" class="form-control" placeholder="Ex : Agence Dakar, Institut..." />
+          </div>
+        </div>
+
+        <div>
+          <label for="imp-url" class="form-label">Lien de la publication (optionnel)</label>
+          <input id="imp-url" type="url" class="form-control" placeholder="https://www.facebook.com/..." />
+        </div>
+
+        <div>
+          <label for="imp-text" class="form-label">Texte complet de l'annonce *</label>
+          <textarea
+            id="imp-text"
+            class="form-control"
+            rows="6"
+            required
+            placeholder="Collez ici le texte complet de l'annonce (missions, profil recherché, email ou contact WhatsApp)..."
+          ></textarea>
+        </div>
+
+        <div class="modal-footer-actions">
+          <button type="button" class="btn btn-outline" data-close-modal="modal-importer">Annuler</button>
+          <button type="submit" class="btn btn-primary">Analyser et ajouter au classement</button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <script type="module" src="js/app.js"></script>
+</body>
+</html>

@@ -1,0 +1,24 @@
+{
+  "name": "door-waar",
+  "version": "1.0.0",
+  "description": "Door Waar — Plateforme intelligente d'agrégation, de résumé et de priorisation d'offres d'emploi au Sénégal et en télétravail international.",
+  "type": "module",
+  "scripts": {
+    "scrape": "node scraper/fetch-jobs.mjs",
+    "test": "node --test tests/scoring.test.mjs",
+    "serve": "node server.mjs"
+  },
+  "keywords": [
+    "emploi",
+    "senegal",
+    "dakar",
+    "remote",
+    "job-aggregator",
+    "ai",
+    "github-pages"
+  ],
+  "license": "MIT",
+  "engines": {
+    "node": ">=20.0.0"
+  }
+}

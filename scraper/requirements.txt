@@ -1,0 +1,5 @@
+python-jobspy>=1.1.75
+huggingface_hub>=0.26.0
+numpy>=1.26.0
+# Optionnel pour extraction Markdown / LLM avancée :
+# crawl4ai>=0.4.0
