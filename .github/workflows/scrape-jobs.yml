@@ -41,8 +41,10 @@ jobs:
           HF_TOKEN: ${{ secrets.HF_TOKEN }}
         run: python scraper/jobspy_hf_enricher.py
 
-      - name: Recalculer les scores de priorité
-        run: node scraper/fetch-jobs.mjs
+      - name: Recalculer les scores et vérifier les tests qualité
+        run: |
+          node scraper/fetch-jobs.mjs
+          node --test tests/scoring.test.mjs
 
       - name: Publier les nouvelles offres sur GitHub Pages
         run: |

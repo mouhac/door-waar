@@ -1,8 +1,8 @@
 {
   "platform": "Door Waar",
-  "updatedAt": "2026-12-02T22:58:19.816Z",
-  "totalJobs": 105,
-  "liveFetchedCount": 101,
+  "updatedAt": "2026-12-02T23:13:13.436Z",
+  "totalJobs": 46,
+  "liveFetchedCount": 0,
   "allDirectLinks": true,
   "prioritySites": [
     "https://senjob.com/",
@@ -12,53 +12,53 @@
   ],
   "sources": [
     {
-      "name": "Senjob",
-      "tier": 1,
-      "status": "ok",
-      "count": 20,
-      "liveCount": 18
-    },
-    {
       "name": "Expat-Dakar",
       "tier": 1,
       "status": "ok",
-      "count": 16,
-      "liveCount": 16
+      "count": 11,
+      "liveCount": 0
+    },
+    {
+      "name": "Senjob",
+      "tier": 1,
+      "status": "ok",
+      "count": 11,
+      "liveCount": 0
     },
     {
       "name": "CoinAfrique",
       "tier": 1,
-      "status": "ok",
-      "count": 14,
-      "liveCount": 14
-    },
-    {
-      "name": "Concoursn",
-      "tier": 2,
-      "status": "ok",
-      "count": 31,
-      "liveCount": 31
-    },
-    {
-      "name": "Arbeitnow",
-      "tier": 2,
-      "status": "ok",
-      "count": 8,
-      "liveCount": 6
-    },
-    {
-      "name": "Jobicy",
-      "tier": 2,
-      "status": "ok",
-      "count": 8,
-      "liveCount": 8
+      "status": "fallback",
+      "count": 9,
+      "liveCount": 0
     },
     {
       "name": "Remotive",
       "tier": 2,
-      "status": "ok",
-      "count": 8,
-      "liveCount": 8
+      "status": "fallback",
+      "count": 5,
+      "liveCount": 0
+    },
+    {
+      "name": "Concoursn",
+      "tier": 2,
+      "status": "fallback",
+      "count": 4,
+      "liveCount": 0
+    },
+    {
+      "name": "Arbeitnow",
+      "tier": 2,
+      "status": "fallback",
+      "count": 4,
+      "liveCount": 0
+    },
+    {
+      "name": "Jobicy",
+      "tier": 2,
+      "status": "fallback",
+      "count": 2,
+      "liveCount": 0
     }
   ]
 }

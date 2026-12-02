@@ -28,7 +28,8 @@ import {
   buildSmartSummary,
   normalizeText,
   sanitizeUrl,
-  isDirectOfferUrl
+  isDirectOfferUrl,
+  detectDomains
 } from '../js/scoring.js';
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
@@ -110,15 +111,16 @@ function htmlToStructuredText(html = '') {
     .trim();
 }
 
+const EXCLUDED_TITLE_PATTERNS = [
+  /\b(chauffeur|conducteur|coursier|livreur|cuisinier|cuisiniere|femme de menage|menagere|gardien|vigile|macon|soudeur|plombier|electricien batiment|nounou|baby[- ]sitter|atelier de couture|grand recapitulatif|les candidatures sont ouvertes|productrice arraw)\b/i
+];
+
 function isRelevantJob(title = '', desc = '') {
-  const norm = normalizeText(`${title} ${desc}`);
-  return RELEVANT_KEYWORDS.some((kw) => {
-    const nkw = normalizeText(kw);
-    if (nkw.length <= 2) {
-      return new RegExp(`(^|[^a-z0-9])${nkw}([^a-z0-9]|$)`).test(norm);
-    }
-    return norm.includes(nkw);
-  });
+  const normTitle = normalizeText(title);
+  if (EXCLUDED_TITLE_PATTERNS.some((rx) => rx.test(normTitle))) return false;
+  // Une offre est retenue si elle appartient clairement à au moins un de nos 7 domaines cibles
+  const domains = detectDomains(title, desc);
+  return domains.length > 0;
 }
 
 function extractEmail(text = '') {
@@ -577,20 +579,25 @@ async function enrichWithHuggingFace(job) {
 }
 
 function deduplicateJobs(jobs) {
-  const map = new Map();
+  const byUrl = new Map();
   for (const job of jobs) {
-    // Rejet strict de toute offre sans lien direct vers la fiche précise
     if (!isDirectOfferUrl(job.url)) continue;
-
     const key = job.url.toLowerCase();
-    const existing = map.get(key);
-    if (!existing) {
-      map.set(key, job);
-    } else if ((job.description || '').length > (existing.description || '').length) {
-      map.set(key, { ...existing, ...job });
+    const existing = byUrl.get(key);
+    if (!existing || (job.description || '').length > (existing.description || '').length) {
+      byUrl.set(key, job);
     }
   }
-  return Array.from(map.values());
+  // Dédoublonnage secondaire par titre normalisé + source (ex: reposts Senjob)
+  const byTitleSource = new Map();
+  for (const job of byUrl.values()) {
+    const key = `${normalizeText(job.source)}|${normalizeText(job.title)}`;
+    const existing = byTitleSource.get(key);
+    if (!existing || (job.description || '').length > (existing.description || '').length) {
+      byTitleSource.set(key, job);
+    }
+  }
+  return Array.from(byTitleSource.values());
 }
 
 async function run() {
@@ -600,8 +607,10 @@ async function run() {
   try {
     const raw = await fs.readFile(DATA_PATH, 'utf8');
     const parsed = JSON.parse(raw);
-    // Ne garder du cache QUE les offres disposant d'un vrai lien direct (deep-link)
-    existingJobs = (Array.isArray(parsed.jobs) ? parsed.jobs : []).filter((j) => isDirectOfferUrl(j.url));
+    // Ne garder du cache QUE les offres pertinentes disposant d'un vrai lien direct (deep-link)
+    existingJobs = (Array.isArray(parsed.jobs) ? parsed.jobs : []).filter(
+      (j) => isDirectOfferUrl(j.url) && isRelevantJob(j.title, j.description)
+    );
   } catch {
     existingJobs = [];
   }

@@ -6,6 +6,7 @@ import {
   analyzeRawJobPost,
   sanitizeUrl,
   isDirectOfferUrl,
+  detectDomains,
   formatStructuredDescription
 } from './scoring.js';
 import { buildSocialRadarChannels } from './social-radar.js';
@@ -300,6 +301,20 @@ function renderJobs() {
   document.getElementById('saved-count').textContent = String(trackedCount);
   document.getElementById('results-count-badge').textContent = `${ranked.length} offre${ranked.length > 1 ? 's' : ''}`;
   document.getElementById('btn-reset-filters-inline').hidden = !hasActiveFilters();
+
+  const resultsTitle = document.getElementById('results-title');
+  const resultsSubtitle = document.getElementById('results-subtitle');
+  if (state.filters.domain !== 'all') {
+    const activeDomain = DOMAIN_CATALOG.find((d) => d.id === state.filters.domain);
+    resultsTitle.textContent = activeDomain ? `Offres — ${activeDomain.label}` : 'Offres du jour';
+    resultsSubtitle.textContent = `Affichage strict des offres spécifiques à la catégorie « ${activeDomain?.label || state.filters.domain} ».`;
+  } else if (state.filters.workMode === 'remote') {
+    resultsTitle.textContent = 'Offres — Télétravail & Remote';
+    resultsSubtitle.textContent = 'Postes 100% à distance accessibles depuis le Sénégal et à l’international.';
+  } else {
+    resultsTitle.textContent = 'Offres du jour';
+    resultsSubtitle.textContent = "Classées par ordre de priorité selon l'adéquation avec votre profil et l'ouverture aux certifications.";
+  }
 
   const grid = document.getElementById('jobs-grid');
   const empty = document.getElementById('empty-state');
@@ -748,7 +763,9 @@ async function syncLivePublicApis() {
     try {
       const items = await fn();
       for (const item of items) {
-        if (item.url && !existingUrls.has(item.url)) {
+        const hasValidLink = isDirectOfferUrl(item.url);
+        const matchedDomains = detectDomains(item.title, item.description);
+        if (hasValidLink && matchedDomains.length > 0 && !existingUrls.has(item.url)) {
           state.jobs.unshift(item);
           existingUrls.add(item.url);
           added += 1;
@@ -850,8 +867,17 @@ function bindEvents() {
     if (!card) return;
     const { categoryType, categoryValue } = card.dataset;
 
+    state.filters.onlySaved = false;
+    document.getElementById('btn-only-saved').setAttribute('aria-pressed', 'false');
+
     if (categoryType === 'domain') {
-      state.filters.domain = state.filters.domain === categoryValue ? 'all' : categoryValue;
+      const nextDomain = state.filters.domain === categoryValue ? 'all' : categoryValue;
+      state.filters.domain = nextDomain;
+      if (nextDomain !== 'all' && state.filters.workMode === 'remote') {
+        state.filters.workMode = 'all';
+        document.getElementById('hero-zone-select').value = 'all';
+        document.getElementById('filter-workmode').value = 'all';
+      }
       document.getElementById('hero-domain-select').value = state.filters.domain;
     } else if (categoryType === 'remote') {
       const nextMode = state.filters.workMode === 'remote' ? 'all' : 'remote';

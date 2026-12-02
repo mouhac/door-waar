@@ -11,12 +11,16 @@ export const DOMAIN_CATALOG = [
     shortLabel: 'Social Media',
     icon: 'megaphone',
     color: '#3C65F5',
-    keywords: [
-      'community manager', 'social media', 'réseaux sociaux', 'reseaux sociaux',
-      'tiktok', 'instagram', 'facebook', 'meta ads', 'publicité', 'publicite',
-      'calendrier éditorial', 'calendrier editorial', 'créateur de contenu',
-      'createur de contenu', 'animation communauté', 'communication digitale',
-      'marketing digital', 'ads', 'live', 'influence'
+    titleKeywords: [
+      'community manager', 'community management', 'social media', 'reseaux sociaux',
+      'createur de contenu', 'creatrice de contenu', 'content creator', 'tiktok',
+      'marketing digital', 'publicite digitale', 'media buyer', 'traffic manager'
+    ],
+    bodyKeywords: [
+      'community manager', 'community management', 'social media', 'calendrier editorial',
+      'animation des reseaux', 'gestion des reseaux sociaux', 'meta ads', 'facebook ads',
+      'tiktok', 'instagram', 'createur de contenu', 'creatrice de contenu',
+      'marketing digital', 'campagnes publicitaires', 'moderation des communautes'
     ]
   },
   {
@@ -25,10 +29,14 @@ export const DOMAIN_CATALOG = [
     shortLabel: 'WordPress',
     icon: 'globe',
     color: '#3C65F5',
-    keywords: [
-      'wordpress', 'woocommerce', 'elementor', 'webmaster', 'site web',
-      'site internet', 'cms', 'seo', 'référencement', 'referencement',
-      'landing page', 'tunnel de vente', 'e-commerce', 'ecommerce', 'vitrine'
+    titleKeywords: [
+      'wordpress', 'woocommerce', 'elementor', 'webmaster', 'web designer',
+      'webdesigner', 'integrateur web', 'seo', 'shopify', 'prestashop'
+    ],
+    bodyKeywords: [
+      'wordpress', 'woocommerce', 'elementor', 'webmaster', 'web designer',
+      'integrateur web', 'creation de site', 'refonte de site', 'administration de site',
+      'referencement naturel', 'optimisation seo', 'tunnels de vente', 'cms'
     ]
   },
   {
@@ -37,11 +45,16 @@ export const DOMAIN_CATALOG = [
     shortLabel: 'IA & Auto',
     icon: 'cpu',
     color: '#3C65F5',
-    keywords: [
-      'intelligence artificielle', 'ia', 'ai', 'llm', 'chatgpt', 'rag',
-      'automatisation', 'automation', 'n8n', 'make', 'zapier', 'no-code',
-      'nocode', 'agent ia', 'chatbot', 'assistant conversationnel', 'prompt',
-      'machine learning', 'deep learning', 'nlp', 'ia générative', 'generative ai'
+    titleKeywords: [
+      'intelligence artificielle', 'ia', 'ai', 'automatisation', 'automation',
+      'machine learning', 'deep learning', 'llm', 'n8n', 'zapier', 'chatbot',
+      'generative ai', 'ia generative', 'prompt engineer', 'no-code', 'nocode'
+    ],
+    bodyKeywords: [
+      'intelligence artificielle', 'ia generative', 'generative ai', 'machine learning',
+      'deep learning', 'llm', 'chatgpt', 'openai', 'claude', 'n8n', 'zapier',
+      'make.com', 'power automate', 'automatisation des taches', 'automatisation des processus',
+      'assistant conversationnel', 'chatbot', 'agent ia', 'solutions ia', 'rag'
     ]
   },
   {
@@ -50,11 +63,16 @@ export const DOMAIN_CATALOG = [
     shortLabel: 'Vidéo & Motion',
     icon: 'film-strip',
     color: '#3C65F5',
-    keywords: [
-      'montage vidéo', 'montage video', 'monteur vidéo', 'monteur video',
-      'motion design', 'motion designer', 'after effects', 'premiere pro',
-      'capcut', 'reels', 'shorts', 'vidéo', 'video', 'audiovisuel',
-      'graphiste', 'designer digital', 'canva', 'adobe', 'tournage'
+    titleKeywords: [
+      'montage video', 'monteur video', 'motion design', 'motion designer',
+      'after effects', 'premiere pro', 'graphiste', 'infographiste', 'infographie',
+      'designer digital', 'audiovisuel', 'videaste', 'youtube', 'studio graphique'
+    ],
+    bodyKeywords: [
+      'montage video', 'monteur video', 'motion design', 'after effects',
+      'premiere pro', 'capcut', 'graphiste', 'infographiste', 'infographie',
+      'audiovisuel', 'tournage', 'reels', 'shorts', 'youtube', 'studio graphique',
+      'creation de visuels', 'retouche photo', 'canva'
     ]
   },
   {
@@ -63,11 +81,18 @@ export const DOMAIN_CATALOG = [
     shortLabel: 'Dev Apps',
     icon: 'code',
     color: '#3C65F5',
-    keywords: [
-      'développeur', 'developpeur', 'developer', 'application', 'app mobile',
-      'full stack', 'fullstack', 'frontend', 'backend', 'javascript', 'react',
-      'flutter', 'node', 'python', 'php', 'laravel', 'api', 'html', 'css',
-      'informatique', 'software', 'technicien informatique'
+    titleKeywords: [
+      'developpeur', 'developer', 'full stack', 'fullstack', 'front-end', 'frontend',
+      'back-end', 'backend', 'software engineer', 'ingenieur logiciel', 'programmeur',
+      'flutter', 'react', 'angular', 'vue.js', 'node.js', 'laravel', 'php', 'python',
+      'java', '.net', 'application mobile', 'technicien it', 'responsable informatique',
+      'expert informatique'
+    ],
+    bodyKeywords: [
+      'developpeur', 'developpement web', 'developpement d applications', 'application mobile',
+      'full stack', 'fullstack', 'javascript', 'typescript', 'react', 'vue.js', 'angular',
+      'flutter', 'node.js', 'laravel', 'symfony', 'django', 'spring boot', 'php',
+      'python', 'html', 'css', 'integration api', 'architecture logicielle'
     ]
   },
   {
@@ -76,11 +101,17 @@ export const DOMAIN_CATALOG = [
     shortLabel: 'Data & BI',
     icon: 'chart-bar',
     color: '#3C65F5',
-    keywords: [
-      'power bi', 'powerbi', 'excel', 'data scientist', 'data analyst',
-      'données', 'donnees', 'reporting', 'tableau de bord', 'tableaux de bord',
-      'kpi', 'bi', 'business intelligence', 'sql', 'power platform', 'statistique',
-      'contrôle de gestion', 'base de données'
+    titleKeywords: [
+      'power bi', 'powerbi', 'power platform', 'data scientist', 'data analyst',
+      'data engineer', 'data officer', 'head of data', 'base de donnees',
+      'business intelligence', 'analyste de donnees', 'controleur de gestion',
+      'controle de gestion', 'excel', 'sql', 'bi'
+    ],
+    bodyKeywords: [
+      'power bi', 'powerbi', 'power platform', 'data scientist', 'data analyst',
+      'data engineer', 'business intelligence', 'tableaux de bord', 'tableau de bord',
+      'base de donnees', 'bases de donnees', 'excel avance', 'reporting financier',
+      'sql', 'pyspark', 'kpi', 'analyse de donnees'
     ]
   },
   {
@@ -89,11 +120,17 @@ export const DOMAIN_CATALOG = [
     shortLabel: 'Polyvalent',
     icon: 'briefcase',
     color: '#3C65F5',
-    keywords: [
-      'polyvalent', 'polyvalente', 'assistant digital', 'chargé de communication',
-      'charge de communication', 'école', 'ecole', 'institut', 'formation',
-      'appui aux programmes', 'pme', 'startup', 'agence', 'couteau suisse',
-      'digital', 'multimédia', 'multimedia', 'communication'
+    titleKeywords: [
+      'polyvalent', 'polyvalente', 'assistant digital', 'assistant administratif',
+      'assistante', 'assistant', 'charge de communication', 'appui aux programmes',
+      'ecole', 'institut', 'support commercial', 'agent commercial', 'commerciale',
+      'teleconseiller', 'operateur de saisie', 'gestionnaire', 'coordinateur'
+    ],
+    bodyKeywords: [
+      'polyvalent', 'polyvalente', 'appui administratif', 'appui aux programmes',
+      'ecole superieure', 'institut prive', 'support client', 'relation client',
+      'secretariat', 'back-office', 'gestion administrative', 'suivi commercial',
+      'couteau suisse', 'multitache'
     ]
   }
 ];
@@ -174,34 +211,51 @@ export function isDirectOfferUrl(url) {
   }
 }
 
+function matchesKeyword(normText, rawKw) {
+  const nkw = normalizeText(rawKw);
+  if (!nkw) return false;
+  // Bornes de mots strictes pour éviter les faux positifs par sous-chaîne
+  const boundaryPattern = `(^|[^a-z0-9])${escapeRegExp(nkw)}([^a-z0-9]|$)`;
+  return new RegExp(boundaryPattern, 'i').test(normText);
+}
+
 /**
- * Détecte automatiquement les domaines d'une offre à partir de son titre et texte.
+ * Détecte avec haute précision les domaines spécifiques d'une offre.
+ * Recalcule toujours proprement depuis le titre + description (ne reprend jamais
+ * d'anciennes catégories bruitées) :
+ *  - Un mot-clé de poste dans le TITRE (+4 pts) qualifie immédiatement le domaine.
+ *  - Dans la DESCRIPTION seule, il faut au moins 2 signaux distincts (+2 pts chacun => >= 4 pts)
+ *    pour éviter les faux positifs isolés (ex: mention "site web" ou "Excel" en bas de page).
  */
-export function detectDomains(title = '', description = '', existingDomains = []) {
+export function detectDomains(title = '', description = '') {
   const normTitle = normalizeText(title);
-  const normBody = normalizeText(`${title} ${description}`);
-  const detected = new Set(Array.isArray(existingDomains) ? existingDomains : []);
+  const normDesc = normalizeText(description);
+  const scored = [];
 
   for (const domain of DOMAIN_CATALOG) {
-    let hits = 0;
-    for (const kw of domain.keywords) {
-      const nkw = normalizeText(kw);
-      // Eviter faux positifs sur mots tres courts comme "ia", "ai", "bi"
-      const regex = nkw.length <= 3
-        ? new RegExp(`(^|[^a-z0-9])${escapeRegExp(nkw)}([^a-z0-9]|$)`, 'i')
-        : new RegExp(escapeRegExp(nkw), 'i');
-      if (regex.test(normTitle)) hits += 2;
-      else if (regex.test(normBody)) hits += 1;
+    let score = 0;
+    const matchedTitle = (domain.titleKeywords || []).some((kw) => matchesKeyword(normTitle, kw));
+    if (matchedTitle) score += 4;
+
+    let bodyHits = 0;
+    for (const kw of (domain.bodyKeywords || [])) {
+      if (matchesKeyword(normDesc, kw)) {
+        bodyHits += 1;
+        if (bodyHits >= 3) break;
+      }
     }
-    if (hits >= 1) {
-      detected.add(domain.id);
+    score += bodyHits * 2;
+
+    if (score >= 4) {
+      scored.push({ id: domain.id, score, titleHit: matchedTitle });
     }
   }
 
-  if (detected.size === 0) {
-    detected.add('polyvalent-digital');
-  }
-  return Array.from(detected);
+  // Trier par pertinence décroissante (les correspondances titre en premier)
+  scored.sort((a, b) => (Number(b.titleHit) - Number(a.titleHit)) || (b.score - a.score));
+
+  // Conserver au maximum les 3 domaines les plus fidèles au poste
+  return scored.slice(0, 3).map((s) => s.id);
 }
 
 /**
@@ -307,7 +361,7 @@ export function getJobAgeDays(publishedAt, now = new Date()) {
  * Calcule le score de priorité (0 à 100) et explique les raisons du classement.
  */
 export function scoreJobForProfile(job, profile = DEFAULT_USER_PROFILE, now = new Date()) {
-  const domains = detectDomains(job.title, job.description, job.domains);
+  const domains = detectDomains(job.title, job.description);
   const skills = job.skills && job.skills.length > 0
     ? job.skills
     : extractSkills(`${job.title} ${job.description}`);

@@ -8,6 +8,7 @@ import {
   sanitizeUrl,
   isDirectOfferUrl,
   formatStructuredDescription,
+  detectDomains,
   generateApplicationPitch
 } from '../js/scoring.js';
 
@@ -110,4 +111,27 @@ test('Structure une description brute en paragraphes aérés et puces lisibles',
   const res = formatStructuredDescription(raw);
   assert.ok(res.paragraphs.length >= 2);
   assert.ok(res.bullets.length >= 2);
+});
+
+test('Classe chaque catégorie avec précision sans faux positifs (ex: IA ne capture pas une offre comptable ou commerciale)', () => {
+  const comptable = detectDomains(
+    'Personnel Comptable (Dakar)',
+    'Formation Bac+3 en comptabilité. Déposez votre CV sur notre site web pour make a difference.'
+  );
+  assert.equal(comptable.includes('ia-automatisation'), false);
+  assert.equal(comptable.includes('wordpress-web'), false);
+  assert.equal(comptable.includes('dev-apps'), false);
+
+  const iaJob = detectDomains(
+    'Senior AI Engineer & Automatisation n8n',
+    'Conception d agents IA, LLM, RAG et automatisation des processus.'
+  );
+  assert.equal(iaJob.includes('ia-automatisation'), true);
+
+  const wpJob = detectDomains(
+    'Webmaster WordPress & SEO',
+    'Administration WordPress, Elementor, WooCommerce et référencement naturel.'
+  );
+  assert.equal(wpJob.includes('wordpress-web'), true);
+  assert.equal(wpJob.includes('ia-automatisation'), false);
 });
