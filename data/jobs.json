@@ -1,9 +1,9 @@
 {
   "meta": {
     "platform": "Door Waar",
-    "updatedAt": "2026-12-02T23:13:13.436Z",
-    "totalJobs": 46,
-    "liveFetchedCount": 0,
+    "updatedAt": "2026-12-03T22:41:25.066Z",
+    "totalJobs": 68,
+    "liveFetchedCount": 47,
     "allDirectLinks": true,
     "prioritySites": [
       "https://senjob.com/",
@@ -13,14 +13,14 @@
     ],
     "sources": [
       {
-        "name": "Expat-Dakar",
+        "name": "Senjob",
         "tier": 1,
         "status": "ok",
-        "count": 11,
-        "liveCount": 0
+        "count": 16,
+        "liveCount": 18
       },
       {
-        "name": "Senjob",
+        "name": "Expat-Dakar",
         "tier": 1,
         "status": "ok",
         "count": 11,
@@ -29,35 +29,42 @@
       {
         "name": "CoinAfrique",
         "tier": 1,
-        "status": "fallback",
+        "status": "ok",
         "count": 9,
-        "liveCount": 0
-      },
-      {
-        "name": "Remotive",
-        "tier": 2,
-        "status": "fallback",
-        "count": 5,
-        "liveCount": 0
-      },
-      {
-        "name": "Concoursn",
-        "tier": 2,
-        "status": "fallback",
-        "count": 4,
-        "liveCount": 0
+        "liveCount": 9
       },
       {
         "name": "Arbeitnow",
         "tier": 2,
-        "status": "fallback",
-        "count": 4,
-        "liveCount": 0
+        "status": "ok",
+        "count": 10,
+        "liveCount": 6
+      },
+      {
+        "name": "Remotive",
+        "tier": 2,
+        "status": "ok",
+        "count": 8,
+        "liveCount": 8
       },
       {
         "name": "Jobicy",
         "tier": 2,
-        "status": "fallback",
+        "status": "ok",
+        "count": 7,
+        "liveCount": 5
+      },
+      {
+        "name": "Concoursn",
+        "tier": 2,
+        "status": "ok",
+        "count": 5,
+        "liveCount": 1
+      },
+      {
+        "name": "Linkedin (JobSpy)",
+        "tier": 2,
+        "status": "cached",
         "count": 2,
         "liveCount": 0
       }
@@ -101,6 +108,40 @@
       "defaultScore": 99
     },
     {
+      "id": "coinafrique-live-6050979",
+      "title": "Offre d'emploi - Commerciale",
+      "company": "Annonceur CoinAfrique",
+      "location": "Medina, Dakar, Sénégal",
+      "region": "senegal",
+      "workMode": "onsite",
+      "contractType": "CDI / CDD",
+      "source": "CoinAfrique",
+      "sourceCategory": "priority-senegal",
+      "publishedAt": "2026-12-03",
+      "deadline": null,
+      "url": "https://sn.coinafrique.com/annonce/offres-demploi/offre-demploi-commerciale-6050979",
+      "applyEmail": null,
+      "applyPhone": null,
+      "description": "Nous recherchons une personne dynamique, créative et motivée pour rejoindre notre équipe.\n\nmissions :\n• création de contenus (photos, vidéos, publications)\n• animation de lives tiktok et présentation des produits\n• réponse aux messages clients sur whatsapp et les réseaux sociaux\n• suivi commercial et développement de la clientèle\n\nprofil recherché :\n• excellente présentation et aisance à l’oral\n• maîtrise des réseaux sociaux et des outils de création de contenu\n• sens du commerce et du service client\n• réactivité, organisation et créativité\n• une expérience dans la vente ou le community management est un atout",
+      "domains": [
+        "polyvalent-digital",
+        "community-social"
+      ],
+      "skills": [
+        "Community Management",
+        "Social Media",
+        "TikTok",
+        "Montage Vidéo",
+        "Excel avancé",
+        "React"
+      ],
+      "educationLevel": "sans-diplome",
+      "educationLabel": "Compétences & Portfolio prioritaires",
+      "certificationsAccepted": true,
+      "aiSummary": "Nous recherchons une personne dynamique, créative et motivée pour rejoindre notre équipe.",
+      "defaultScore": 94
+    },
+    {
       "id": "expatdakar-live-6874061",
       "title": "OFFRE D’EMPLOI – WEBMASTER",
       "company": "WEBMASTER. B-INTECH",
@@ -133,40 +174,6 @@
       "educationLabel": "Compétences & Portfolio prioritaires",
       "certificationsAccepted": true,
       "aiSummary": "B-INTECH recrute un(e) Webmaster Dans le cadre du développement de ses activités et du renforcement de sa présence digitale, notre entreprise recherche un(e) Webmaster dynamique, créatif(ve) et polyvalent(e) pour assurer la gestion, l'administration et l'animation de ses plateformes numériques.",
-      "defaultScore": 94
-    },
-    {
-      "id": "coinafrique-live-6050979",
-      "title": "Offre d'emploi - Commerciale",
-      "company": "Annonceur CoinAfrique",
-      "location": "Medina, Dakar, Sénégal",
-      "region": "senegal",
-      "workMode": "onsite",
-      "contractType": "CDI / CDD",
-      "source": "CoinAfrique",
-      "sourceCategory": "priority-senegal",
-      "publishedAt": "2026-12-02",
-      "deadline": null,
-      "url": "https://sn.coinafrique.com/annonce/offres-demploi/offre-demploi-commerciale-6050979",
-      "applyEmail": null,
-      "applyPhone": null,
-      "description": "Nous recherchons une personne dynamique, créative et motivée pour rejoindre notre équipe.\n\nmissions :\n• création de contenus (photos, vidéos, publications)\n• animation de lives tiktok et présentation des produits\n• réponse aux messages clients sur whatsapp et les réseaux sociaux\n• suivi commercial et développement de la clientèle\n\nprofil recherché :\n• excellente présentation et aisance à l’oral\n• maîtrise des réseaux sociaux et des outils de création de contenu\n• sens du commerce et du service client\n• réactivité, organisation et créativité\n• une expérience dans la vente ou le community management est un atout",
-      "domains": [
-        "polyvalent-digital",
-        "community-social"
-      ],
-      "skills": [
-        "Community Management",
-        "Social Media",
-        "TikTok",
-        "Montage Vidéo",
-        "Excel avancé",
-        "React"
-      ],
-      "educationLevel": "sans-diplome",
-      "educationLabel": "Compétences & Portfolio prioritaires",
-      "certificationsAccepted": true,
-      "aiSummary": "Nous recherchons une personne dynamique, créative et motivée pour rejoindre notre équipe.",
       "defaultScore": 94
     },
     {
@@ -269,7 +276,7 @@
       "contractType": "CDI / CDD",
       "source": "Senjob",
       "sourceCategory": "priority-senegal",
-      "publishedAt": "2026-12-02",
+      "publishedAt": "2026-12-03",
       "deadline": null,
       "url": "https://senjob.com/jobseekers/technicien-ne--it-polyvalent-e--–-cloud,-support---solutions-ia_e_164999.html",
       "applyEmail": null,
@@ -286,6 +293,37 @@
       "educationLabel": "Compétences & Portfolio prioritaires",
       "certificationsAccepted": true,
       "aiSummary": "Technicien(ne) IT Polyvalent(e) – Cloud, Support & Solutions IA — Offre publiée sur Senjob (Dakar, Sénégal).",
+      "defaultScore": 91
+    },
+    {
+      "id": "arbeitnow-social-media-content-marketing-manager-minijob-werkstudent-oder-freelance-berlin-242671",
+      "title": "Social Media & Content Marketing Manager (m/w/d) – Minijob, Werkstudent oder Freelance",
+      "company": "SnagZip",
+      "location": "Berlin (Remote)",
+      "region": "international",
+      "workMode": "remote",
+      "contractType": "Minijob (geringfügige beschäftigung) / side / berufseinstieg",
+      "source": "Arbeitnow",
+      "sourceCategory": "remote-international",
+      "publishedAt": "2026-12-03",
+      "url": "https://www.arbeitnow.com/jobs/companies/snagzip/social-media-content-marketing-manager-minijob-werkstudent-oder-freelance-berlin-242671",
+      "description": "Über uns\n\nSnagZip (https://snagzip.com) ist eine wachsende deutschsprachige Plattform für geprüfte Deals, Preisvergleiche und Kauf-Ratgeber. Produkt und Technik stehen – jetzt bauen wir gezielt unsere organische Reichweite über Social Media und Content-Marketing aus. Dafür suchen wir ab sofort eine kreative und umsetzungsstarke Verstärkung (m/w/d) im 100 % Remote-Modell (ca. 6–10 Stunden pro Woche oder projektbasiert).\n\nAufgaben\n\n• Konzeption und Erstellung aufmerksamkeitsstarker Kurzvideos (TikTok, Instagram Reels, YouTube Shorts) sowie grafischer Posts (Pinterest, X) zu aktuellen Top-Deals und Spartipps\n\n• Testen neuer Hooks, Formate und Posting-Zeiten, um kontinuierlich mehr relevante Besucher auf SnagZip.com zu bringen\n\n• Pflege eines einfachen Redaktionsplans in direkter Abstimmung mit dem Gründer\n\n• Reaktion auf Kommentare unter unseren Social-Media-Beiträgen und Förderung des Austauschs\n\n• Einfache Auswertung von Aufrufen, Klicks und Engagement, um erfolgreiche Themen gezielt auszubauen\n\nDein Profil\n\n• Erste praktische Erfahrung im Aufbau oder in der Betreuung von Social-Media-Kanälen (TikTok, Instagram, YouTube Shorts oder Pinterest – im Studium, beruflich oder über eigene Projekte)\n\n• Sicherer Umgang mit einfachen Video- und Grafik-Tools (z. B. CapCut, Canva oder vergleichbar)\n\n• Sehr gute Deutschkenntnisse und ein natürlicher, glaubwürdiger Ausdruck ohne Werbefloskeln\n\n• Eigenständige, verlässliche und zielorientierte Arbeitsweise im Homeoffice\n\nWas wir bieten\n\n• 10",
+      "domains": [
+        "community-social",
+        "video-motion"
+      ],
+      "skills": [
+        "Social Media",
+        "TikTok",
+        "Instagram",
+        "Montage Vidéo",
+        "CapCut",
+        "Canva"
+      ],
+      "educationLevel": "sans-diplome",
+      "educationLabel": "Compétences & Portfolio prioritaires",
+      "certificationsAccepted": true,
+      "aiSummary": "Über uns SnagZip (https://snagzip.com) ist eine wachsende deutschsprachige Plattform für geprüfte Deals, Preisvergleiche und Kauf-Ratgeber. Produkt und Technik stehen – jetzt bauen wir gezielt unsere organische Reichweite über Social Media und Content-Marketing aus.",
       "defaultScore": 91
     },
     {
@@ -329,7 +367,7 @@
       "contractType": "CDI / CDD",
       "source": "CoinAfrique",
       "sourceCategory": "priority-senegal",
-      "publishedAt": "2026-12-02",
+      "publishedAt": "2026-12-03",
       "deadline": null,
       "url": "https://sn.coinafrique.com/annonce/offres-demploi/community-manager-5947984",
       "applyEmail": null,
@@ -362,7 +400,7 @@
       "contractType": "Stage",
       "source": "CoinAfrique",
       "sourceCategory": "priority-senegal",
-      "publishedAt": "2026-12-02",
+      "publishedAt": "2026-12-03",
       "deadline": null,
       "url": "https://sn.coinafrique.com/annonce/offres-demploi/recrutement-community-manager-stagiaire-h-f-5878507",
       "applyEmail": null,
@@ -419,7 +457,7 @@
       "contractType": "CDI / CDD",
       "source": "Senjob",
       "sourceCategory": "priority-senegal",
-      "publishedAt": "2026-12-02",
+      "publishedAt": "2026-12-03",
       "deadline": null,
       "url": "https://senjob.com/jobseekers/développeur-power-platform_e_164998.html",
       "applyEmail": null,
@@ -436,6 +474,35 @@
       "educationLabel": "Compétences & Portfolio prioritaires",
       "certificationsAccepted": true,
       "aiSummary": "Cette structure recrute un(e) Développeur Power Platform (basé à Dakar, Sénégal, CDI / CDD). Compétences clés repérées : Power Platform. Profil orienté compétences pratiques et certifications bienvenu.",
+      "defaultScore": 88
+    },
+    {
+      "id": "expatdakar-live-6865136",
+      "title": "Assistante Commerciale/Animatrice LIVE TIKTOK",
+      "company": "BOUTIQUE AFRICAINE OFFICIELLE",
+      "location": "Dakar, Sénégal",
+      "region": "senegal",
+      "workMode": "onsite",
+      "contractType": "CDI / CDD",
+      "source": "Expat-Dakar",
+      "sourceCategory": "priority-senegal",
+      "publishedAt": "2026-12-02",
+      "deadline": null,
+      "url": "https://www.expat-dakar.com/annonce/assistante-commercialeanimatrice-live-tiktok-6865136",
+      "applyEmail": null,
+      "applyPhone": null,
+      "description": "BOUTIQUE AFRICAINE OFFICIELLE recrute une jeune fille dynamique et motivée !\n\nNous recherchons une jeune fille sérieuse, présentable et à l'aise devant la caméra pour animer des lives TikTok et participer à la vente de nos produits.\n\nMissions principales :\n\n• Animer des lives TikTok pour présenter et vendre nos produits.\n\n• Accueillir et conseiller les clients.\n\n• Prendre les commandes des clients.\n\n• Répondre aux appels et aux messages.\n\nProfil recherché :\n\n• Niveau BFEM ou Bac maximum\n\n• Bonne expression orale en français.\n\n• À l'aise devant la caméra et capable de parler avec assurance.\n\n• Dynamique, souriante, honnête et ponctuelle.\n\n• Une expérience dans la vente ou les lives TikTok serait un atout.\n\nLieu de travail : Dakar, Sénégal.\n\nHabitant:parcelles, soprim, pattes d'oie et alentours\n\nCandidature : Les personnes intéressées sont invitées à envoyer leur CV et une photo récente par WhatsApp\n\nPas d'appel",
+      "domains": [
+        "community-social",
+        "polyvalent-digital"
+      ],
+      "skills": [
+        "TikTok"
+      ],
+      "educationLevel": "sans-diplome",
+      "educationLabel": "Compétences & Portfolio prioritaires",
+      "certificationsAccepted": true,
+      "aiSummary": "BOUTIQUE AFRICAINE OFFICIELLE recrute une jeune fille dynamique et motivée ! Nous recherchons une jeune fille sérieuse, présentable et à l'aise devant la caméra pour animer des lives TikTok et participer à la vente de nos produits. Missions principales : Animer des lives TikTok pour présenter et vendre nos produits.",
       "defaultScore": 88
     },
     {
@@ -468,36 +535,7 @@
       "educationLabel": "Compétences & Portfolio prioritaires",
       "certificationsAccepted": true,
       "aiSummary": "Recruteur via Concoursn recrute un(e) Recrutement Fondation Heinrich Böll : Chargé(e) de Communication & Appui aux Programmes (Dakar – Session 2026) (basé à Dakar, Sénégal, CDI / CDD). Compétences clés repérées : Community Management, Social Media, Développement Web, Polyvalence. Profil orienté compétences pratiques et certifications bienvenu.",
-      "defaultScore": 88
-    },
-    {
-      "id": "expatdakar-live-6865136",
-      "title": "Assistante Commerciale/Animatrice LIVE TIKTOK",
-      "company": "BOUTIQUE AFRICAINE OFFICIELLE",
-      "location": "Dakar, Sénégal",
-      "region": "senegal",
-      "workMode": "onsite",
-      "contractType": "CDI / CDD",
-      "source": "Expat-Dakar",
-      "sourceCategory": "priority-senegal",
-      "publishedAt": "2026-12-02",
-      "deadline": null,
-      "url": "https://www.expat-dakar.com/annonce/assistante-commercialeanimatrice-live-tiktok-6865136",
-      "applyEmail": null,
-      "applyPhone": null,
-      "description": "BOUTIQUE AFRICAINE OFFICIELLE recrute une jeune fille dynamique et motivée !\n\nNous recherchons une jeune fille sérieuse, présentable et à l'aise devant la caméra pour animer des lives TikTok et participer à la vente de nos produits.\n\nMissions principales :\n\n• Animer des lives TikTok pour présenter et vendre nos produits.\n\n• Accueillir et conseiller les clients.\n\n• Prendre les commandes des clients.\n\n• Répondre aux appels et aux messages.\n\nProfil recherché :\n\n• Niveau BFEM ou Bac maximum\n\n• Bonne expression orale en français.\n\n• À l'aise devant la caméra et capable de parler avec assurance.\n\n• Dynamique, souriante, honnête et ponctuelle.\n\n• Une expérience dans la vente ou les lives TikTok serait un atout.\n\nLieu de travail : Dakar, Sénégal.\n\nHabitant:parcelles, soprim, pattes d'oie et alentours\n\nCandidature : Les personnes intéressées sont invitées à envoyer leur CV et une photo récente par WhatsApp\n\nPas d'appel",
-      "domains": [
-        "community-social",
-        "polyvalent-digital"
-      ],
-      "skills": [
-        "TikTok"
-      ],
-      "educationLevel": "sans-diplome",
-      "educationLabel": "Compétences & Portfolio prioritaires",
-      "certificationsAccepted": true,
-      "aiSummary": "BOUTIQUE AFRICAINE OFFICIELLE recrute une jeune fille dynamique et motivée ! Nous recherchons une jeune fille sérieuse, présentable et à l'aise devant la caméra pour animer des lives TikTok et participer à la vente de nos produits. Missions principales : Animer des lives TikTok pour présenter et vendre nos produits.",
-      "defaultScore": 88
+      "defaultScore": 86
     },
     {
       "id": "expatdakar-live-6874605",
@@ -561,35 +599,6 @@
       "defaultScore": 86
     },
     {
-      "id": "expatdakar-live-6870480",
-      "title": "Recrute créatrice de contenu",
-      "company": "SBN and Co",
-      "location": "Sacré-cœur, Sénégal",
-      "region": "senegal",
-      "workMode": "onsite",
-      "contractType": "Freelance / Prestation",
-      "source": "Expat-Dakar",
-      "sourceCategory": "priority-senegal",
-      "publishedAt": "2026-12-02",
-      "deadline": null,
-      "url": "https://www.expat-dakar.com/annonce/recrute-creatrice-de-contenu-6870480",
-      "applyEmail": null,
-      "applyPhone": null,
-      "description": "OFFRE D'EMPLOI - CRÉATRICE DE CONTENU\n\nUn institut sis a sacré coeur recrute :\n\nNous recherchons une personne créative, dynamique et passionnée par l'image pour rejoindre notre équipe.\n\nVos missions\n\n• Imaginer et créer des contenus originaux pour nos réseaux sociaux.\n\n• Réaliser de belles prises de vues photo et vidéo.\n\n• Filmer nos prestations, nos produits et les coulisses de notre institut.\n\n• Maîtriser le cadrage, la lumière et les différents angles de prise de vue.\n\n• Réaliser le montage et le montage dynamique des vidéos.\n\n• Ajouter des effets, transitions, musiques et sous-titres.\n\n• Proposer régulièrement de nouvelles idées de contenus.\n\n• Participer à la création de nos campagnes de communication.\n\nProfil recherché\n\n• Femme de préférence.\n\n• Créative, imaginative et force de proposition.\n\n• À l'aise avec une caméra ou un smartphone professionnel.\n\n• Bonne maîtrise du montage vidéo ).\n\n• Sensibilité à l'esthétique et aux belles images.\n\n• Dynamique, organisée et autonome.\n\n• Une expérience en création de contenu est un plus.\n\nNous recherchons avant tout une personne qui a le sens de l'image, de bonnes idées et qui aime créer !\n\nPour postuler\n\nMerci de nous transmettre :\n\n• Votre CV.\n\n• Quelques exemples de vos réalisations.\n\n• Des vidéos que vous avez filmées et montées.\n\nRejoignez nous et participez à la création d'une marque sensorielle et inspirante !",
-      "domains": [
-        "community-social"
-      ],
-      "skills": [
-        "Social Media",
-        "Montage Vidéo"
-      ],
-      "educationLevel": "sans-diplome",
-      "educationLabel": "Compétences & Portfolio prioritaires",
-      "certificationsAccepted": true,
-      "aiSummary": "OFFRE D'EMPLOI - CRÉATRICE DE CONTENU Un institut sis a sacré coeur recrute : Nous recherchons une personne créative, dynamique et passionnée par l'image pour rejoindre notre équipe. Vos missions Imaginer et créer des contenus originaux pour nos réseaux sociaux. Réaliser de belles prises de vues photo et vidéo.",
-      "defaultScore": 83
-    },
-    {
       "id": "coinafrique-live-6117943",
       "title": "Offre d'emploi - Support commercial",
       "company": "Annonceur CoinAfrique",
@@ -599,7 +608,7 @@
       "contractType": "CDI / CDD",
       "source": "CoinAfrique",
       "sourceCategory": "priority-senegal",
-      "publishedAt": "2026-12-02",
+      "publishedAt": "2026-12-03",
       "deadline": null,
       "url": "https://sn.coinafrique.com/annonce/offres-demploi/offre-demploi-support-commercial-6117943",
       "applyEmail": null,
@@ -616,31 +625,6 @@
       "educationLabel": "Compétences & Portfolio prioritaires",
       "certificationsAccepted": true,
       "aiSummary": "Nous recherchons un profil expérimenté, organisé, polyvalent et orienté résultats pour renforcer notre équipe commerciale. profil recherché : ✅ minimum 2 ans d’expérience obligatoire dans un poste similaire, justifiés par des attestations de travail et des références vérifiables.",
-      "defaultScore": 83
-    },
-    {
-      "id": "arbeitnow-remote-senior-ai-engineer-24424",
-      "title": "Senior AI Engineer",
-      "company": "Companion Group Ltd",
-      "location": "Remote job (Remote)",
-      "region": "international",
-      "workMode": "remote",
-      "contractType": "Experienced / fulltime permanent",
-      "source": "Arbeitnow",
-      "sourceCategory": "remote-international",
-      "publishedAt": "2026-12-02",
-      "url": "https://www.arbeitnow.com/jobs/companies/companion-group-ltd/remote-senior-ai-engineer-24424",
-      "description": "Companion Group is a AAA co-development gaming studio with a globally distributed and fully remote setup, renowned for its adeptness in overcoming the most intricate challenges in multiplayer game development. Our reputation precedes us as an excellent choice for clients aspiring to elevate their latest multiplayer titles, enabling scalability in player numbers, maximising player density, and crafting immersive gameplay experiences. Embedded seamlessly within a client's in-house team, we collaborate harmoniously to turn dreams into reality. Our portfolio boasts groundbreaking games developed in collaboration with major studios worldwide. As a",
-      "domains": [
-        "ia-automatisation"
-      ],
-      "skills": [
-        "Excel avancé"
-      ],
-      "educationLevel": "sans-diplome",
-      "educationLabel": "Compétences & Portfolio prioritaires",
-      "certificationsAccepted": true,
-      "aiSummary": "Companion Group Ltd recherche un profil Senior AI Engineer (en télétravail). Compétences clés détectées : Excel avancé.",
       "defaultScore": 83
     },
     {
@@ -697,6 +681,316 @@
       "defaultScore": 83
     },
     {
+      "id": "arbeitnow-freelancer-organic-social-media-content-creative-stuttgart-25876",
+      "title": "Freelancer (m/w/d) Organic Social Media Content & Creative",
+      "company": "hurra.com",
+      "location": "Stuttgart (Remote)",
+      "region": "international",
+      "workMode": "remote",
+      "contractType": "Freiberufler / selbstständiger / freelance / berufserfahren",
+      "source": "Arbeitnow",
+      "sourceCategory": "remote-international",
+      "publishedAt": "2026-12-03",
+      "url": "https://www.arbeitnow.com/jobs/companies/hurracom/freelancer-organic-social-media-content-creative-stuttgart-25876",
+      "description": "Instagram, Facebook, LinkedIn - Kunde aus dem Finanzsektor\n\nhurra.com ist eine unabhängige digitale Performance-Agentur und Technologieanbieterin mit weltweiter Ausrichtung. Unser Team verbindet kreatives Online-Marketing mit Eigenentwicklungen wie DSGVO-konformen Tracking-Systemen und Anti-Klick-Betrugs-Technologien. Für den Ausbau unserer organischen Kanäle suchen wir eine eigenverantwortliche kreative Kraft, die Social-Media-Inhalte konzipiert und umsetzt.\n\nDeine Aufgaben\n\n• Strategische Beratung des Kunden zur organischen Contentstrategie, plattformübergreifend und mit Blick auf die Rolle jeder Plattform im Gesamtmix\n\n• Konzeption und Erstellung organischer Social-Media-Inhalte für Instagram, Facebook und LinkedIn, von Grafiken bis Bewegtbild inklusive Videoschnitt\n\n• Plattformgerechte Umsetzung auf Basis aktueller Features, Formate und Algorithmus-Mechaniken (z. B. Reels, Stories, Karussells, LinkedIn-Dokumente)\n\n• Laufendes Screening von Trends, Formaten und Best Practices auf allen drei Plattformen sowie aktives Einbringen neuer Impulse\n\n• Texten von Captions und Post-Texten inklusive Hooks, zugeschnitten auf die jeweilige Plattform\n\n• Teilnahme an kurzen wöchentlichen Abstimmungsterminen mit dem Kunden zu Content-Ideen und Creative-Konzepten\n\n• Auswertung der organischen Performance (z. B. Reichweite, Engagement, Saves, Shares, Watch Time) und Ableitung konkreter Handlungsempfehlungen\n\n• Redaktions- und Contentplanung für alle drei Plattformen im Einklang mit der Soci",
+      "domains": [
+        "community-social"
+      ],
+      "skills": [
+        "Social Media",
+        "Instagram",
+        "Montage Vidéo"
+      ],
+      "educationLevel": "sans-diplome",
+      "educationLabel": "Compétences & Portfolio prioritaires",
+      "certificationsAccepted": true,
+      "aiSummary": "Instagram, Facebook, LinkedIn - Kunde aus dem Finanzsektor hurra.com ist eine unabhängige digitale Performance-Agentur und Technologieanbieterin mit weltweiter Ausrichtung. Unser Team verbindet kreatives Online-Marketing mit Eigenentwicklungen wie DSGVO-konformen Tracking-Systemen und Anti-Klick-Betrugs-Technologien.",
+      "defaultScore": 83
+    },
+    {
+      "id": "expatdakar-live-6870480",
+      "title": "Recrute créatrice de contenu",
+      "company": "SBN and Co",
+      "location": "Sacré-cœur, Sénégal",
+      "region": "senegal",
+      "workMode": "onsite",
+      "contractType": "Freelance / Prestation",
+      "source": "Expat-Dakar",
+      "sourceCategory": "priority-senegal",
+      "publishedAt": "2026-12-02",
+      "deadline": null,
+      "url": "https://www.expat-dakar.com/annonce/recrute-creatrice-de-contenu-6870480",
+      "applyEmail": null,
+      "applyPhone": null,
+      "description": "OFFRE D'EMPLOI - CRÉATRICE DE CONTENU\n\nUn institut sis a sacré coeur recrute :\n\nNous recherchons une personne créative, dynamique et passionnée par l'image pour rejoindre notre équipe.\n\nVos missions\n\n• Imaginer et créer des contenus originaux pour nos réseaux sociaux.\n\n• Réaliser de belles prises de vues photo et vidéo.\n\n• Filmer nos prestations, nos produits et les coulisses de notre institut.\n\n• Maîtriser le cadrage, la lumière et les différents angles de prise de vue.\n\n• Réaliser le montage et le montage dynamique des vidéos.\n\n• Ajouter des effets, transitions, musiques et sous-titres.\n\n• Proposer régulièrement de nouvelles idées de contenus.\n\n• Participer à la création de nos campagnes de communication.\n\nProfil recherché\n\n• Femme de préférence.\n\n• Créative, imaginative et force de proposition.\n\n• À l'aise avec une caméra ou un smartphone professionnel.\n\n• Bonne maîtrise du montage vidéo ).\n\n• Sensibilité à l'esthétique et aux belles images.\n\n• Dynamique, organisée et autonome.\n\n• Une expérience en création de contenu est un plus.\n\nNous recherchons avant tout une personne qui a le sens de l'image, de bonnes idées et qui aime créer !\n\nPour postuler\n\nMerci de nous transmettre :\n\n• Votre CV.\n\n• Quelques exemples de vos réalisations.\n\n• Des vidéos que vous avez filmées et montées.\n\nRejoignez nous et participez à la création d'une marque sensorielle et inspirante !",
+      "domains": [
+        "community-social"
+      ],
+      "skills": [
+        "Social Media",
+        "Montage Vidéo"
+      ],
+      "educationLevel": "sans-diplome",
+      "educationLabel": "Compétences & Portfolio prioritaires",
+      "certificationsAccepted": true,
+      "aiSummary": "OFFRE D'EMPLOI - CRÉATRICE DE CONTENU Un institut sis a sacré coeur recrute : Nous recherchons une personne créative, dynamique et passionnée par l'image pour rejoindre notre équipe. Vos missions Imaginer et créer des contenus originaux pour nos réseaux sociaux. Réaliser de belles prises de vues photo et vidéo.",
+      "defaultScore": 83
+    },
+    {
+      "id": "arbeitnow-remote-senior-ai-engineer-24424",
+      "title": "Senior AI Engineer",
+      "company": "Companion Group Ltd",
+      "location": "Remote job (Remote)",
+      "region": "international",
+      "workMode": "remote",
+      "contractType": "Experienced / fulltime permanent",
+      "source": "Arbeitnow",
+      "sourceCategory": "remote-international",
+      "publishedAt": "2026-12-02",
+      "url": "https://www.arbeitnow.com/jobs/companies/companion-group-ltd/remote-senior-ai-engineer-24424",
+      "description": "Companion Group is a AAA co-development gaming studio with a globally distributed and fully remote setup, renowned for its adeptness in overcoming the most intricate challenges in multiplayer game development. Our reputation precedes us as an excellent choice for clients aspiring to elevate their latest multiplayer titles, enabling scalability in player numbers, maximising player density, and crafting immersive gameplay experiences. Embedded seamlessly within a client's in-house team, we collaborate harmoniously to turn dreams into reality. Our portfolio boasts groundbreaking games developed in collaboration with major studios worldwide. As a",
+      "domains": [
+        "ia-automatisation"
+      ],
+      "skills": [
+        "Excel avancé"
+      ],
+      "educationLevel": "sans-diplome",
+      "educationLabel": "Compétences & Portfolio prioritaires",
+      "certificationsAccepted": true,
+      "aiSummary": "Companion Group Ltd recherche un profil Senior AI Engineer (en télétravail). Compétences clés détectées : Excel avancé.",
+      "defaultScore": 83
+    },
+    {
+      "id": "jobspy-linkedin-8831039",
+      "title": "Stagiaire Community Manager & Créateur de contenu digital (H/F)",
+      "company": "au-senegal.com",
+      "location": "Dakar, Dakar Region, Senegal",
+      "region": "senegal",
+      "workMode": "onsite",
+      "contractType": "CDI / CDD",
+      "source": "Linkedin (JobSpy)",
+      "sourceCategory": "global-board",
+      "publishedAt": "2026-12-02",
+      "url": "https://www.linkedin.com/jobs/view/4495403188",
+      "description": "Offre Stagiaire Community Manager & Créateur de contenu digital (H/F) chez au-senegal.com trouvée sur Linkedin.",
+      "domains": [
+        "community-social"
+      ],
+      "skills": [
+        "Community Management"
+      ],
+      "educationLevel": "sans-diplome",
+      "educationLabel": "Compétences & Portfolio prioritaires",
+      "certificationsAccepted": true,
+      "aiSummary": "Offre Stagiaire Community Manager & Créateur de contenu digital (H/F) chez au-senegal.com trouvée sur Linkedin.",
+      "defaultScore": 83
+    },
+    {
+      "id": "senjob-live-165189",
+      "title": "Chargé(e) des données (Data Officer)",
+      "company": "Recruteur via Senjob",
+      "location": "Dakar, Sénégal",
+      "region": "senegal",
+      "workMode": "onsite",
+      "contractType": "CDI / CDD",
+      "source": "Senjob",
+      "sourceCategory": "priority-senegal",
+      "publishedAt": "2026-12-02",
+      "deadline": null,
+      "url": "https://senjob.com/jobseekers/chargé-e--des-données--data-officer-_e_165189.html",
+      "applyEmail": null,
+      "applyPhone": null,
+      "description": "Family Health International (FHI 360) est une Organisation Non Gouvernementale (ONG) à but non lucratif, dédiée à l’amélioration de la vie de façon durable via des solutions intégrées. FHI 360, est présente dans plus de 60 pays au monde et dans tous les États et territoires des États-Unis et intervient dans les domaines de la santé, de l’éducation, de la nutrition, de l’environnement, de l’économie et du développement, de la recherche et technologie, créant ainsi une combinaison unique de capacités pour relever les défis du développement. Au Sénégal, FHI 360 mets en œuvre différents projets visant à améliorer la qualité de vie de population et soutenir le développement humain. En appui à la stratégie nationale de lutte contre les maladies, ",
+      "domains": [
+        "data-bi"
+      ],
+      "skills": [],
+      "educationLevel": "sans-diplome",
+      "educationLabel": "Compétences & Portfolio prioritaires",
+      "certificationsAccepted": true,
+      "aiSummary": "Recruteur via Senjob recherche un profil Chargé(e) des données (Data Officer) (basé à Dakar, Sénégal). Compétences clés détectées : polyvalence digitale et maîtrise des outils numériques.",
+      "defaultScore": 80
+    },
+    {
+      "id": "coinafrique-live-6068872",
+      "title": "Offre d'emploi - Assistante agence de recrutement et placem...",
+      "company": "Annonceur CoinAfrique",
+      "location": "Ngor, Dakar, Sénégal",
+      "region": "senegal",
+      "workMode": "onsite",
+      "contractType": "CDI / CDD",
+      "source": "CoinAfrique",
+      "sourceCategory": "priority-senegal",
+      "publishedAt": "2026-12-03",
+      "deadline": null,
+      "url": "https://sn.coinafrique.com/annonce/offres-demploi/offre-demploi-assistante-agence-de-recrutement-et-placement-de-personnel-6068872",
+      "applyEmail": null,
+      "applyPhone": null,
+      "description": "Offre d'emploi – assistant(e) agence de recrutement\nagence dakar terminus recrute un(e) assistant(e) pour gérer la communication et l'organisation des candidatures.\nlieu : de préférence résidant à ngor ou ses environs\njours : du lundi au samedi\nhoraires : de 9h à 18h\ntâches principales\nrépondre aux appels téléphoniques et messages whatsapp\n\norganiser les dossiers des candidats\ninformer les candidats des offres d’emploi disponibles\nsuivi des inscriptions et relance\nmois pendant la période d’essai de 3 mois\ncontrat : un contrat officiel sera signé après 3 mois si le travail est satisfaisant",
+      "domains": [
+        "polyvalent-digital"
+      ],
+      "skills": [],
+      "educationLevel": "sans-diplome",
+      "educationLabel": "Compétences & Portfolio prioritaires",
+      "certificationsAccepted": true,
+      "aiSummary": "Offre d'emploi – assistant(e) agence de recrutement agence dakar terminus recrute un(e) assistant(e) pour gérer la communication et l'organisation des candidatures.",
+      "defaultScore": 80
+    },
+    {
+      "id": "coinafrique-live-6062957",
+      "title": "Offre d'emploi - Agent commercial indépendant",
+      "company": "Annonceur CoinAfrique",
+      "location": "Dakar, Sénégal",
+      "region": "senegal",
+      "workMode": "onsite",
+      "contractType": "CDI / CDD",
+      "source": "CoinAfrique",
+      "sourceCategory": "priority-senegal",
+      "publishedAt": "2026-12-03",
+      "deadline": null,
+      "url": "https://sn.coinafrique.com/annonce/offres-demploi/offre-demploi-agent-commercial-independant-6062957",
+      "applyEmail": null,
+      "applyPhone": null,
+      "description": "Envie d'un job flexible et bien payé ? nous recrutons des agents commerciaux indépendants pour démarcher des commerces locaux (dakar, petite côte, saint-louis) et leur proposer la création de leur site internet. rémunération 100% commission : 20% du prix de création, de 40 000 à 120 000+ fcfa par vente. profil : étudiant(e)/jeune diplômé(eou commercial expérimenté, bon relationnel, smartphone whatsapp, moyen de déplacement. formation complète, script et supports fournis, horaires totalement libres, plusieurs postes à pourvoir. pour postuler : cv + lettre de motivation à",
+      "domains": [
+        "polyvalent-digital"
+      ],
+      "skills": [],
+      "educationLevel": "sans-diplome",
+      "educationLabel": "Compétences & Portfolio prioritaires",
+      "certificationsAccepted": true,
+      "aiSummary": "Envie d'un job flexible et bien payé ? nous recrutons des agents commerciaux indépendants pour démarcher des commerces locaux (dakar, petite côte, saint-louis) et leur proposer la création de leur site internet. rémunération 100% commission : 20% du prix de création, de 40 000 à 120 000+ fcfa par vente.",
+      "defaultScore": 80
+    },
+    {
+      "id": "coinafrique-live-5881156",
+      "title": "Offre d'emploi - Assistante commerciale expérimentée",
+      "company": "Annonceur CoinAfrique",
+      "location": "Ouakam, Dakar, Sénégal",
+      "region": "senegal",
+      "workMode": "onsite",
+      "contractType": "CDI / CDD",
+      "source": "CoinAfrique",
+      "sourceCategory": "priority-senegal",
+      "publishedAt": "2026-12-03",
+      "deadline": null,
+      "url": "https://sn.coinafrique.com/annonce/offres-demploi/offre-demploi-assistante-commerciale-experimentee-5881156",
+      "applyEmail": null,
+      "applyPhone": null,
+      "description": "Recrutement assistante commerciale expérimentée\ndestination: agence\nadresse: ouakam\nhoraire: 08h- 18h30\nsamedi: 09h- 17h\nrepos: dimanche\nsalaire: 70000f",
+      "domains": [
+        "polyvalent-digital"
+      ],
+      "skills": [],
+      "educationLevel": "sans-diplome",
+      "educationLabel": "Compétences & Portfolio prioritaires",
+      "certificationsAccepted": true,
+      "aiSummary": "Recrutement assistante commerciale expérimentée destination: agence adresse: ouakam horaire: 08h- 18h30 samedi: 09h- 17h repos: dimanche salaire: 70000f",
+      "defaultScore": 80
+    },
+    {
+      "id": "jobicy-166693",
+      "title": "Senior Python Backend Engineer, Financial Systems",
+      "company": "BriteCore",
+      "location": "Argentina,  Brazil",
+      "region": "international",
+      "workMode": "remote",
+      "contractType": "Contract",
+      "source": "Jobicy",
+      "sourceCategory": "remote-international",
+      "publishedAt": "2026-12-03",
+      "url": "https://jobicy.com/jobs/166693-senior-python-backend-engineer-financial-systems",
+      "description": "AI for Makers\nWe're Makers. In 2025, we set out to build something most teams only talk about. We embedded AI so deeply into our development workflows that we were over 10x more productive. Being on the bleeding edge isn't a strategy here. We hack on AI tools because we can't help it. It's how we're wired.\n\nWe don't talk about the future of engineering. We're living it.\n\nLogistics\nThis is a fully remote based role, however candidates must be located in Argentina or Brazil . Note: this is a long-term Independent Contractor position.\n\nPlease submit your resume in English .\n\nOur tools & stack\n- Python, MySQL, AWS\n- Claude, Codex, Cursor, Copilot, LangChain, LangGraph, LangFuse, OpenRouter, FastMCP\n\nWhat you'll do\n- Push production AI agents into the platform’s most complex flows, and build the Python services and MCP servers that orchestrate them: tool layer, context handling, model routing through OpenRouter\n- Build the integration backbone the platform runs on: payments, identity, e-signature, real time data, at the latency live decisions demand\n- Build out the rules engines and configuration runtime that turn the platform into a product factory, with customers shipping entirely new products on top of us without us touching the code\n- Migrate whole companies onto the platform: importer pipelines, batch reconciliation services, zero data loss\n- Build and scale the multi-tenant batch systems that move real money every night: settlement runs, document pipelines, async workers, wh",
+      "domains": [
+        "dev-apps"
+      ],
+      "skills": [
+        "ChatGPT / LLM",
+        "Make",
+        "Python"
+      ],
+      "educationLevel": "sans-diplome",
+      "educationLabel": "Compétences & Portfolio prioritaires",
+      "certificationsAccepted": true,
+      "aiSummary": "In 2025, we set out to build something most teams only talk about. We embedded AI so deeply into our development workflows that we were over 10x more productive. Being on the bleeding edge isn't a strategy here.",
+      "defaultScore": 80
+    },
+    {
+      "id": "jobicy-166691",
+      "title": "Senior Python Backend Engineer",
+      "company": "BriteCore",
+      "location": "Argentina,  Brazil",
+      "region": "international",
+      "workMode": "remote",
+      "contractType": "Contract",
+      "source": "Jobicy",
+      "sourceCategory": "remote-international",
+      "publishedAt": "2026-12-03",
+      "url": "https://jobicy.com/jobs/166691-senior-python-backend-engineer",
+      "description": "AI for Makers\nWe're Makers. In 2025, we set out to build something most teams only talk about. We embedded AI so deeply into our development workflows that we were over 10x more productive. Being on the bleeding edge isn't a strategy here. We hack on AI tools because we can't help it. It's how we're wired.\n\nWe don't talk about the future of engineering. We're living it.\n\nLogistics\nThis is a fully remote based role, however candidates must be located in Argentina or Brazil . Note: this is a long-term Independent Contractor position.\n\nPlease submit your resume in English .\n\nOur tools & stack\n- Python, MySQL, AWS\n- Claude, Codex, Cursor, Copilot, LangChain, LangGraph, LangFuse, OpenRouter, FastMCP\n\nWhat you'll do\n- Push production AI agents into the platform's most complex flows. Build the MCP servers that orchestrate them: tool layer, context handling, model routing through OpenRouter\n- Build the integration layer that powers the platform and the AI agents on top of it: identity, e-signature, real time data services. Every call has a user or an agent on the other end\n- Build the rules engines, configuration runtime, and AI Copilots that turn the platform into a product factory. Customers ship entirely new products without us touching the code\n- Bring whole companies onto the platform: importer pipelines, schema mapping, hard go-live dates. Every customer's data shape is different. Every cutover has a deadline that doesn't move\n- Engineer the multi-tenant infrastructure companie",
+      "domains": [
+        "dev-apps"
+      ],
+      "skills": [
+        "ChatGPT / LLM",
+        "Make",
+        "Python"
+      ],
+      "educationLevel": "sans-diplome",
+      "educationLabel": "Compétences & Portfolio prioritaires",
+      "certificationsAccepted": true,
+      "aiSummary": "In 2025, we set out to build something most teams only talk about. We embedded AI so deeply into our development workflows that we were over 10x more productive. Being on the bleeding edge isn't a strategy here.",
+      "defaultScore": 80
+    },
+    {
+      "id": "arbeitnow-remote-staff-software-engineer-autonomy-480197",
+      "title": "Staff Software Engineer, Autonomy",
+      "company": "Swarmaero",
+      "location": "Remote (Remote)",
+      "region": "international",
+      "workMode": "remote",
+      "contractType": "Full Time",
+      "source": "Arbeitnow",
+      "sourceCategory": "remote-international",
+      "publishedAt": "2026-12-03",
+      "url": "https://www.arbeitnow.com/jobs/companies/swarmaero/remote-staff-software-engineer-autonomy-480197",
+      "description": "Swarm Aero is redefining air power, building the largest swarming UAV and the most versatile swarming aircraft network in the world. The company is moving quickly to launch the first aircraft designed specifically for swarming, as well as the Command & Control software to mobilize swarms of thousands of heterogeneous autonomous assets and empower human operators to achieve superhuman results.\n\nThe team has created and exited multiple startups, negotiated defense deals worth billions of dollars, and designed and built 30+ novel aircraft, with aerospace experience from Scaled Composites, Airbus, Archer Aviation, Blue Origin, and Boom Supersonic.\n\nAbout the Role\n\nWe've built an autonomy stack that already runs on real programs and real hardware, and we designed it to be platform-agnostic from the start. The next step is the one that matters most: scaling it onto our own aircraft to field the largest drone swarm in the world. We're looking for a Software Engineer, Autonomy to own that stack and lead the work.\n\nThis is a high-leverage technical role. You'll own the architectural direction for the perception, planning, and control systems running onboard every vehicle in the swarm, and you'll raise the bar for the autonomy engineers building around you.\n\nWhat You'll Do\n\n• Own and evolve our autonomy stack, extending proven robotic foundations with agentic AI for onboard reasoning, adaptation, and swarm coordination at scale.\n\n• Harden and extend the inter-robot and C2 communication",
+      "domains": [
+        "dev-apps"
+      ],
+      "skills": [],
+      "educationLevel": "sans-diplome",
+      "educationLabel": "Compétences & Portfolio prioritaires",
+      "certificationsAccepted": true,
+      "aiSummary": "Swarm Aero is redefining air power, building the largest swarming UAV and the most versatile swarming aircraft network in the world.",
+      "defaultScore": 80
+    },
+    {
+      "id": "arbeitnow-remote-software-engineer-autonomy-436420",
+      "title": "Software Engineer, Autonomy",
+      "company": "Swarmaero",
+      "location": "Remote (Remote)",
+      "region": "international",
+      "workMode": "remote",
+      "contractType": "Full Time",
+      "source": "Arbeitnow",
+      "sourceCategory": "remote-international",
+      "publishedAt": "2026-12-03",
+      "url": "https://www.arbeitnow.com/jobs/companies/swarmaero/remote-software-engineer-autonomy-436420",
+      "description": "Swarm Aero is redefining air power, building the largest swarming UAV and the most versatile swarming aircraft network in the world. The company is moving quickly to launch the first aircraft designed specifically for swarming, as well as the Command & Control software to mobilize swarms of thousands of heterogeneous autonomous assets and empower human operators to achieve superhuman results.\n\nThe team has created and exited multiple startups, negotiated defense deals worth billions of dollars, and designed and built 30+ novel aircraft, with aerospace experience from Scaled Composites, Airbus, Archer Aviation, Blue Origin, and Boom Supersonic.\n\nAbout the Role\n\nWe've built an autonomy stack that already runs on real programs and real hardware, and we designed it to be platform-agnostic from the start. The next step is the one that matters most: scaling it onto our own aircraft to field the largest drone swarm in the world. We're looking for a Software Engineer, Autonomy to own that stack and lead the work.\n\nThis is a high-leverage technical role. You'll own the architectural direction for the perception, planning, and control systems running onboard every vehicle in the swarm, and you'll raise the bar for the autonomy engineers building around you.\n\nWhat You'll Do\n\n• Own and evolve our autonomy stack, extending proven robotic foundations with agentic AI for onboard reasoning, adaptation, and swarm coordination at scale.\n\n• Harden and extend the inter-robot and C2 communication",
+      "domains": [
+        "dev-apps"
+      ],
+      "skills": [],
+      "educationLevel": "sans-diplome",
+      "educationLabel": "Compétences & Portfolio prioritaires",
+      "certificationsAccepted": true,
+      "aiSummary": "Swarm Aero is redefining air power, building the largest swarming UAV and the most versatile swarming aircraft network in the world.",
+      "defaultScore": 80
+    },
+    {
       "id": "expatdakar-live-6864992",
       "title": "STAGE RÉMUNERÉ : POUR TIKTOK LIVE ET CREATION DES CONTENUS.",
       "company": "Onward EL",
@@ -723,32 +1017,6 @@
       "educationLabel": "Bac / Bac+2",
       "certificationsAccepted": true,
       "aiSummary": "Onward EL recrute un(e) STAGE RÉMUNERÉ : POUR TIKTOK LIVE ET CREATION DES CONTENUS. (basé à Thiès, Sénégal, Stage). Compétences clés repérées : Social Media, TikTok. Profil orienté compétences pratiques et certifications bienvenu.",
-      "defaultScore": 80
-    },
-    {
-      "id": "coinafrique-live-6062957",
-      "title": "Offre d'emploi - Agent commercial indépendant",
-      "company": "Annonceur CoinAfrique",
-      "location": "Dakar, Sénégal",
-      "region": "senegal",
-      "workMode": "onsite",
-      "contractType": "CDI / CDD",
-      "source": "CoinAfrique",
-      "sourceCategory": "priority-senegal",
-      "publishedAt": "2026-12-02",
-      "deadline": null,
-      "url": "https://sn.coinafrique.com/annonce/offres-demploi/offre-demploi-agent-commercial-independant-6062957",
-      "applyEmail": null,
-      "applyPhone": null,
-      "description": "Envie d'un job flexible et bien payé ? nous recrutons des agents commerciaux indépendants pour démarcher des commerces locaux (dakar, petite côte, saint-louis) et leur proposer la création de leur site internet. rémunération 100% commission : 20% du prix de création, de 40 000 à 120 000+ fcfa par vente. profil : étudiant(e)/jeune diplômé(eou commercial expérimenté, bon relationnel, smartphone whatsapp, moyen de déplacement. formation complète, script et supports fournis, horaires totalement libres, plusieurs postes à pourvoir. pour postuler : cv + lettre de motivation à",
-      "domains": [
-        "polyvalent-digital"
-      ],
-      "skills": [],
-      "educationLevel": "sans-diplome",
-      "educationLabel": "Compétences & Portfolio prioritaires",
-      "certificationsAccepted": true,
-      "aiSummary": "Envie d'un job flexible et bien payé ? nous recrutons des agents commerciaux indépendants pour démarcher des commerces locaux (dakar, petite côte, saint-louis) et leur proposer la création de leur site internet. rémunération 100% commission : 20% du prix de création, de 40 000 à 120 000+ fcfa par vente.",
       "defaultScore": 80
     },
     {
@@ -800,32 +1068,6 @@
       "defaultScore": 80
     },
     {
-      "id": "senjob-live-165189",
-      "title": "Chargé(e) des données (Data Officer)",
-      "company": "Recruteur via Senjob",
-      "location": "Dakar, Sénégal",
-      "region": "senegal",
-      "workMode": "onsite",
-      "contractType": "CDI / CDD",
-      "source": "Senjob",
-      "sourceCategory": "priority-senegal",
-      "publishedAt": "2026-12-02",
-      "deadline": null,
-      "url": "https://senjob.com/jobseekers/chargé-e--des-données--data-officer-_e_165189.html",
-      "applyEmail": null,
-      "applyPhone": null,
-      "description": "Family Health International (FHI 360) est une Organisation Non Gouvernementale (ONG) à but non lucratif, dédiée à l’amélioration de la vie de façon durable via des solutions intégrées. FHI 360, est présente dans plus de 60 pays au monde et dans tous les États et territoires des États-Unis et intervient dans les domaines de la santé, de l’éducation, de la nutrition, de l’environnement, de l’économie et du développement, de la recherche et technologie, créant ainsi une combinaison unique de capacités pour relever les défis du développement. Au Sénégal, FHI 360 mets en œuvre différents projets visant à améliorer la qualité de vie de population et soutenir le développement humain. En appui à la stratégie nationale de lutte contre les maladies, ",
-      "domains": [
-        "data-bi"
-      ],
-      "skills": [],
-      "educationLevel": "sans-diplome",
-      "educationLabel": "Compétences & Portfolio prioritaires",
-      "certificationsAccepted": true,
-      "aiSummary": "Recruteur via Senjob recherche un profil Chargé(e) des données (Data Officer) (basé à Dakar, Sénégal). Compétences clés détectées : polyvalence digitale et maîtrise des outils numériques.",
-      "defaultScore": 80
-    },
-    {
       "id": "expatdakar-live-6795816",
       "title": "RECRUTEMENT : OPÉRATEUR DE SAISIE (H/F)",
       "company": "RECRUTEMENT",
@@ -849,58 +1091,6 @@
       "educationLabel": "Compétences & Portfolio prioritaires",
       "certificationsAccepted": true,
       "aiSummary": "Nous recherchons un(e) Opérateur(rice) de saisie dynamique et rigoureux(se) pour rejoindre notre équipe. Lieu de travail : Agence située à OUAKAM Horaires de travail : Du lundi au vendredi : 08h00 - 18h30 Samedi : 09h00 - 17h00 Jour de repos : Dimanche Salaire net : 70 000 F CFA / mois",
-      "defaultScore": 80
-    },
-    {
-      "id": "coinafrique-live-6068872",
-      "title": "Offre d'emploi - Assistante agence de recrutement et placem...",
-      "company": "Annonceur CoinAfrique",
-      "location": "Ngor, Dakar, Sénégal",
-      "region": "senegal",
-      "workMode": "onsite",
-      "contractType": "CDI / CDD",
-      "source": "CoinAfrique",
-      "sourceCategory": "priority-senegal",
-      "publishedAt": "2026-12-02",
-      "deadline": null,
-      "url": "https://sn.coinafrique.com/annonce/offres-demploi/offre-demploi-assistante-agence-de-recrutement-et-placement-de-personnel-6068872",
-      "applyEmail": null,
-      "applyPhone": null,
-      "description": "Offre d'emploi – assistant(e) agence de recrutement\nagence dakar terminus recrute un(e) assistant(e) pour gérer la communication et l'organisation des candidatures.\nlieu : de préférence résidant à ngor ou ses environs\njours : du lundi au samedi\nhoraires : de 9h à 18h\ntâches principales\nrépondre aux appels téléphoniques et messages whatsapp\n\norganiser les dossiers des candidats\ninformer les candidats des offres d’emploi disponibles\nsuivi des inscriptions et relance\nmois pendant la période d’essai de 3 mois\ncontrat : un contrat officiel sera signé après 3 mois si le travail est satisfaisant",
-      "domains": [
-        "polyvalent-digital"
-      ],
-      "skills": [],
-      "educationLevel": "sans-diplome",
-      "educationLabel": "Compétences & Portfolio prioritaires",
-      "certificationsAccepted": true,
-      "aiSummary": "Offre d'emploi – assistant(e) agence de recrutement agence dakar terminus recrute un(e) assistant(e) pour gérer la communication et l'organisation des candidatures.",
-      "defaultScore": 80
-    },
-    {
-      "id": "coinafrique-live-5881156",
-      "title": "Offre d'emploi - Assistante commerciale expérimentée",
-      "company": "Annonceur CoinAfrique",
-      "location": "Ouakam, Dakar, Sénégal",
-      "region": "senegal",
-      "workMode": "onsite",
-      "contractType": "CDI / CDD",
-      "source": "CoinAfrique",
-      "sourceCategory": "priority-senegal",
-      "publishedAt": "2026-12-02",
-      "deadline": null,
-      "url": "https://sn.coinafrique.com/annonce/offres-demploi/offre-demploi-assistante-commerciale-experimentee-5881156",
-      "applyEmail": null,
-      "applyPhone": null,
-      "description": "Recrutement assistante commerciale expérimentée\ndestination: agence\nadresse: ouakam\nhoraire: 08h- 18h30\nsamedi: 09h- 17h\nrepos: dimanche\nsalaire: 70000f",
-      "domains": [
-        "polyvalent-digital"
-      ],
-      "skills": [],
-      "educationLevel": "sans-diplome",
-      "educationLabel": "Compétences & Portfolio prioritaires",
-      "certificationsAccepted": true,
-      "aiSummary": "Recrutement assistante commerciale expérimentée destination: agence adresse: ouakam horaire: 08h- 18h30 samedi: 09h- 17h repos: dimanche salaire: 70000f",
       "defaultScore": 80
     },
     {
@@ -961,6 +1151,87 @@
       "defaultScore": 79
     },
     {
+      "id": "senjob-live-165174",
+      "title": "Community manager",
+      "company": "",
+      "location": "Dakar, Sénégal",
+      "region": "senegal",
+      "workMode": "onsite",
+      "contractType": "CDI / CDD",
+      "source": "Senjob",
+      "sourceCategory": "priority-senegal",
+      "publishedAt": "2026-12-03",
+      "deadline": null,
+      "url": "https://senjob.com/jobseekers/community-manager_e_165174.html",
+      "applyEmail": null,
+      "applyPhone": null,
+      "description": "Community manager — Offre publiée sur Senjob (Dakar, Sénégal).",
+      "domains": [
+        "community-social"
+      ],
+      "skills": [
+        "Community Management"
+      ],
+      "educationLevel": "sans-diplome",
+      "educationLabel": "Compétences & Portfolio prioritaires",
+      "certificationsAccepted": true,
+      "aiSummary": "Cette structure recrute un(e) Community manager (basé à Dakar, Sénégal, CDI / CDD). Compétences clés repérées : Community Management. Profil orienté compétences pratiques et certifications bienvenu.",
+      "defaultScore": 79
+    },
+    {
+      "id": "jobicy-166697",
+      "title": "AI Science Writer, Nebius Academy (Contract)",
+      "company": "Nebius",
+      "location": "Europe",
+      "region": "international",
+      "workMode": "remote",
+      "contractType": "Contract",
+      "source": "Jobicy",
+      "sourceCategory": "remote-international",
+      "publishedAt": "2026-12-03",
+      "url": "https://jobicy.com/jobs/166697-ai-science-writer-nebius-academy-contract-3",
+      "description": "About Nebius :\n\nNebius is leading a new era in cloud infrastructure for the global AI economy. We are building a full-stack AI cloud platform that supports developers and enterprises from data and model training through to production deployment, without the cost and complexity of building large in-house AI/ML infrastructure.\n\nBuilt by engineers, for engineers. From large-scale GPU orchestration to inference optimization, we own the hard problems across compute, storage, networking and applied AI.\n\nListed on Nasdaq (NBIS) and headquartered in Amsterdam, we have a global footprint with R&D hubs across Europe, the UK, North America and Israel. Our team of 1,500+ includes hundreds of engineers with deep expertise across hardware, software and AI R&D.\n\nAbout Nebius Academy and Nebius Science\n\nNebius Academy is Nebius’s education and research initiative. It offers advanced programs in machine learning and generative AI, supports academic research through cloud grants, and works with universities and research institutions around the world.\n\nNebius Science is the research media lab within Nebius Academy. We cover AI research, AI-driven science, and the people and ideas shaping both fields.\n\nSince launching in 2026, Nebius Science has highlighted the work of our researchers, covered major AI conferences and emerging research trends, and developed joint editorial projects with recipients of Nebius research grants.\n\nOur work spans original features, technical explainers, weekly Paper Pi",
+      "domains": [
+        "ia-automatisation"
+      ],
+      "skills": [
+        "IA Générative"
+      ],
+      "educationLevel": "sans-diplome",
+      "educationLabel": "Compétences & Portfolio prioritaires",
+      "certificationsAccepted": true,
+      "aiSummary": "About Nebius : Nebius is leading a new era in cloud infrastructure for the global AI economy.",
+      "defaultScore": 79
+    },
+    {
+      "id": "senjob-live-165020",
+      "title": "Community Manager expérimenté(e) pour boutique gaming",
+      "company": "",
+      "location": "Dakar, Sénégal",
+      "region": "senegal",
+      "workMode": "onsite",
+      "contractType": "CDI / CDD",
+      "source": "Senjob",
+      "sourceCategory": "priority-senegal",
+      "publishedAt": "2026-12-03",
+      "deadline": null,
+      "url": "https://senjob.com/jobseekers/community-manager-expérimenté-e--pour-boutique-gaming_e_165020.html",
+      "applyEmail": null,
+      "applyPhone": null,
+      "description": "Community Manager expérimenté(e) pour boutique gaming — Offre publiée sur Senjob (Dakar, Sénégal).",
+      "domains": [
+        "community-social"
+      ],
+      "skills": [
+        "Community Management"
+      ],
+      "educationLevel": "sans-diplome",
+      "educationLabel": "Compétences & Portfolio prioritaires",
+      "certificationsAccepted": true,
+      "aiSummary": "Community Manager expérimenté(e) pour boutique gaming — Offre publiée sur Senjob (Dakar, Sénégal).",
+      "defaultScore": 79
+    },
+    {
       "id": "wp-concoursn-466790",
       "title": "Recrutement RMO Sénégal : Assistant(e) de Direction (Dakar – Session 2026)",
       "company": "Recruteur via Concoursn",
@@ -1015,32 +1286,6 @@
       "defaultScore": 79
     },
     {
-      "id": "remotive-2091165",
-      "title": "Full-Stack Developer",
-      "company": "Fluence International, Inc.",
-      "location": "Worldwide",
-      "region": "international",
-      "workMode": "remote",
-      "contractType": "CDI / Remote International",
-      "source": "Remotive",
-      "sourceCategory": "remote-international",
-      "publishedAt": "2026-11-29",
-      "url": "https://remotive.com/remote-jobs/software-development/full-stack-developer-2091165",
-      "description": "We’re looking for a pragmatic, security-minded Full-Stack Developer to help build and scale Fluence’s B2B products used by clinicians, researchers, and organizations in psychedelic-assisted therapy and mental health. You’ll work closely with and report to our Senior AI & Design Lead to turn product requirements into robust, secure, and well-documented applications, as well as maintain existing ones.\n\nWhat you’ll do\n\n•\nBuild and maintain full-stack web applications using React and Next.js .\n\n•\nArchitect reliable, performant backends and APIs; familiarity with AWS (Lambda, ECS/Fargate, API Gateway, RDS/DynamoDB, S3, CloudFront, Cognito, etc.) is important. AWS Bedrock and AWS CloudTrail experience is a plus.\n\n•\nImplement secure authentication, authorization, and role-based access for clinician, admin, and other user workflows.\n\n•\nDesign data models and flows with privacy, auditability, and regulatory considerations in mind.\n\n•\nIntegrate with internal and external APIs and third-party services used in our B2B stack.\n\n•\nExperience with LLM/AI features in production (guardrails, logging, security considerations).\n\n•\nImplement logging, monitor performance, and ship production-quality code. Datadog and Sentry experience is a plus.\n\n•\nCollaborate directly with the Senior AI & Design Lead for clear ownership, feedback, and iteration.\n\n•\nMaintain clear documentation of architecture, decisions, and interfaces for internal teams.\n\n•\n(Bonus) Use Convex or similar BaaS / serverless data pl",
-      "domains": [
-        "dev-apps"
-      ],
-      "skills": [
-        "ChatGPT / LLM",
-        "React"
-      ],
-      "educationLevel": "sans-diplome",
-      "educationLabel": "Compétences & Portfolio prioritaires",
-      "certificationsAccepted": true,
-      "aiSummary": "We’re looking for a pragmatic, security-minded Full-Stack Developer to help build and scale Fluence’s B2B products used by clinicians, researchers, and organizations in psychedelic-assisted therapy and mental health.",
-      "defaultScore": 77
-    },
-    {
       "id": "remotive-2091137",
       "title": "Senior Data Engineer",
       "company": "Lemon.io",
@@ -1069,6 +1314,58 @@
       "defaultScore": 77
     },
     {
+      "id": "senjob-live-165180",
+      "title": "Coordinateur(trice) Logistique",
+      "company": "",
+      "location": "Dakar, Sénégal",
+      "region": "senegal",
+      "workMode": "onsite",
+      "contractType": "CDI / CDD",
+      "source": "Senjob",
+      "sourceCategory": "priority-senegal",
+      "publishedAt": "2026-12-03",
+      "deadline": null,
+      "url": "https://senjob.com/jobseekers/coordinateur-trice--logistique_e_165180.html",
+      "applyEmail": null,
+      "applyPhone": null,
+      "description": "Coordinateur(trice) Logistique — Offre publiée sur Senjob (Dakar, Sénégal).",
+      "domains": [
+        "polyvalent-digital"
+      ],
+      "skills": [],
+      "educationLevel": "sans-diplome",
+      "educationLabel": "Compétences & Portfolio prioritaires",
+      "certificationsAccepted": true,
+      "aiSummary": "Coordinateur(trice) Logistique — Offre publiée sur Senjob (Dakar, Sénégal).",
+      "defaultScore": 76
+    },
+    {
+      "id": "senjob-live-164900",
+      "title": "Gestionnaire de portabilité – Opérations télécoms entreprises",
+      "company": "",
+      "location": "Dakar, Sénégal",
+      "region": "senegal",
+      "workMode": "onsite",
+      "contractType": "CDI / CDD",
+      "source": "Senjob",
+      "sourceCategory": "priority-senegal",
+      "publishedAt": "2026-12-03",
+      "deadline": null,
+      "url": "https://senjob.com/jobseekers/gestionnaire-de-portabilité-–-opérations-télécoms-entreprises_e_164900.html",
+      "applyEmail": null,
+      "applyPhone": null,
+      "description": "Gestionnaire de portabilité – Opérations télécoms entreprises — Offre publiée sur Senjob (Dakar, Sénégal).",
+      "domains": [
+        "polyvalent-digital"
+      ],
+      "skills": [],
+      "educationLevel": "sans-diplome",
+      "educationLabel": "Compétences & Portfolio prioritaires",
+      "certificationsAccepted": true,
+      "aiSummary": "Gestionnaire de portabilité – Opérations télécoms entreprises — Offre publiée sur Senjob (Dakar, Sénégal).",
+      "defaultScore": 76
+    },
+    {
       "id": "senjob-live-165119",
       "title": "Responsable informatique & intégration ERP",
       "company": "Recruteur via Senjob",
@@ -1095,6 +1392,269 @@
       "educationLabel": "Compétences & Portfolio prioritaires",
       "certificationsAccepted": true,
       "aiSummary": "VDN Tech Group recrute son Responsable informatique & intégration ERP. Votre terrain : l’ensemble du groupe.",
+      "defaultScore": 76
+    },
+    {
+      "id": "senjob-live-165072",
+      "title": "Informaticien Gestionnaire de Flotte et Suivi GPS",
+      "company": "",
+      "location": "Dakar, Sénégal",
+      "region": "senegal",
+      "workMode": "onsite",
+      "contractType": "CDI / CDD",
+      "source": "Senjob",
+      "sourceCategory": "priority-senegal",
+      "publishedAt": "2026-12-03",
+      "deadline": null,
+      "url": "https://senjob.com/jobseekers/informaticien-gestionnaire-de-flotte-et-suivi-gps_e_165072.html",
+      "applyEmail": null,
+      "applyPhone": null,
+      "description": "Informaticien Gestionnaire de Flotte et Suivi GPS — Offre publiée sur Senjob (Dakar, Sénégal).",
+      "domains": [
+        "polyvalent-digital"
+      ],
+      "skills": [],
+      "educationLevel": "sans-diplome",
+      "educationLabel": "Compétences & Portfolio prioritaires",
+      "certificationsAccepted": true,
+      "aiSummary": "Informaticien Gestionnaire de Flotte et Suivi GPS — Offre publiée sur Senjob (Dakar, Sénégal).",
+      "defaultScore": 76
+    },
+    {
+      "id": "senjob-live-164843",
+      "title": "WEBMASTER",
+      "company": "",
+      "location": "Dakar, Sénégal",
+      "region": "senegal",
+      "workMode": "onsite",
+      "contractType": "CDI / CDD",
+      "source": "Senjob",
+      "sourceCategory": "priority-senegal",
+      "publishedAt": "2026-12-03",
+      "deadline": null,
+      "url": "https://senjob.com/jobseekers/webmaster_e_164843.html",
+      "applyEmail": null,
+      "applyPhone": null,
+      "description": "WEBMASTER — Offre publiée sur Senjob (Dakar, Sénégal).",
+      "domains": [
+        "wordpress-web"
+      ],
+      "skills": [
+        "Développement Web"
+      ],
+      "educationLevel": "sans-diplome",
+      "educationLabel": "Compétences & Portfolio prioritaires",
+      "certificationsAccepted": true,
+      "aiSummary": "Cette structure recrute un(e) WEBMASTER (basé à Dakar, Sénégal, CDI / CDD). Compétences clés repérées : Développement Web. Profil orienté compétences pratiques et certifications bienvenu.",
+      "defaultScore": 76
+    },
+    {
+      "id": "senjob-live-165163",
+      "title": "Chargé·e de communication et d’appui aux programmes",
+      "company": "",
+      "location": "Dakar, Sénégal",
+      "region": "senegal",
+      "workMode": "onsite",
+      "contractType": "CDI / CDD",
+      "source": "Senjob",
+      "sourceCategory": "priority-senegal",
+      "publishedAt": "2026-12-03",
+      "deadline": null,
+      "url": "https://senjob.com/jobseekers/chargé·e-de-communication-et-d’appui-aux-programmes_e_165163.html",
+      "applyEmail": null,
+      "applyPhone": null,
+      "description": "Chargé·e de communication et d’appui aux programmes — Offre publiée sur Senjob (Dakar, Sénégal).",
+      "domains": [
+        "polyvalent-digital"
+      ],
+      "skills": [
+        "Polyvalence"
+      ],
+      "educationLevel": "sans-diplome",
+      "educationLabel": "Compétences & Portfolio prioritaires",
+      "certificationsAccepted": true,
+      "aiSummary": "Chargé·e de communication et d’appui aux programmes — Offre publiée sur Senjob (Dakar, Sénégal).",
+      "defaultScore": 76
+    },
+    {
+      "id": "coinafrique-live-6126263",
+      "title": "Assistant (e) commercial",
+      "company": "Annonceur CoinAfrique",
+      "location": "Mermoz-Sacré Coeur, Dakar, Sénégal",
+      "region": "senegal",
+      "workMode": "onsite",
+      "contractType": "CDI / CDD",
+      "source": "CoinAfrique",
+      "sourceCategory": "priority-senegal",
+      "publishedAt": "2026-12-03",
+      "deadline": null,
+      "url": "https://sn.coinafrique.com/annonce/offres-demploi/assistant-e-commercial-6126263",
+      "applyEmail": "masdimmo2@gmail.com",
+      "applyPhone": null,
+      "description": "Une entreprise a la place est a la recherche d'un (e) assistant( e) commercial experimente.\n\ncandidature recu uniquement par email; masdimmo2@gmail.com",
+      "domains": [
+        "polyvalent-digital"
+      ],
+      "skills": [],
+      "educationLevel": "sans-diplome",
+      "educationLabel": "Compétences & Portfolio prioritaires",
+      "certificationsAccepted": true,
+      "aiSummary": "Une entreprise a la place est a la recherche d'un (e) assistant( e) commercial experimente. candidature recu uniquement par email; masdimmo2@gmail.com",
+      "defaultScore": 76
+    },
+    {
+      "id": "coinafrique-live-5866584",
+      "title": "Offre d'emploi - Assistante",
+      "company": "Annonceur CoinAfrique",
+      "location": "HLM, Dakar, Sénégal",
+      "region": "senegal",
+      "workMode": "onsite",
+      "contractType": "CDI / CDD",
+      "source": "CoinAfrique",
+      "sourceCategory": "priority-senegal",
+      "publishedAt": "2026-12-03",
+      "deadline": null,
+      "url": "https://sn.coinafrique.com/annonce/offres-demploi/offre-demploi-assistante-5866584",
+      "applyEmail": null,
+      "applyPhone": null,
+      "description": "Recrutement : assistante\ndestination : atelier de couture\nadresse : marché hlm\nhoraire : 09h-19h\nsalaire : à discuter\nnb: âgée de 30ans et plus\nurgent :une personne disponible, prête pour commencer",
+      "domains": [
+        "polyvalent-digital"
+      ],
+      "skills": [],
+      "educationLevel": "sans-diplome",
+      "educationLabel": "Compétences & Portfolio prioritaires",
+      "certificationsAccepted": true,
+      "aiSummary": "Recrutement : assistante destination : atelier de couture adresse : marché hlm horaire : 09h-19h salaire : à discuter nb: âgée de 30ans et plus urgent :une personne disponible, prête pour commencer",
+      "defaultScore": 76
+    },
+    {
+      "id": "wp-concoursn-466851",
+      "title": "La CRF recrute 01 Coordinateur d'équipe éducative-MECS-MNA",
+      "company": "CRF",
+      "location": "Dakar, Sénégal",
+      "region": "senegal",
+      "workMode": "onsite",
+      "contractType": "CDI / CDD",
+      "source": "Concoursn",
+      "sourceCategory": "local-senegal",
+      "publishedAt": "2026-12-02",
+      "deadline": null,
+      "url": "https://concoursn.com/la-crf-recrute-01-coordinateur-dequipe-educative-mecs-mna/",
+      "applyEmail": null,
+      "applyPhone": null,
+      "description": "À la tête d’un important réseau de 600 établissements dans les secteurs sanitaire, médico-social, social et de l’enseignement, la Croix-Rouge française emploie plus de 18 000 salariés. 70 métiers la composent dans des structures au cœur des enjeux de société, qui développent de nouveaux projets et travaillent à des solutions innovantes.\n\nEn nous rejoignant, vous partagerez notre engagement et notre éthique et développerez vos compétences.\n\nPrésentation de l’établissement\n\nLa Maison d’Enfants à Caractère Social (MECS) de Montfermeil, établissement de la Croix-Rouge française, accueille, héberge et accompagne des Mineurs Non Accompagnés (MNA), filles et garçons, âgés de 11 à 15 ans, confiés par l’Aide Sociale à l’Enfance.\n\nL’établissement assure un cadre éducatif structurant et bienveillant, favorisant la protection, l’autonomie et l’insertion sociale des jeunes.\n\nPoste\n\nSous la responsabilité du Responsable de service éducatif, vous assurez une mission de coordination centrée sur le quotidien des jeunes, leur accompagnement et l’organisation de leurs différents temps de vie.\n\nEn lien avec les éducateurs, vous veillez à la cohérence et au bon déroulement des activités, des accompagnements individuels et de la vie collective.\n\nVos missions\n\n• Organiser et coordonner le quotidien des jeunes\n\n• Veiller à l’organisation des différents temps de vie des jeunes : présence, routines quotidiennes, repas, hygiène, entretien des chambres et vie collective.\n\n• Recenser les rendez-vous médicaux, administratifs et scolaires et veiller à leur programmation et à leur réalisation.\n\n• Coordonner avec les éducateurs les accompagnements extérieurs, en tenant compte des besoins et des disponibilités des jeunes.\n\n• Veiller à l’articulation des rendez-vous, des activités et des différents temps",
+      "domains": [
+        "polyvalent-digital"
+      ],
+      "skills": [],
+      "educationLevel": "sans-diplome",
+      "educationLabel": "Compétences & Portfolio prioritaires",
+      "certificationsAccepted": true,
+      "aiSummary": "À la tête d’un important réseau de 600 établissements dans les secteurs sanitaire, médico-social, social et de l’enseignement, la Croix-Rouge française emploie plus de 18 000 salariés.",
+      "defaultScore": 76
+    },
+    {
+      "id": "jobicy-166705",
+      "title": "Frontend Software Engineer",
+      "company": "Amplemarket",
+      "location": "EMEA,  LATAM",
+      "region": "international",
+      "workMode": "remote",
+      "contractType": "Full-Time",
+      "source": "Jobicy",
+      "sourceCategory": "remote-international",
+      "publishedAt": "2026-12-03",
+      "url": "https://jobicy.com/jobs/166705-frontend-software-engineer-2",
+      "description": "What is Amplemarket all about?\n\nAmplemarket's premise is that a lot of the playbooks used by B2B sales teams that worked 5 years ago don't cut it anymore.\n\nIn today's environment, sales teams need to have a tremendous amount of information about their prospects to decide when is the best moment and channel to reach out in the most relevant way. You can't do this with 5 different data/sales enablement point solutions that don't share the same data schema and barely communicate with each other. Amplemarket is the all-in-one compound solution that enables this.\n\nOur AI-powered sales platform helps B2B companies generate more opportunities thanks to our advanced lead generation engine, hyper-personalized sequencing, omnichannel outreach, and AI-powered smart actions. We are backed by Y Combinator, and we are powering the sales teams at some of the fastest-growing companies in the world like Deel, Moveworks, H1 and Vanta.\n\nImportant Notice: Beware of Recruitment Scams\n\nIt has come to our attention that there are fraudulent activities targeting job seekers, where individuals are impersonating Amplemarket by using fake profiles, domains, and emails.\nPlease be informed that Amplemarket always uses our main domain (amplemarket.com) for all hiring and recruitment purposes. Any communication or offer not originating from an amplemarket.com email address should be regarded as suspicious.\n\n• We will never request personal financial information (such as bank account details) during the ini",
+      "domains": [
+        "dev-apps"
+      ],
+      "skills": [],
+      "educationLevel": "sans-diplome",
+      "educationLabel": "Compétences & Portfolio prioritaires",
+      "certificationsAccepted": true,
+      "aiSummary": "What is Amplemarket all about? Amplemarket's premise is that a lot of the playbooks used by B2B sales teams that worked 5 years ago don't cut it anymore.",
+      "defaultScore": 76
+    },
+    {
+      "id": "jobicy-166694",
+      "title": "FP&A Automation Analyst (Remote - Brazil)",
+      "company": "Loadsmart",
+      "location": "Brazil",
+      "region": "international",
+      "workMode": "remote",
+      "contractType": "Contract",
+      "source": "Jobicy",
+      "sourceCategory": "remote-international",
+      "publishedAt": "2026-12-03",
+      "url": "https://jobicy.com/jobs/166694-fp-a-automation-analyst-remote-brazil",
+      "description": "ARE YOU INTERESTED IN JOINING AN INNOVATIVE LOGISTICS TECHNOLOGY COMPANY?\n\nLoadsmart is a growth-stage technology company valued at over $1 billion (a true Tech Unicorn)!\n\nWe are a collection of industry veterans and user-centered engineers using innovative technology to fearlessly reinvent the future of freight by helping shippers, brokers, warehouses and carriers to move more with less.\n\nWith headquarters in Chicago and a globally distributed remote team, Loadsmart continues to attract top talent committed to driving meaningful change. We seek professionals who embody our core values: curiosity, clarity, results, commitment, and teamwork.\n\nLoadsmart's Finance team is looking for a Brazil based analyst who can use AI to automate the repetitive work in FP&A and take ownership of our monthly and quarterly incentive calculations.\n\nThis is a hybrid role: part finance analyst, part automation builder. You will turn manual spreadsheet and reporting workflows into reliable, AI-assisted pipelines, and you will make sure the people who earn variable compensation are paid accurately and on time. We care more about what you can build and how you think, so candidates from FP&A, data analytics, analytics engineering, or AI/automation backgrounds are all welcome to apply.\n\nTEAM: Finance\n\nLOCATION: Remote from anywhere in Brazil\n\nWHAT YOU WILL DO:\n\n• Automate recurring FP&A work by identifying and prioritizing manual workflows (budget roll-ups, variance analysis, forecast refreshes, monthl",
+      "domains": [
+        "ia-automatisation"
+      ],
+      "skills": [
+        "Make",
+        "Data Analytics",
+        "Reporting KPI"
+      ],
+      "educationLevel": "sans-diplome",
+      "educationLabel": "Compétences & Portfolio prioritaires",
+      "certificationsAccepted": true,
+      "aiSummary": "ARE YOU INTERESTED IN JOINING AN INNOVATIVE LOGISTICS TECHNOLOGY COMPANY? Loadsmart is a growth-stage technology company valued at over $1 billion (a true Tech Unicorn)!",
+      "defaultScore": 76
+    },
+    {
+      "id": "arbeitnow-full-stack-software-engineer-produktentwicklung-kundenbetreuung-porza-42868",
+      "title": "Full Stack Software Engineer – Produktentwicklung & Kundenbetreuung (m/w/d)",
+      "company": "BlitzSimple SA",
+      "location": "Berlin (Remote)",
+      "region": "international",
+      "workMode": "remote",
+      "contractType": "Freiberufler / selbstständiger / freelance / berufserfahren",
+      "source": "Arbeitnow",
+      "sourceCategory": "remote-international",
+      "publishedAt": "2026-12-03",
+      "url": "https://www.arbeitnow.ch/jobs/companies/blitzsimple-sa/full-stack-software-engineer-produktentwicklung-kundenbetreuung-porza-42868",
+      "description": "100 % · Remote (Europa) · Deutsch C1/C2 · KI-gestützte Softwareentwicklung\n\nEntwickle Software. Verstehe unsere Kunden. Übernimm Verantwortung.\n\nWir sind ein kleines Schweizer Softwareunternehmen, das digitale Lösungen für Zeitungsverlage entwickelt. Unsere Produkte unterstützen Verlage bei der digitalen Veröffentlichung ihrer Inhalte – von Websites und E-Paper über mobile Apps bis hin zu Newslettern, Werbung und weiteren digitalen Angeboten.\n\nWir haben kurze Entscheidungswege, langjährige Kundenbeziehungen und viele Ideen für neue Produkte.\n\nWir suchen jemanden, der nicht einfach nur Aufgaben abarbeitet, sondern Verantwortung für unsere Produkte und die tägliche Zusammenarbeit mit unseren Kunden übernimmt .\n\nDu verstehst die Anliegen unserer Verlage, findest passende Lösungen und setzt diese selbstständig um. Gleichzeitig entwickelst du neue Funktionen, verbesserst bestehende Produkte und gestaltest die Weiterentwicklung unseres Unternehmens aktiv mit.\n\nDabei setzt du moderne KI-Entwicklungswerkzeuge wie Claude Code oder Codex ein. Für uns zählt nicht, wie viel Code du schreibst, sondern wie gut du Probleme verstehst und löst.\n\nDeine Aufgaben\n\nSoftware entwickeln und verbessern\n\n• Du entwickelst unsere Websites, CMS-Funktionen und digitalen Publishing-Produkte weiter.\n\n• Du konzipierst und realisierst neue Funktionen und Produkte, beispielsweise Newsletter-Auswertungen, moderne Website-Designs oder Lösungen für redaktionelle Abläufe.\n\n• Du arbeitest mit PHP, JavaScript, HTML",
+      "domains": [
+        "dev-apps"
+      ],
+      "skills": [
+        "ChatGPT / LLM",
+        "Développement Web",
+        "JavaScript",
+        "PHP / Laravel"
+      ],
+      "educationLevel": "sans-diplome",
+      "educationLabel": "Compétences & Portfolio prioritaires",
+      "certificationsAccepted": true,
+      "aiSummary": "100 % · Remote (Europa) · Deutsch C1/C2 · KI-gestützte Softwareentwicklung Entwickle Software. Wir sind ein kleines Schweizer Softwareunternehmen, das digitale Lösungen für Zeitungsverlage entwickelt.",
+      "defaultScore": 76
+    },
+    {
+      "id": "arbeitnow-remote-ios-developer-hilversum-257196",
+      "title": "iOS Developer",
+      "company": "Dawn Technology",
+      "location": "Werken op afstand (Remote)",
+      "region": "international",
+      "workMode": "remote",
+      "contractType": "Mid / fulltime permanent",
+      "source": "Arbeitnow",
+      "sourceCategory": "remote-international",
+      "publishedAt": "2026-12-03",
+      "url": "https://www.arbeitnow.nl/jobs/companies/dawn-technology/remote-ios-developer-hilversum-257196",
+      "description": "iOS Developer – Maatwerk Software met Impact\n\nWij weten dat wat op het eerste gezicht eenvoudig lijkt, vaak complexer is dan men denkt. En wij begrijpen dat technologie geen barrière mag zijn, maar juist de verbinding naar een bestendige maatschappij.\n\nBij Dawn Technology bouwen we niet zomaar digitale oplossingen. We ontwikkelen hoogwaardige maatwerk software die het leven van mensen verrijkt. Binnen onze Smart Devices afdeling bouwen we apps die impact maken. Van media apps voor bedrijven als Pathé en RTL met miljoenen gebruikers, tot de app van het KNMI waarmee we belangrijke weerswaarschuwingen zoals code rood meldingen afgeven. We maken geen compromissen op kwaliteit en zoeken altijd naar de best mogelijke oplossing, tot in de kleinste details.\n\nOm onze groeiambities te realiseren zoeken we een ervaren iOS Developer . Iemand die energie krijgt van het bouwen aan apps die miljoenen mensen dagelijks gebruiken. Je denkt verder dan code alleen en werkt graag samen aan betekenisvolle producten.\n\nJouw rol\n\nAls iOS Developer ben je een ervaren software engineer die graag kennis deelt binnen een hecht team. Je zet de gebruikerservaring altijd centraal en bouwt mee aan stabiele, schaalbare mobiele architecturen. De techstack met Swift, SwiftUI, UIKit, MVVM-C en TCA is voor jou bekend terrein.\n\nJe werkt nauw samen met product owners, testers en Android engineers aan complete platformen. Samen vertalen jullie complexe klantvragen naar vloeiende mobiele applicaties. Je krijgt de vri",
+      "domains": [
+        "dev-apps"
+      ],
+      "skills": [
+        "Make"
+      ],
+      "educationLevel": "sans-diplome",
+      "educationLabel": "Compétences & Portfolio prioritaires",
+      "certificationsAccepted": true,
+      "aiSummary": "iOS Developer – Maatwerk Software met Impact Wij weten dat wat op het eerste gezicht eenvoudig lijkt, vaak complexer is dan men denkt. En wij begrijpen dat technologie geen barrière mag zijn, maar juist de verbinding naar een bestendige maatschappij. Bij Dawn Technology bouwen we niet zomaar digitale oplossingen.",
       "defaultScore": 76
     },
     {
@@ -1149,108 +1709,56 @@
       "defaultScore": 76
     },
     {
-      "id": "senjob-live-164900",
-      "title": "Gestionnaire de portabilité – Opérations télécoms entreprises",
-      "company": "",
-      "location": "Dakar, Sénégal",
-      "region": "senegal",
-      "workMode": "onsite",
-      "contractType": "CDI / CDD",
-      "source": "Senjob",
-      "sourceCategory": "priority-senegal",
-      "publishedAt": "2026-12-02",
-      "deadline": null,
-      "url": "https://senjob.com/jobseekers/gestionnaire-de-portabilité-–-opérations-télécoms-entreprises_e_164900.html",
-      "applyEmail": null,
-      "applyPhone": null,
-      "description": "Gestionnaire de portabilité – Opérations télécoms entreprises — Offre publiée sur Senjob (Dakar, Sénégal).",
+      "id": "remotive-2091165",
+      "title": "Full-Stack Developer",
+      "company": "Fluence International, Inc.",
+      "location": "Worldwide",
+      "region": "international",
+      "workMode": "remote",
+      "contractType": "CDI / Remote International",
+      "source": "Remotive",
+      "sourceCategory": "remote-international",
+      "publishedAt": "2026-11-29",
+      "url": "https://remotive.com/remote-jobs/software-development/full-stack-developer-2091165",
+      "description": "We’re looking for a pragmatic, security-minded Full-Stack Developer to help build and scale Fluence’s B2B products used by clinicians, researchers, and organizations in psychedelic-assisted therapy and mental health. You’ll work closely with and report to our Senior AI & Design Lead to turn product requirements into robust, secure, and well-documented applications, as well as maintain existing ones.\n\nWhat you’ll do\n\n•\nBuild and maintain full-stack web applications using React and Next.js .\n\n•\nArchitect reliable, performant backends and APIs; familiarity with AWS (Lambda, ECS/Fargate, API Gateway, RDS/DynamoDB, S3, CloudFront, Cognito, etc.) is important. AWS Bedrock and AWS CloudTrail experience is a plus.\n\n•\nImplement secure authentication, authorization, and role-based access for clinician, admin, and other user workflows.\n\n•\nDesign data models and flows with privacy, auditability, and regulatory considerations in mind.\n\n•\nIntegrate with internal and external APIs and third-party services used in our B2B stack.\n\n•\nExperience with LLM/AI features in production (guardrails, logging, security considerations).\n\n•\nImplement logging, monitor performance, and ship production-quality code. Datadog and Sentry experience is a plus.\n\n•\nCollaborate directly with the Senior AI & Design Lead for clear ownership, feedback, and iteration.\n\n•\nMaintain clear documentation of architecture, decisions, and interfaces for internal teams.\n\n•\n(Bonus) Use Convex or similar BaaS / serverless data pl",
       "domains": [
-        "polyvalent-digital"
+        "dev-apps"
       ],
-      "skills": [],
+      "skills": [
+        "ChatGPT / LLM",
+        "React"
+      ],
       "educationLevel": "sans-diplome",
       "educationLabel": "Compétences & Portfolio prioritaires",
       "certificationsAccepted": true,
-      "aiSummary": "Gestionnaire de portabilité – Opérations télécoms entreprises — Offre publiée sur Senjob (Dakar, Sénégal).",
-      "defaultScore": 76
+      "aiSummary": "We’re looking for a pragmatic, security-minded Full-Stack Developer to help build and scale Fluence’s B2B products used by clinicians, researchers, and organizations in psychedelic-assisted therapy and mental health.",
+      "defaultScore": 75
     },
     {
-      "id": "senjob-live-165072",
-      "title": "Informaticien Gestionnaire de Flotte et Suivi GPS",
-      "company": "",
-      "location": "Dakar, Sénégal",
+      "id": "jobspy-linkedin-967525",
+      "title": "(Fluent English & French) Video Editor for Social Media Content (Remote)",
+      "company": "SupportYourApp",
+      "location": "Dakar, Dakar Region, Senegal",
       "region": "senegal",
-      "workMode": "onsite",
+      "workMode": "remote",
       "contractType": "CDI / CDD",
-      "source": "Senjob",
-      "sourceCategory": "priority-senegal",
-      "publishedAt": "2026-12-02",
-      "deadline": null,
-      "url": "https://senjob.com/jobseekers/informaticien-gestionnaire-de-flotte-et-suivi-gps_e_165072.html",
-      "applyEmail": null,
-      "applyPhone": null,
-      "description": "Informaticien Gestionnaire de Flotte et Suivi GPS — Offre publiée sur Senjob (Dakar, Sénégal).",
+      "source": "Linkedin (JobSpy)",
+      "sourceCategory": "global-board",
+      "publishedAt": "2026-11-27",
+      "url": "https://www.linkedin.com/jobs/view/4495584727",
+      "description": "Offre (Fluent English & French) Video Editor for Social Media Content (Remote) chez SupportYourApp trouvée sur Linkedin.",
       "domains": [
-        "polyvalent-digital"
+        "community-social"
       ],
-      "skills": [],
+      "skills": [
+        "Social Media",
+        "Montage Vidéo"
+      ],
       "educationLevel": "sans-diplome",
       "educationLabel": "Compétences & Portfolio prioritaires",
       "certificationsAccepted": true,
-      "aiSummary": "Informaticien Gestionnaire de Flotte et Suivi GPS — Offre publiée sur Senjob (Dakar, Sénégal).",
-      "defaultScore": 76
-    },
-    {
-      "id": "coinafrique-live-6126263",
-      "title": "Assistant (e) commercial",
-      "company": "Annonceur CoinAfrique",
-      "location": "Mermoz-Sacré Coeur, Dakar, Sénégal",
-      "region": "senegal",
-      "workMode": "onsite",
-      "contractType": "CDI / CDD",
-      "source": "CoinAfrique",
-      "sourceCategory": "priority-senegal",
-      "publishedAt": "2026-12-02",
-      "deadline": null,
-      "url": "https://sn.coinafrique.com/annonce/offres-demploi/assistant-e-commercial-6126263",
-      "applyEmail": "masdimmo2@gmail.com",
-      "applyPhone": null,
-      "description": "Une entreprise a la place est a la recherche d'un (e) assistant( e) commercial experimente.\n\ncandidature recu uniquement par email; masdimmo2@gmail.com",
-      "domains": [
-        "polyvalent-digital"
-      ],
-      "skills": [],
-      "educationLevel": "sans-diplome",
-      "educationLabel": "Compétences & Portfolio prioritaires",
-      "certificationsAccepted": true,
-      "aiSummary": "Une entreprise a la place est a la recherche d'un (e) assistant( e) commercial experimente. candidature recu uniquement par email; masdimmo2@gmail.com",
-      "defaultScore": 76
-    },
-    {
-      "id": "coinafrique-live-5866584",
-      "title": "Offre d'emploi - Assistante",
-      "company": "Annonceur CoinAfrique",
-      "location": "HLM, Dakar, Sénégal",
-      "region": "senegal",
-      "workMode": "onsite",
-      "contractType": "CDI / CDD",
-      "source": "CoinAfrique",
-      "sourceCategory": "priority-senegal",
-      "publishedAt": "2026-12-02",
-      "deadline": null,
-      "url": "https://sn.coinafrique.com/annonce/offres-demploi/offre-demploi-assistante-5866584",
-      "applyEmail": null,
-      "applyPhone": null,
-      "description": "Recrutement : assistante\ndestination : atelier de couture\nadresse : marché hlm\nhoraire : 09h-19h\nsalaire : à discuter\nnb: âgée de 30ans et plus\nurgent :une personne disponible, prête pour commencer",
-      "domains": [
-        "polyvalent-digital"
-      ],
-      "skills": [],
-      "educationLevel": "sans-diplome",
-      "educationLabel": "Compétences & Portfolio prioritaires",
-      "certificationsAccepted": true,
-      "aiSummary": "Recrutement : assistante destination : atelier de couture adresse : marché hlm horaire : 09h-19h salaire : à discuter nb: âgée de 30ans et plus urgent :une personne disponible, prête pour commencer",
-      "defaultScore": 76
+      "aiSummary": "Offre (Fluent English & French) Video Editor for Social Media Content (Remote) chez SupportYourApp trouvée sur Linkedin.",
+      "defaultScore": 75
     },
     {
       "id": "expatdakar-live-6823174",
@@ -1280,6 +1788,32 @@
       "certificationsAccepted": false,
       "aiSummary": "Expat-Dakar Jobs recrute un(e) Head of Data & IA (basé à Dakar, Sénégal, CDI / CDD). Compétences clés repérées : IA Générative. Niveau annoncé : Master / Bac+5.",
       "defaultScore": 72
+    },
+    {
+      "id": "remotive-2091136",
+      "title": "Senior React Full-stack Developer",
+      "company": "Lemon.io",
+      "location": "LATAM, Europe, USA, Canada, APAC",
+      "region": "international",
+      "workMode": "remote",
+      "contractType": "CDI / Remote International",
+      "source": "Remotive",
+      "sourceCategory": "remote-international",
+      "publishedAt": "2026-11-10",
+      "url": "https://remotive.com/remote-jobs/software-development/senior-react-full-stack-developer-2091136",
+      "description": "Lemon.io helps companies in the US and Europe hire experienced engineers, from funded startups to teams like Klarna, Retool, and Pinterest. We’ve been doing this since 2015, and more than 1,500 companies have hired engineers through us.\n\nNew roles for Senior React Full-stack Engineers come in all the time, and several are open right now.\n\nTwo ways to work with clients\n\n• Contract: most roles are contract-based. You join the client’s team and work as part of it.\n\n• Direct hire: some clients hire engineers full-time, and we support you through the process.\n\nBecause companies trust our vetting, applying through Lemon.io is often a shortcut. You get to the client faster than going through their full hiring process on your own.\n\nWhat you get\n\n• Competitive rate, based on your seniority and skills\n\n• We find the projects. No client hunting or rate negotiations. We match you manually based on your skills and preferences.\n\n• Flexible schedule. Work async or with a small overlap with the team’s hours.\n\n• No micromanagement, no screen trackers\n\n• Direct work with clients, most of them with technical backgrounds\n\n• Ongoing support from your application through every project, plus a community of engineers from 75+ countries\n\nWho we’re looking for\n\nSenior React & Python Developers with:\n\n• 5+ years of software development experience.\n\nCommercial experience:\n\n•\nReact.js 3+ years & Python 3+ years\n\nOR\nReact.js 2+ years & Python 5+ years\nOR\nReact.js 5+ years & Python 2+ years\n\n•\nExperience w",
+      "domains": [
+        "dev-apps"
+      ],
+      "skills": [
+        "Python",
+        "React"
+      ],
+      "educationLevel": "sans-diplome",
+      "educationLabel": "Compétences & Portfolio prioritaires",
+      "certificationsAccepted": true,
+      "aiSummary": "Lemon.io helps companies in the US and Europe hire experienced engineers, from funded startups to teams like Klarna, Retool, and Pinterest. We’ve been doing this since 2015, and more than 1,500 companies have hired engineers through us.",
+      "defaultScore": 69
     },
     {
       "id": "expatdakar-live-6874603",
@@ -1363,6 +1897,55 @@
       "certificationsAccepted": false,
       "aiSummary": "Implantée à Dakar, ALTEN Sénégal est la filiale du groupe ALTEN, leader mondial de l'ingénierie et du conseil en technologies.",
       "defaultScore": 63
+    },
+    {
+      "id": "remotive-2069746",
+      "title": "Tech Lead Full-Stack Rails Engineer",
+      "company": "Mitre Media",
+      "location": "USA, Canada, USA timezones",
+      "region": "international",
+      "workMode": "remote",
+      "contractType": "CDI / Remote International",
+      "source": "Remotive",
+      "sourceCategory": "remote-international",
+      "publishedAt": "2026-11-14",
+      "url": "https://remotive.com/remote-jobs/software-development/tech-lead-full-stack-rails-engineer-2069746",
+      "description": "About Mitre Media\n\nMitre Media is redefining FinTech with AI-driven tools that empower millions of investors. Our portfolio, including Dividend.com and MutualFunds.com, leverages LLMs to deliver novel data insights and visually rich user experiences. For over a decade, we’ve served individual investors, financial advisors, and top asset managers like BlackRock and Vanguard through our premium data, tools, and advertising solutions. Join our lean, entrepreneurial team to shape the future of AI-powered investing from your location ±3 hours from Eastern Time.\n\nOur users are deeply engaged, spending over 5 minutes per visit with a bounce rate below 10%, researching investments across hundreds of different categories. With 40 million brokerage accounts in the U.S., we take pride in building tools that make a real impact, fostering a culture of trust, innovation, and dynamism. If you’re passionate about financial technology and AI, we’d love to connect!\n\nAbout the Role\n\nAs a Full-Stack Rails Tech Lead, you’ll architect and implement LLM-powered web applications within our microservices-based Rails 8 platform. Reporting directly to our CTO, you’ll collaborate with a small, high-impact team to deliver user experiences across Dividend.com, MutualFunds.com and other brands within our portfolio. This role combines expert Ruby on Rails skills with AI integration expertise, requiring you to leverage LLMs in your development workflow, state management and user interactions.\n\nYou’ll work in",
+      "domains": [],
+      "skills": [
+        "ChatGPT / LLM",
+        "Make",
+        "Reporting KPI"
+      ],
+      "educationLevel": "sans-diplome",
+      "educationLabel": "Compétences & Portfolio prioritaires",
+      "certificationsAccepted": true,
+      "aiSummary": "About Mitre Media Mitre Media is redefining FinTech with AI-driven tools that empower millions of investors. Our portfolio, including Dividend.com and MutualFunds.com, leverages LLMs to deliver novel data insights and visually rich user experiences.",
+      "defaultScore": 52
+    },
+    {
+      "id": "remotive-2091212",
+      "title": "Produktspezialist:in (German-speaking)",
+      "company": "Creative Force ",
+      "location": "Europe, EMEA, Germany, European timezones",
+      "region": "international",
+      "workMode": "remote",
+      "contractType": "CDI / Remote International",
+      "source": "Remotive",
+      "sourceCategory": "remote-international",
+      "publishedAt": "2026-11-25",
+      "url": "https://remotive.com/remote-jobs/customer-service/produktspezialist-in-german-speaking-2091212",
+      "description": "You know SaaS. You like helping people get it right. And you'd rather have a real conversation than a hard sell.\n\nDo you speak German natively and want to help organisations get the most from a world-class SaaS platform? Then this might be the role you're looking for.\n\nJoin a lean-by-design, globally recognised B2B SaaS company as the German-speaking specialist for our DACH+ markets. No cold calling, no quotas — just meaningful conversations that help interested people discover how our software makes their work easier, then supporting them brilliantly once they're on board.\n\nYou won't be opening the market alone. Our marketing team already brings in German-speaking interest, and our experienced English-speaking sales colleagues handle these leads well. Your edge is simple and valuable: when a German-speaking prospect wants a demo auf Deutsch , or a new client wants onboarding and support in their own language, you're the person who makes that feel effortless — gründlich, verlässlich und auf den Punkt.\n\nJoin our Rebel Alliance\n\nWe're a diverse, remote crew that takes the work seriously without taking ourselves too seriously. You'll be a valued member of our global Client Success team, well supported with the tools, knowledge and people you need to do excellent work. In time you'll learn to work across teams and draw on our collective expertise — and you'll have real backing at every turn to grow into a confident product expert.\n\nWhat you'll do\n\n•\nRun German-language demos for ",
+      "domains": [],
+      "skills": [
+        "Make",
+        "Excel avancé"
+      ],
+      "educationLevel": "sans-diplome",
+      "educationLabel": "Compétences & Portfolio prioritaires",
+      "certificationsAccepted": true,
+      "aiSummary": "You like helping people get it right. And you'd rather have a real conversation than a hard sell. Do you speak German natively and want to help organisations get the most from a world-class SaaS platform?",
+      "defaultScore": 51
     }
   ]
 }
