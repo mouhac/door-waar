@@ -1,8 +1,8 @@
 {
   "platform": "Door Waar",
-  "updatedAt": "2026-12-04T11:56:22.235Z",
-  "totalJobs": 79,
-  "liveFetchedCount": 46,
+  "updatedAt": "2026-12-04T20:03:12.470Z",
+  "totalJobs": 90,
+  "liveFetchedCount": 51,
   "allDirectLinks": true,
   "prioritySites": [
     "https://senjob.com/",
@@ -36,8 +36,15 @@
       "name": "Arbeitnow",
       "tier": 2,
       "status": "ok",
-      "count": 14,
-      "liveCount": 5
+      "count": 18,
+      "liveCount": 4
+    },
+    {
+      "name": "Jobicy",
+      "tier": 2,
+      "status": "ok",
+      "count": 15,
+      "liveCount": 7
     },
     {
       "name": "Concoursn",
@@ -45,13 +52,6 @@
       "status": "ok",
       "count": 10,
       "liveCount": 5
-    },
-    {
-      "name": "Jobicy",
-      "tier": 2,
-      "status": "ok",
-      "count": 8,
-      "liveCount": 1
     },
     {
       "name": "Remotive",

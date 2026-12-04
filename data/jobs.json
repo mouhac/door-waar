@@ -1,9 +1,9 @@
 {
   "meta": {
     "platform": "Door Waar",
-    "updatedAt": "2026-12-04T11:56:22.235Z",
-    "totalJobs": 79,
-    "liveFetchedCount": 46,
+    "updatedAt": "2026-12-04T20:03:12.470Z",
+    "totalJobs": 90,
+    "liveFetchedCount": 51,
     "allDirectLinks": true,
     "prioritySites": [
       "https://senjob.com/",
@@ -37,8 +37,15 @@
         "name": "Arbeitnow",
         "tier": 2,
         "status": "ok",
-        "count": 14,
-        "liveCount": 5
+        "count": 18,
+        "liveCount": 4
+      },
+      {
+        "name": "Jobicy",
+        "tier": 2,
+        "status": "ok",
+        "count": 15,
+        "liveCount": 7
       },
       {
         "name": "Concoursn",
@@ -46,13 +53,6 @@
         "status": "ok",
         "count": 10,
         "liveCount": 5
-      },
-      {
-        "name": "Jobicy",
-        "tier": 2,
-        "status": "ok",
-        "count": 8,
-        "liveCount": 1
       },
       {
         "name": "Remotive",
@@ -421,6 +421,86 @@
       "defaultScore": 89
     },
     {
+      "id": "jobicy-167472",
+      "title": "Freelance Campaign Manager, Tech, AI (UK / Europe)",
+      "company": "Kyra",
+      "location": "Europe",
+      "region": "international",
+      "workMode": "remote",
+      "contractType": "Contract",
+      "source": "Jobicy",
+      "sourceCategory": "remote-international",
+      "publishedAt": "2026-12-04",
+      "url": "https://jobicy.com/jobs/167472-freelance-campaign-manager-tech-ai-uk-europe",
+      "description": "About Kyra\n\nKyra is an enterprise influencer marketing platform working with brands like SharkNinja, Coach, H&M, Ray-Ban, and Converse. Our platform manages the full lifecycle — creator discovery, campaign management, content review, payments, analytics, and AI-powered intelligence across TikTok, Instagram, and YouTube.\n\n📍 Location: UK 🇬🇧\n\n•\n⏳ Duration: Freelance, potentially up to 3 months with likelihood to extend\n\n•\n💳 Verticals: Tech / AI\n\n•\n🕘 Working pattern: Must be available work 9am to 6pm GMT or CET\n\n•\n🗓️ Proposed start date: Likely Start date: Jan 2027.\n\n✨ Freelance opportunities\nWe’re hiring freelance Senior Campaign Managers with experience across Tech / AI. You’ll predominantly work with one client.\nOur clients want to be great at creator marketing, and they move quickly. Briefs evolve once a campaign is live, and our best campaign managers enjoy shaping them with the client.\n\n🎯 Your role\n\n•\nYou own the account and are the first point of contact for the client and Client Solutions\n\n•\nYou lead client conversations on scope, budget and performance\n\n•\nA director sets the strategy, and you deliver it end to end\n\n•\nYou manage a Campaign Manager and keep quality high on busy accounts\n\n🏆 To succeed in this role\n\n💰 Commercial\n\n•\nYou hit the CPV or CPM agreed with the client. You watch reach and engagement closely and shift budget or creators mid-campaign to stay on target\n\n•\nYou negotiate rates that fit the budget, and creators are keen to work with us again\n\n•\nW",
+      "domains": [
+        "ia-automatisation",
+        "community-social"
+      ],
+      "skills": [
+        "TikTok",
+        "Instagram"
+      ],
+      "educationLevel": "sans-diplome",
+      "educationLabel": "Compétences & Portfolio prioritaires",
+      "certificationsAccepted": true,
+      "aiSummary": "About Kyra Kyra is an enterprise influencer marketing platform working with brands like SharkNinja, Coach, H&M, Ray-Ban, and Converse. Our platform manages the full lifecycle — creator discovery, campaign management, content review, payments, analytics, and AI-powered intelligence across TikTok, Instagram, and YouTube.",
+      "defaultScore": 88
+    },
+    {
+      "id": "arbeitnow-remote-staff-data-scientist-306690",
+      "title": "Staff Data Scientist",
+      "company": "Duck Duck Go",
+      "location": "Remote (Remote)",
+      "region": "international",
+      "workMode": "remote",
+      "contractType": "Full Time",
+      "source": "Arbeitnow",
+      "sourceCategory": "remote-international",
+      "publishedAt": "2026-12-04",
+      "url": "https://www.arbeitnow.com/jobs/companies/duck-duck-go/remote-staff-data-scientist-306690",
+      "description": "Who We Are\n\nHi, we're DuckDuckGo, the online protection company and remote-first team of 400+ on a mission to raise the standard of trust online. Founded in 2008 and profitable since 2014, our annual revenue is in the hundreds of millions USD and millions use our browser on Mac , Windows , iOS , and Android , our search engine , and the DuckDuckGo subscription . We also offer private, useful, and optional AI, including Duck.ai , which lets you chat privately with ChatGPT, Claude, and other AIs, all in one place.\n\nOur culture of trust, inclusivity, and empowered project management underpins everything we do, where each team member takes full ownership of their projects, from scoping and execution to postmortem. If you're seeking end-to-end ownership of your work, you've come to the right place!\n\nYour Team and Role\n\nWorking on the Data Science Functional Team, you'll drive product and business impact through improving our search engine ranking and results. Recent projects include:\n\n• Improving first-phase ranking quality and precision without sacrificing latency\n\n• Developing new lexical-matching and document-authority signals\n\n• Expanding our search evaluations to measure relevancy readiness and surface ranking blindspots\n\n• Investigating LLMs for feature generation and ranking\n\nOur data meets rigorous privacy standards and is necessarily sparse, so you'll need to think creatively to surface actionable insights in an evidence-first culture where quantitative rigor is the basel",
+      "domains": [
+        "data-bi",
+        "ia-automatisation"
+      ],
+      "skills": [
+        "ChatGPT / LLM"
+      ],
+      "educationLevel": "sans-diplome",
+      "educationLabel": "Compétences & Portfolio prioritaires",
+      "certificationsAccepted": true,
+      "aiSummary": "Who We Are Hi, we're DuckDuckGo, the online protection company and remote-first team of 400+ on a mission to raise the standard of trust online.",
+      "defaultScore": 88
+    },
+    {
+      "id": "senjob-live-164975",
+      "title": "Coordinateur(trice) marketing digital",
+      "company": "",
+      "location": "Dakar, Sénégal",
+      "region": "senegal",
+      "workMode": "onsite",
+      "contractType": "CDI / CDD",
+      "source": "Senjob",
+      "sourceCategory": "priority-senegal",
+      "publishedAt": "2026-12-04",
+      "deadline": null,
+      "url": "https://senjob.com/jobseekers/coordinateur-trice--marketing-digital_e_164975.html",
+      "applyEmail": null,
+      "applyPhone": null,
+      "description": "Coordinateur(trice) marketing digital — Offre publiée sur Senjob (Dakar, Sénégal).",
+      "domains": [
+        "community-social",
+        "polyvalent-digital"
+      ],
+      "skills": [],
+      "educationLevel": "sans-diplome",
+      "educationLabel": "Compétences & Portfolio prioritaires",
+      "certificationsAccepted": true,
+      "aiSummary": "Coordinateur(trice) marketing digital — Offre publiée sur Senjob (Dakar, Sénégal).",
+      "defaultScore": 88
+    },
+    {
       "id": "jobicy-167184",
       "title": "AI Software Engineer (m/f/d)",
       "company": "pplwise",
@@ -466,33 +546,6 @@
       "educationLabel": "Compétences & Portfolio prioritaires",
       "certificationsAccepted": true,
       "aiSummary": "Backend / Full-Stack Developer Intern (NodeJS/Typescript) for AI & SaaS About Us IndieKidz GmbH is a Berlin-based early-stage startup building innovative and creative learning products for children.",
-      "defaultScore": 88
-    },
-    {
-      "id": "senjob-live-164975",
-      "title": "Coordinateur(trice) marketing digital",
-      "company": "",
-      "location": "Dakar, Sénégal",
-      "region": "senegal",
-      "workMode": "onsite",
-      "contractType": "CDI / CDD",
-      "source": "Senjob",
-      "sourceCategory": "priority-senegal",
-      "publishedAt": "2026-12-04",
-      "deadline": null,
-      "url": "https://senjob.com/jobseekers/coordinateur-trice--marketing-digital_e_164975.html",
-      "applyEmail": null,
-      "applyPhone": null,
-      "description": "Coordinateur(trice) marketing digital — Offre publiée sur Senjob (Dakar, Sénégal).",
-      "domains": [
-        "community-social",
-        "polyvalent-digital"
-      ],
-      "skills": [],
-      "educationLevel": "sans-diplome",
-      "educationLabel": "Compétences & Portfolio prioritaires",
-      "certificationsAccepted": true,
-      "aiSummary": "Coordinateur(trice) marketing digital — Offre publiée sur Senjob (Dakar, Sénégal).",
       "defaultScore": 88
     },
     {
@@ -815,6 +868,32 @@
       "defaultScore": 83
     },
     {
+      "id": "arbeitnow-senior-java-developer-in-saas-startup-berlin-210706",
+      "title": "Senior Java Developer in SaaS Startup",
+      "company": "pathway solutions gmbh",
+      "location": "Berlin (Remote)",
+      "region": "international",
+      "workMode": "remote",
+      "contractType": "Permanent employment (unbefristeter arbeitsvertrag) / professional / experienced",
+      "source": "Arbeitnow",
+      "sourceCategory": "remote-international",
+      "publishedAt": "2026-12-04",
+      "url": "https://www.arbeitnow.com/jobs/companies/pathway-solutions-gmbh/senior-java-developer-in-saas-startup-berlin-210706",
+      "description": "At pathway Solutions GmbH , we're on a mission to automate accounting for E-Commerce and SaaS companies. Our goal is to free 10,000 entrepreneurs from the burden of manual bookkeeping so they can focus on what they do best: growing their business.\nWe are a fast-paced, fully remote company experiencing significant customer growth, and we're looking for passionate builders to join us.\n\nThe Opportunity: own the domain of infrastructure\n\nWe are looking for a highly motivated Senior Java Developer to join our team at Pathway. You will be responsible for the development and maintenance of our core application, specifically focusing on our billing and invoice generation systems. We need someone who is not only a strong coder but also proactive, eager to master new technologies, and capable of solving complex infrastructure and concurrency challenges.\n\nTasks\n\n• Application Development: Design, develop, and maintain robust billing applications and features (e.g., invoice generation systems) using Java 25.\n\n• Concurrency & Performance: Architect and manage highly concurrent, multi-threaded application logic to ensure memory efficiency and system stability.\n\n• Infrastructure & DevOps: Take ownership of infrastructure tasks, ensuring our systems are scalable, reliable, and well-maintained.\n\n• Database Management: Utilize and optimize both SQL and NoSQL databases (e.g., Bigtable) to handle our evolving data requirements.\n\n• Integrations: Design and maintain high-quality API integrations, ",
+      "domains": [
+        "dev-apps"
+      ],
+      "skills": [
+        "SQL",
+        "E-commerce"
+      ],
+      "educationLevel": "sans-diplome",
+      "educationLabel": "Compétences & Portfolio prioritaires",
+      "certificationsAccepted": true,
+      "aiSummary": "At pathway Solutions GmbH , we're on a mission to automate accounting for E-Commerce and SaaS companies. Our goal is to free 10,000 entrepreneurs from the burden of manual bookkeeping so they can focus on what they do best: growing their business.",
+      "defaultScore": 83
+    },
+    {
       "id": "arbeitnow-freelancer-organic-social-media-content-creative-stuttgart-25876",
       "title": "Freelancer (m/w/d) Organic Social Media Content & Creative",
       "company": "hurra.com",
@@ -1082,6 +1161,190 @@
       "defaultScore": 80
     },
     {
+      "id": "jobicy-167483",
+      "title": "Freelance Senior Campaign Manager, Luxury Jewellery (UK)",
+      "company": "Kyra",
+      "location": "UK",
+      "region": "international",
+      "workMode": "remote",
+      "contractType": "Contract",
+      "source": "Jobicy",
+      "sourceCategory": "remote-international",
+      "publishedAt": "2026-12-04",
+      "url": "https://jobicy.com/jobs/167483-freelance-senior-campaign-manager-luxury-jewellery-uk",
+      "description": "About Kyra\n\nKyra is an enterprise influencer marketing platform working with brands like SharkNinja, Coach, H&M, Ray-Ban, and Converse. Our platform manages the full lifecycle — creator discovery, campaign management, content review, payments, analytics, and AI-powered intelligence across TikTok, Instagram, and YouTube.\n\n📍 Location: UK, fully remote 🇬🇧\n\n•\n⏳ Duration: Freelance, potentially up to 3 months with likelihood to extend\n\n•\n💎 Verticals: Luxury jewellery\n\n•\n🕘 Working pattern: Must be available work 9am to 6pm GMT\n\n•\n🗓️ Proposed start date: Likely Start date: Mid Dec 2026.\n\n✨ Freelance opportunities\nWe’re hiring freelance Senior Campaign Managers with experience across luxury jewellery. You’ll predominantly work with one client.\nOur clients want to be great at creator marketing, and they move quickly. Briefs evolve once a campaign is live, and our best campaign managers enjoy shaping them with the client.\n\n🎯 Your role\n\n•\nYou own the account and are the first point of contact for the client and Client Solutions\n\n•\nYou lead client conversations on scope, budget and performance\n\n•\nA director sets the strategy, and you deliver it end to end\n\n•\nYou manage a Campaign Manager and keep quality high on busy accounts\n\n🏆 To succeed in this role\n\n💰 Commercial\n\n•\nYou hit the CPV or CPM agreed with the client. You watch reach and engagement closely and shift budget or creators mid-campaign to stay on target\n\n•\nYou negotiate rates that fit the budget, and creators are keen t",
+      "domains": [
+        "community-social"
+      ],
+      "skills": [
+        "TikTok",
+        "Instagram"
+      ],
+      "educationLevel": "sans-diplome",
+      "educationLabel": "Compétences & Portfolio prioritaires",
+      "certificationsAccepted": true,
+      "aiSummary": "About Kyra Kyra is an enterprise influencer marketing platform working with brands like SharkNinja, Coach, H&M, Ray-Ban, and Converse. Our platform manages the full lifecycle — creator discovery, campaign management, content review, payments, analytics, and AI-powered intelligence across TikTok, Instagram, and YouTube.",
+      "defaultScore": 80
+    },
+    {
+      "id": "jobicy-167480",
+      "title": "Freelance Senior Campaign Manager Fintech (UK/Europe)",
+      "company": "Kyra",
+      "location": "France,  Germany,  Netherlands,  UK",
+      "region": "international",
+      "workMode": "remote",
+      "contractType": "Contract",
+      "source": "Jobicy",
+      "sourceCategory": "remote-international",
+      "publishedAt": "2026-12-04",
+      "url": "https://jobicy.com/jobs/167480-freelance-senior-campaign-manager-fintech-uk-europe",
+      "description": "About Kyra\n\nKyra is an enterprise influencer marketing platform working with brands like SharkNinja, Coach, H&M, Ray-Ban, and Converse. Our platform manages the full lifecycle — creator discovery, campaign management, content review, payments, analytics, and AI-powered intelligence across TikTok, Instagram, and YouTube.\n\n📍 Location: UK / Europe (Germany, Netherlands, France), fully remote 🇬🇧 🇩🇪 🇳🇱 🇫🇷\n\n•\n⏳ Duration: Freelance, potentially up to 3 months with likelihood to extend\n\n•\n💳 Verticals: Fintech\n\n•\n🕘 Working pattern: Must be available work 9am to 6pm GMT or CET\n\n•\n🗓️ Proposed start date: Likely Start date: Early Jan 2027.\n\n✨ Freelance opportunities\nWe’re hiring freelance Senior Campaign Managers with experience across fintech. You’ll predominantly work with one client.\nOur clients want to be great at creator marketing, and they move quickly. Briefs evolve once a campaign is live, and our best campaign managers enjoy shaping them with the client.\n\n🎯 Your role\n\n•\nYou own the account and are the first point of contact for the client and Client Solutions\n\n•\nYou lead client conversations on scope, budget and performance\n\n•\nA director sets the strategy, and you deliver it end to end\n\n•\nYou manage a Campaign Manager and keep quality high on busy accounts\n\n🏆 To succeed in this role\n\n💰 Commercial\n\n•\nYou hit the CPV or CPM agreed with the client. You watch reach and engagement closely and shift budget or creators mid-campaign to stay on target\n\n•\nYou negotiate rate",
+      "domains": [
+        "community-social"
+      ],
+      "skills": [
+        "TikTok",
+        "Instagram"
+      ],
+      "educationLevel": "sans-diplome",
+      "educationLabel": "Compétences & Portfolio prioritaires",
+      "certificationsAccepted": true,
+      "aiSummary": "About Kyra Kyra is an enterprise influencer marketing platform working with brands like SharkNinja, Coach, H&M, Ray-Ban, and Converse. Our platform manages the full lifecycle — creator discovery, campaign management, content review, payments, analytics, and AI-powered intelligence across TikTok, Instagram, and YouTube.",
+      "defaultScore": 80
+    },
+    {
+      "id": "jobicy-167477",
+      "title": "Freelance Campaign Manager H&M Fashion & Retail (Brazil)",
+      "company": "Kyra",
+      "location": "Brazil",
+      "region": "international",
+      "workMode": "remote",
+      "contractType": "Contract",
+      "source": "Jobicy",
+      "sourceCategory": "remote-international",
+      "publishedAt": "2026-12-04",
+      "url": "https://jobicy.com/jobs/167477-freelance-campaign-manager-h-m-fashion-retail-brazil",
+      "description": "About Kyra\n\nKyra is an enterprise influencer marketing platform working with brands like SharkNinja, Coach, H&M, Ray-Ban, and Converse. Our platform manages the full lifecycle — creator discovery, campaign management, content review, payments, analytics, and AI-powered intelligence across TikTok, Instagram, and YouTube.\n\n📍 Location: Brazil, fully remote 🇧🇷\n\n•\n⏳ Duration: Freelance, potentially up to 3 months with likelihood to extend\n\n•\n👗 Verticals: Fashion & retail\n\n•\n🕘 Working pattern: Must be available work 9am to 6pm Brasília Time (BRT)\n\n•\n🗓️ Proposed start date: Likely Start date: Mid Jan 2027\n\n✨ Freelance opportunities\nWe’re hiring freelance Mid - Senior Campaign Managers across with experience across fashion & retail. You’ll predominantly work with one client.\nOur clients want to be great at creator marketing, and they move quickly. Briefs evolve once a campaign is live, and our best campaign managers enjoy shaping them with the client.\n\n🎯 Your role\n\n•\nYou own the account and are the first point of contact for the client and Client Solutions\n\n•\nYou lead client conversations on scope, budget and performance\n\n•\nA director sets the strategy, and you deliver it end to end\n\n•\nYou manage a Campaign Manager and keep quality high on busy accounts\n\n🏆 To succeed in this role\n\n💰 Commercial\n\n•\nYou hit the CPV or CPM agreed with the client. You watch reach and engagement closely and shift budget or creators mid-campaign to stay on target\n\n•\nYou negotiate rates that fit the",
+      "domains": [
+        "community-social"
+      ],
+      "skills": [
+        "TikTok",
+        "Instagram"
+      ],
+      "educationLevel": "sans-diplome",
+      "educationLabel": "Compétences & Portfolio prioritaires",
+      "certificationsAccepted": true,
+      "aiSummary": "About Kyra Kyra is an enterprise influencer marketing platform working with brands like SharkNinja, Coach, H&M, Ray-Ban, and Converse. Our platform manages the full lifecycle — creator discovery, campaign management, content review, payments, analytics, and AI-powered intelligence across TikTok, Instagram, and YouTube.",
+      "defaultScore": 80
+    },
+    {
+      "id": "jobicy-167474",
+      "title": "Talent Acquisition Partner · Remote-First Scale-up · Permanent",
+      "company": "Kyra",
+      "location": "Europe",
+      "region": "international",
+      "workMode": "remote",
+      "contractType": "Full-Time",
+      "source": "Jobicy",
+      "sourceCategory": "remote-international",
+      "publishedAt": "2026-12-04",
+      "url": "https://jobicy.com/jobs/167474-talent-acquisition-partner-remote-first-scale-up-permanent",
+      "description": "About Kyra\n\nKyra is an enterprise influencer marketing platform working with brands like SharkNinja, Coach, H&M, Ray-Ban, and Converse. Our platform manages the full lifecycle — creator discovery, campaign management, content review, payments, analytics, and AI-powered intelligence across TikTok, Instagram, and YouTube.\n\nTalent Acquisition Partner\n\nPermanent, Full-Time | Remote-First\n\nInternal Recruitment | Kyra | Remote-First\n\nStart date: As soon as possible. Please let us know your notice period.\n\nContract: Permanent, full-time employment.\n\nLocation: Remote-first, based in Europe. If you're near London, we'd be happy to meet in person during onboarding, but it's not a requirement.\n\nSalary: We're open to different levels of experience. Please share your salary expectations and currency in the application form.\n\n👋 The Opportunity\n\nWe're looking for an experienced in-house recruiter to help us build the team behind Kyra.\n\nWe're hiring across different markets, disciplines and specialist skill sets, including priority roles supporting some of our biggest client accounts.\n\nThe challenge isn't always finding candidates. It's knowing exactly who to look for.\n\nA hiring brief rarely tells the whole story. We need someone who can get under the bonnet of a team's challenges, question assumptions and identify the skills that will make the biggest difference.\n\nSomeone who can find those people, help us test for those skills and make better hiring decisions.\n\nBut we also want to think b",
+      "domains": [
+        "community-social"
+      ],
+      "skills": [
+        "TikTok",
+        "Instagram",
+        "Make"
+      ],
+      "educationLevel": "sans-diplome",
+      "educationLabel": "Compétences & Portfolio prioritaires",
+      "certificationsAccepted": true,
+      "aiSummary": "About Kyra Kyra is an enterprise influencer marketing platform working with brands like SharkNinja, Coach, H&M, Ray-Ban, and Converse. Our platform manages the full lifecycle — creator discovery, campaign management, content review, payments, analytics, and AI-powered intelligence across TikTok, Instagram, and YouTube.",
+      "defaultScore": 80
+    },
+    {
+      "id": "jobicy-167469",
+      "title": "Freelance Campaign Manager, Beauty (UK/ Europe)",
+      "company": "Kyra",
+      "location": "Europe",
+      "region": "international",
+      "workMode": "remote",
+      "contractType": "Contract",
+      "source": "Jobicy",
+      "sourceCategory": "remote-international",
+      "publishedAt": "2026-12-04",
+      "url": "https://jobicy.com/jobs/167469-freelance-campaign-manager-beauty-uk-europe",
+      "description": "About Kyra\n\nKyra is an enterprise influencer marketing platform working with brands like SharkNinja, Coach, H&M, Ray-Ban, and Converse. Our platform manages the full lifecycle — creator discovery, campaign management, content review, payments, analytics, and AI-powered intelligence across TikTok, Instagram, and YouTube.\n\nFreelance Campaign Manager | Beauty\n\nFully remote | Up to 3 months, with potential to extend | Immediate start\n\nWorking hours: Monday to Friday, 9am–6pm\n\nWe're looking for an experienced Freelance Campaign Manager to support one of our Beauty clients.\n\nThis is an immediate opportunity for someone who knows influencer marketing inside out, can hit the ground running and is confident owning campaigns from start to finish.\n\nThe opportunity\n\nYou'll work predominantly with one Beauty client, managing creator campaigns from brief through to delivery.\n\nOur clients move quickly, and so do we. Briefs evolve, priorities shift and campaigns often need creative problem-solving along the way.\n\nWe're looking for someone who enjoys that pace, takes ownership and knows how to deliver great work without needing constant direction.\n\nYour role\n\n•\nOwn the day-to-day delivery of influencer campaigns, from planning through to reporting.\n\n•\nLead creator discovery, casting, outreach, negotiation and contracting.\n\n•\nManage campaign timelines, budgets, deliverables and performance.\n\n•\nKeep clients informed of progress, results and any changes.\n\n•\nWork closely with your Campaign Lead, ",
+      "domains": [
+        "community-social"
+      ],
+      "skills": [
+        "TikTok",
+        "Instagram",
+        "Reporting KPI"
+      ],
+      "educationLevel": "sans-diplome",
+      "educationLabel": "Compétences & Portfolio prioritaires",
+      "certificationsAccepted": true,
+      "aiSummary": "About Kyra Kyra is an enterprise influencer marketing platform working with brands like SharkNinja, Coach, H&M, Ray-Ban, and Converse. Our platform manages the full lifecycle — creator discovery, campaign management, content review, payments, analytics, and AI-powered intelligence across TikTok, Instagram, and YouTube.",
+      "defaultScore": 80
+    },
+    {
+      "id": "jobicy-167465",
+      "title": "Talent Acquisition Partner (In-House Recruiter) · 3-Month Freelance Contract · Remote-First",
+      "company": "Kyra",
+      "location": "UK",
+      "region": "international",
+      "workMode": "remote",
+      "contractType": "Contract",
+      "source": "Jobicy",
+      "sourceCategory": "remote-international",
+      "publishedAt": "2026-12-04",
+      "url": "https://jobicy.com/jobs/167465-talent-acquisition-partner-in-house-recruiter-3-month-freelance-contract-remote-first",
+      "description": "About Kyra\n\nKyra is an enterprise influencer marketing platform working with brands like SharkNinja, Coach, H&M, Ray-Ban, and Converse. Our platform manages the full lifecycle — creator discovery, campaign management, content review, payments, analytics, and AI-powered intelligence across TikTok, Instagram, and YouTube.\n\nTalent Acquisition Specialist\n(3-Month Freelance Contract, Remote-First)\n\nInternal Recruitment | Kyra | Remote-First\n\nAvailability: Immediate start required.\n\nContract: Initial 3-month freelance engagement, with potential to extend or become permanent.\n\nLocation: Remote-first. If you're near London, we'd love to meet in person during onboarding to help you get up to speed, but there's no expectation to do so.\n\nDay rate: We're flexible depending on experience and welcome proposals that reflect what you bring. Please share your preferred day rate and currency in the application form.\n\n👋 The Opportunity\n\nWe're looking for an experienced in-house recruiter to help us find the people who'll shape what's next for Kyra.\n\nWe've got ambitious plans, challenging roles to fill and priority hiring projects supporting our key client accounts.\n\nThe challenge isn't always finding candidates. It's knowing exactly who to look for.\n\nWe need someone who can get under the bonnet of a team's challenges, work out which skills will make the biggest difference and find people we wouldn't otherwise meet.\n\nThen help us test for those skills, make good hiring decisions and build relat",
+      "domains": [
+        "community-social"
+      ],
+      "skills": [
+        "TikTok",
+        "Instagram",
+        "Make"
+      ],
+      "educationLevel": "sans-diplome",
+      "educationLabel": "Compétences & Portfolio prioritaires",
+      "certificationsAccepted": true,
+      "aiSummary": "About Kyra Kyra is an enterprise influencer marketing platform working with brands like SharkNinja, Coach, H&M, Ray-Ban, and Converse. Our platform manages the full lifecycle — creator discovery, campaign management, content review, payments, analytics, and AI-powered intelligence across TikTok, Instagram, and YouTube.",
+      "defaultScore": 80
+    },
+    {
+      "id": "arbeitnow-remote-technical-reviewer-ai-ml-cybersecurity-website-localization-multiple-languages-325440",
+      "title": "Technical Reviewer (AI/ML & Cybersecurity) – Website Localization | Multiple Languages",
+      "company": "LILT (Production)",
+      "location": "Remote (Remote)",
+      "region": "international",
+      "workMode": "remote",
+      "contractType": "Contract",
+      "source": "Arbeitnow",
+      "sourceCategory": "remote-international",
+      "publishedAt": "2026-12-04",
+      "url": "https://www.arbeitnow.com/jobs/companies/lilt-production/remote-technical-reviewer-ai-ml-cybersecurity-website-localization-multiple-languages-325440",
+      "description": "About the project\n\nLILT is localizing the website of a leading AI company from English into six languages: German (Germany), Spanish (Spain), French (France), Italian (Italy), Japanese (Japan) and Korean (South Korea). We're building a team of native linguists to review machine-translated content in the LILT platform (MTPE) so that it reads accurately and naturally in each market.\n\nWhat you'll do\n\n• Review and post-edit machine-translated technical content: AI research articles, engineering posts and cybersecurity and threat intelligence reports.\n\n• Ensure technical terminology is accurate and consistent with the project glossary and style guide.\n\n• Flag ambiguous source content or terminology questions to the project team.\n\nWhat we're looking for\n\n• Native speaker of one of the target locales above, in that exact regional variant.\n\n• Background in AI/ML, data science or cybersecurity, through work, study or extensive translation in the field.\n\n• Software development experience is a strong plus.\n\n• Translation or MTPE experience is preferred.\n\n• Comfortable with dense technical writing and able to keep a steady daily pace.\n\nProject details\n\n• Volume: around 55,000 words per linguist, at roughly 3,800 words per working day.\n\n• Duration: about 15 working days.\n\n• Location: fully remote; work is done in the LILT platform.\n\nAI is changing how the world communicates — and LILT is leading that transformation.\n\nLILT's mission is to make the world's information available to everyone,",
+      "domains": [
+        "ia-automatisation"
+      ],
+      "skills": [
+        "Make"
+      ],
+      "educationLevel": "sans-diplome",
+      "educationLabel": "Compétences & Portfolio prioritaires",
+      "certificationsAccepted": true,
+      "aiSummary": "About the project LILT is localizing the website of a leading AI company from English into six languages: German (Germany), Spanish (Spain), French (France), Italian (Italy), Japanese (Japan) and Korean (South Korea).",
+      "defaultScore": 80
+    },
+    {
       "id": "arbeitnow-remote-senior-python-backend-engineer-berlin-192477",
       "title": "Senior Python Backend Engineer (m/f/x)",
       "company": "Makersite GmbH",
@@ -1264,6 +1527,32 @@
       "defaultScore": 79
     },
     {
+      "id": "arbeitnow-remote-technical-localization-tester-ai-ml-cybersecurity-website-uat-46085",
+      "title": "Technical Localization Tester (AI/ML & Cybersecurity) – Website UAT",
+      "company": "LILT (Production)",
+      "location": "Remote (Remote)",
+      "region": "international",
+      "workMode": "remote",
+      "contractType": "Contract",
+      "source": "Arbeitnow",
+      "sourceCategory": "remote-international",
+      "publishedAt": "2026-12-04",
+      "url": "https://www.arbeitnow.com/jobs/companies/lilt-production/remote-technical-localization-tester-ai-ml-cybersecurity-website-uat-46085",
+      "description": "About the project\n\nLILT is localizing the website of a leading AI company from English into six languages: German (Germany), Spanish (Spain), French (France), Italian (Italy), Japanese (Japan) and Korean (South Korea). Once translation is complete, native testers review the localized pages on a staging version of the site (user acceptance testing) before launch.\n\nWhat you'll do\n\n• Check translated technical pages in context on the staging site: AI research articles, engineering posts and cybersecurity and threat intelligence reports.\n\n• Spot and log issues with technical accuracy, terminology, truncation, layout and untranslated text.\n\n• Describe each issue clearly so it can be fixed quickly.\n\nWhat we're looking for\n\n• Native speaker of one of the target locales above, in that exact regional variant.\n\n• Background in AI/ML, data science or cybersecurity. Translation experience is welcome but not required for this role.\n\n• Attention to detail and experience with QA, testing or reviewing web content is a plus.\n\nProject details\n\n• Workload: around 28 hours over about 5 working days, at roughly 7 hours per day.\n\n• Location: fully remote, on a staging version of the website.\n\nAI is changing how the world communicates — and LILT is leading that transformation.\n\nLILT's mission is to make the world's information available to everyone, no matter the language they speak. Join our global community who thrive on innovation and excellence. Our collective knowledge, uniqueness, and skills ",
+      "domains": [
+        "ia-automatisation"
+      ],
+      "skills": [
+        "Make",
+        "Excel avancé"
+      ],
+      "educationLevel": "sans-diplome",
+      "educationLabel": "Compétences & Portfolio prioritaires",
+      "certificationsAccepted": true,
+      "aiSummary": "About the project LILT is localizing the website of a leading AI company from English into six languages: German (Germany), Spanish (Spain), French (France), Italian (Italy), Japanese (Japan) and Korean (South Korea).",
+      "defaultScore": 79
+    },
+    {
       "id": "jobicy-166697",
       "title": "AI Science Writer, Nebius Academy (Contract)",
       "company": "Nebius",
@@ -1418,34 +1707,6 @@
       "defaultScore": 78
     },
     {
-      "id": "senjob-live-165159",
-      "title": "Agent support – Gestion Base de données",
-      "company": "Recruteur via Senjob",
-      "location": "Dakar, Sénégal",
-      "region": "senegal",
-      "workMode": "onsite",
-      "contractType": "CDI / CDD",
-      "source": "Senjob",
-      "sourceCategory": "priority-senegal",
-      "publishedAt": "2026-12-02",
-      "deadline": null,
-      "url": "https://senjob.com/jobseekers/agent-support-–-gestion-base-de-données_e_165159.html",
-      "applyEmail": null,
-      "applyPhone": null,
-      "description": "Taches Fiches pharmacies, laboratoires et groupements : créer et mettre à jour les informations (nom, CIP, adresse, titulaire, contacts). Pharmacies clientes : les ajouter et les rattacher à un groupement ou à un laboratoire. Listes de diffusion : répartir les pharmacies pour qu’elles accèdent uniquement aux opérations qui les concernent. Comptes utilisateurs : créer les accès OPEAZ des délégués commerciaux. Sectorisation : attribuer les pharmacies aux délégués concernés. Identifiants clients : faire correspondre les CIP et les ID clients. Imports et archivage : importer les fichiers sur OPEAZ, puis les classer systématiquement dans le Drive. Les demandes arrivent par e-mail, Slack ou Asana. Excel de bon niveau (avancé) : RECHERCHEV ou INDE",
-      "domains": [
-        "data-bi"
-      ],
-      "skills": [
-        "Excel avancé"
-      ],
-      "educationLevel": "sans-diplome",
-      "educationLabel": "Compétences & Portfolio prioritaires",
-      "certificationsAccepted": true,
-      "aiSummary": "Taches Fiches pharmacies, laboratoires et groupements : créer et mettre à jour les informations (nom, CIP, adresse, titulaire, contacts). Pharmacies clientes : les ajouter et les rattacher à un groupement ou à un laboratoire.",
-      "defaultScore": 77
-    },
-    {
       "id": "senjob-live-165112",
       "title": "Développeur Back-End Java / Reactive Spring Sénior",
       "company": "Recruteur via Senjob",
@@ -1472,6 +1733,34 @@
       "educationLabel": "Compétences & Portfolio prioritaires",
       "certificationsAccepted": true,
       "aiSummary": "Recruteur via Senjob recherche un profil Développeur Back-End Java / Reactive Spring Sénior (basé à Dakar, Sénégal). Compétences clés détectées : Excel avancé, React.",
+      "defaultScore": 77
+    },
+    {
+      "id": "senjob-live-165159",
+      "title": "Agent support – Gestion Base de données",
+      "company": "Recruteur via Senjob",
+      "location": "Dakar, Sénégal",
+      "region": "senegal",
+      "workMode": "onsite",
+      "contractType": "CDI / CDD",
+      "source": "Senjob",
+      "sourceCategory": "priority-senegal",
+      "publishedAt": "2026-12-02",
+      "deadline": null,
+      "url": "https://senjob.com/jobseekers/agent-support-–-gestion-base-de-données_e_165159.html",
+      "applyEmail": null,
+      "applyPhone": null,
+      "description": "Taches Fiches pharmacies, laboratoires et groupements : créer et mettre à jour les informations (nom, CIP, adresse, titulaire, contacts). Pharmacies clientes : les ajouter et les rattacher à un groupement ou à un laboratoire. Listes de diffusion : répartir les pharmacies pour qu’elles accèdent uniquement aux opérations qui les concernent. Comptes utilisateurs : créer les accès OPEAZ des délégués commerciaux. Sectorisation : attribuer les pharmacies aux délégués concernés. Identifiants clients : faire correspondre les CIP et les ID clients. Imports et archivage : importer les fichiers sur OPEAZ, puis les classer systématiquement dans le Drive. Les demandes arrivent par e-mail, Slack ou Asana. Excel de bon niveau (avancé) : RECHERCHEV ou INDE",
+      "domains": [
+        "data-bi"
+      ],
+      "skills": [
+        "Excel avancé"
+      ],
+      "educationLevel": "sans-diplome",
+      "educationLabel": "Compétences & Portfolio prioritaires",
+      "certificationsAccepted": true,
+      "aiSummary": "Taches Fiches pharmacies, laboratoires et groupements : créer et mettre à jour les informations (nom, CIP, adresse, titulaire, contacts). Pharmacies clientes : les ajouter et les rattacher à un groupement ou à un laboratoire.",
       "defaultScore": 77
     },
     {
