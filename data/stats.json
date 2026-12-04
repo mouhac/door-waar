@@ -1,8 +1,8 @@
 {
   "platform": "Door Waar",
-  "updatedAt": "2026-12-03T22:41:25.066Z",
-  "totalJobs": 68,
-  "liveFetchedCount": 47,
+  "updatedAt": "2026-12-04T11:56:22.235Z",
+  "totalJobs": 79,
+  "liveFetchedCount": 46,
   "allDirectLinks": true,
   "prioritySites": [
     "https://senjob.com/",
@@ -15,7 +15,7 @@
       "name": "Senjob",
       "tier": 1,
       "status": "ok",
-      "count": 16,
+      "count": 17,
       "liveCount": 18
     },
     {
@@ -36,8 +36,22 @@
       "name": "Arbeitnow",
       "tier": 2,
       "status": "ok",
+      "count": 14,
+      "liveCount": 5
+    },
+    {
+      "name": "Concoursn",
+      "tier": 2,
+      "status": "ok",
       "count": 10,
-      "liveCount": 6
+      "liveCount": 5
+    },
+    {
+      "name": "Jobicy",
+      "tier": 2,
+      "status": "ok",
+      "count": 8,
+      "liveCount": 1
     },
     {
       "name": "Remotive",
@@ -45,20 +59,6 @@
       "status": "ok",
       "count": 8,
       "liveCount": 8
-    },
-    {
-      "name": "Jobicy",
-      "tier": 2,
-      "status": "ok",
-      "count": 7,
-      "liveCount": 5
-    },
-    {
-      "name": "Concoursn",
-      "tier": 2,
-      "status": "ok",
-      "count": 5,
-      "liveCount": 1
     },
     {
       "name": "Linkedin (JobSpy)",
