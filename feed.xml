@@ -6,7 +6,7 @@
     <atom:link href="https://mouhac.github.io/door-waar/feed.xml" rel="self" type="application/rss+xml" />
     <description>Flux RSS gratuit des dernières offres vérifiées au Sénégal (Dakar) et en télétravail international, agrégées par Door Waar.</description>
     <language>fr-sn</language>
-    <lastBuildDate>Sat, 05 Dec 2026 16:18:33 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 05 Dec 2026 23:37:00 GMT</lastBuildDate>
     <item>
       <title>Offre d&apos;emploi - Commerciale — Annonceur CoinAfrique (Medina, Dakar, Sénégal)</title>
       <link>https://mouhac.github.io/door-waar/offres/commerciale-coinafrique-live-6050979/</link>
@@ -47,6 +47,15 @@
       <description>Technicien(ne) IT Polyvalent(e) – Cloud, Support &amp; Solutions IA — Offre publiée sur Senjob (Dakar, Sénégal).</description>
     </item>
     <item>
+      <title>AI Solutions Engineer — Superside (Canada)</title>
+      <link>https://mouhac.github.io/door-waar/offres/ai-solutions-engineer-jobicy-167559/</link>
+      <guid isPermaLink="true">https://mouhac.github.io/door-waar/offres/ai-solutions-engineer-jobicy-167559/</guid>
+      <pubDate>Sat, 05 Dec 2026 00:00:00 GMT</pubDate>
+      <category>Jobicy</category>
+      <category>ia-automatisation</category>
+      <description>Superside is hiring an AI Solutions Engineer to be the technical partner to our Account Executives and Account Managers before a deal closes.</description>
+    </item>
+    <item>
       <title>AI/ML Engineer - freelancer — Lingaro (Poland)</title>
       <link>https://mouhac.github.io/door-waar/offres/ai-ml-engineer-freelancer-jobicy-167554/</link>
       <guid isPermaLink="true">https://mouhac.github.io/door-waar/offres/ai-ml-engineer-freelancer-jobicy-167554/</guid>
@@ -54,6 +63,15 @@
       <category>Jobicy</category>
       <category>ia-automatisation</category>
       <description>Tasks: Build and continuously evolve shared AI capabilities, reusable services, and engineering accelerators that can be adopted across multiple construction software products.</description>
+    </item>
+    <item>
+      <title>Senior Rust Developer — Workato (Germany)</title>
+      <link>https://mouhac.github.io/door-waar/offres/senior-rust-developer-jobicy-167581/</link>
+      <guid isPermaLink="true">https://mouhac.github.io/door-waar/offres/senior-rust-developer-jobicy-167581/</guid>
+      <pubDate>Sat, 05 Dec 2026 00:00:00 GMT</pubDate>
+      <category>Jobicy</category>
+      <category>dev-apps</category>
+      <description>About Workato Workato is the leading Control and Execution Platform for Enterprise AI – the neutral platform enterprises trust to put AI to work across their business.</description>
     </item>
     <item>
       <title>AI DevOps Engineer — Lingaro (Poland)</title>
@@ -92,6 +110,33 @@
       <description>Recrutement assistante commerciale expérimentée destination: agence adresse: ouakam horaire: 08h- 18h30 samedi: 09h- 17h repos: dimanche salaire: 70000f</description>
     </item>
     <item>
+      <title>Software Engineer in Hardware Infrastructure Observability — Nebius (Europe)</title>
+      <link>https://mouhac.github.io/door-waar/offres/software-engineer-in-hardware-jobicy-167586/</link>
+      <guid isPermaLink="true">https://mouhac.github.io/door-waar/offres/software-engineer-in-hardware-jobicy-167586/</guid>
+      <pubDate>Sat, 05 Dec 2026 00:00:00 GMT</pubDate>
+      <category>Jobicy</category>
+      <category>dev-apps</category>
+      <description>About Nebius : Nebius is leading a new era in cloud infrastructure for the global AI economy.</description>
+    </item>
+    <item>
+      <title>Senior Backend Software Engineer (Build Ecosystem team) — Nebius (Europe)</title>
+      <link>https://mouhac.github.io/door-waar/offres/senior-backend-software-engineer-build-jobicy-167582/</link>
+      <guid isPermaLink="true">https://mouhac.github.io/door-waar/offres/senior-backend-software-engineer-build-jobicy-167582/</guid>
+      <pubDate>Sat, 05 Dec 2026 00:00:00 GMT</pubDate>
+      <category>Jobicy</category>
+      <category>dev-apps</category>
+      <description>About Nebius : Nebius is leading a new era in cloud infrastructure for the global AI economy.</description>
+    </item>
+    <item>
+      <title>Senior Marketing Manager (SEO, GEO &amp; Social) for a DTC brand (US-Based/Remote) — Pairedrecruiting (Netherlands (Remote))</title>
+      <link>https://mouhac.github.io/door-waar/offres/senior-marketing-manager-seo-geo-social-for-arbeitnow-senior-marketing-manager-seo/</link>
+      <guid isPermaLink="true">https://mouhac.github.io/door-waar/offres/senior-marketing-manager-seo-geo-social-for-arbeitnow-senior-marketing-manager-seo/</guid>
+      <pubDate>Sat, 05 Dec 2026 00:00:00 GMT</pubDate>
+      <category>Arbeitnow</category>
+      <category>wordpress-web</category>
+      <description>We are a high-growth e-commerce company, with deep experience building and scaling successful DTC brands. Our team operates in a high-performance environment, with approximately $1M per month in ad spend .</description>
+    </item>
+    <item>
       <title>Azure Data Engineer — Lingaro (Mexico)</title>
       <link>https://mouhac.github.io/door-waar/offres/azure-data-engineer-jobicy-167556/</link>
       <guid isPermaLink="true">https://mouhac.github.io/door-waar/offres/azure-data-engineer-jobicy-167556/</guid>
@@ -128,31 +173,13 @@
       <description>Community Manager expérimenté(e) pour boutique gaming — Offre publiée sur Senjob (Dakar, Sénégal).</description>
     </item>
     <item>
-      <title>Senior Marketing Manager (SEO, GEO &amp; Social) for a DTC brand (US-Based/Remote) — Pairedrecruiting (Netherlands (Remote))</title>
-      <link>https://mouhac.github.io/door-waar/offres/senior-marketing-manager-seo-geo-social-for-arbeitnow-senior-marketing-manager-seo/</link>
-      <guid isPermaLink="true">https://mouhac.github.io/door-waar/offres/senior-marketing-manager-seo-geo-social-for-arbeitnow-senior-marketing-manager-seo/</guid>
+      <title>Staff Applied AI Researcher (Agentic Search) — Nebius (Europe)</title>
+      <link>https://mouhac.github.io/door-waar/offres/staff-applied-ai-researcher-agentic-search-jobicy-167589/</link>
+      <guid isPermaLink="true">https://mouhac.github.io/door-waar/offres/staff-applied-ai-researcher-agentic-search-jobicy-167589/</guid>
       <pubDate>Sat, 05 Dec 2026 00:00:00 GMT</pubDate>
-      <category>Arbeitnow</category>
-      <category>wordpress-web</category>
-      <description>We are a high-growth e-commerce company, with deep experience building and scaling successful DTC brands. Our team operates in a high-performance environment, with approximately $1M per month in ad spend .</description>
-    </item>
-    <item>
-      <title>Coordinateur(trice) Logistique — Entreprise via Senjob (Dakar, Sénégal)</title>
-      <link>https://mouhac.github.io/door-waar/offres/coordinateur-trice-logistique-senjob-live-165180/</link>
-      <guid isPermaLink="true">https://mouhac.github.io/door-waar/offres/coordinateur-trice-logistique-senjob-live-165180/</guid>
-      <pubDate>Sat, 05 Dec 2026 00:00:00 GMT</pubDate>
-      <category>Senjob</category>
-      <category>polyvalent-digital</category>
-      <description>Coordinateur(trice) Logistique — Offre publiée sur Senjob (Dakar, Sénégal).</description>
-    </item>
-    <item>
-      <title>Gestionnaire de portabilité – Opérations télécoms entreprises — Entreprise via Senjob (Dakar, Sénégal)</title>
-      <link>https://mouhac.github.io/door-waar/offres/gestionnaire-de-portabilite-operations-senjob-live-164900/</link>
-      <guid isPermaLink="true">https://mouhac.github.io/door-waar/offres/gestionnaire-de-portabilite-operations-senjob-live-164900/</guid>
-      <pubDate>Sat, 05 Dec 2026 00:00:00 GMT</pubDate>
-      <category>Senjob</category>
-      <category>polyvalent-digital</category>
-      <description>Gestionnaire de portabilité – Opérations télécoms entreprises — Offre publiée sur Senjob (Dakar, Sénégal).</description>
+      <category>Jobicy</category>
+      <category>ia-automatisation</category>
+      <description>About Nebius : Nebius is leading a new era in cloud infrastructure for the global AI economy.</description>
     </item>
     <item>
       <title>Informaticien Gestionnaire de Flotte et Suivi GPS — Entreprise via Senjob (Dakar, Sénégal)</title>
@@ -164,13 +191,13 @@
       <description>Informaticien Gestionnaire de Flotte et Suivi GPS — Offre publiée sur Senjob (Dakar, Sénégal).</description>
     </item>
     <item>
-      <title>WEBMASTER — Entreprise via Senjob (Dakar, Sénégal)</title>
-      <link>https://mouhac.github.io/door-waar/offres/webmaster-senjob-live-164843/</link>
-      <guid isPermaLink="true">https://mouhac.github.io/door-waar/offres/webmaster-senjob-live-164843/</guid>
+      <title>Assistant (e) commercial — Annonceur CoinAfrique (Mermoz-Sacré Coeur, Dakar, Sénégal)</title>
+      <link>https://mouhac.github.io/door-waar/offres/assistant-e-commercial-coinafrique-live-6126263/</link>
+      <guid isPermaLink="true">https://mouhac.github.io/door-waar/offres/assistant-e-commercial-coinafrique-live-6126263/</guid>
       <pubDate>Sat, 05 Dec 2026 00:00:00 GMT</pubDate>
-      <category>Senjob</category>
-      <category>wordpress-web</category>
-      <description>Cette structure recrute un(e) WEBMASTER (basé à Dakar, Sénégal, CDI / CDD). Compétences clés repérées : Développement Web. Profil orienté compétences pratiques et certifications bienvenu.</description>
+      <category>CoinAfrique</category>
+      <category>polyvalent-digital</category>
+      <description>Une entreprise a la place est a la recherche d&apos;un (e) assistant( e) commercial experimente. candidature recu uniquement par email; masdimmo2@gmail.com</description>
     </item>
     <item>
       <title>Chargé·e de communication et d’appui aux programmes — Entreprise via Senjob (Dakar, Sénégal)</title>
@@ -180,24 +207,6 @@
       <category>Senjob</category>
       <category>polyvalent-digital</category>
       <description>Chargé·e de communication et d’appui aux programmes — Offre publiée sur Senjob (Dakar, Sénégal).</description>
-    </item>
-    <item>
-      <title>Assistant(e) administratif(ve) — Entreprise via Senjob (Dakar, Sénégal)</title>
-      <link>https://mouhac.github.io/door-waar/offres/assistant-e-administratif-ve-senjob-live-164764/</link>
-      <guid isPermaLink="true">https://mouhac.github.io/door-waar/offres/assistant-e-administratif-ve-senjob-live-164764/</guid>
-      <pubDate>Sat, 05 Dec 2026 00:00:00 GMT</pubDate>
-      <category>Senjob</category>
-      <category>polyvalent-digital</category>
-      <description>Assistant(e) administratif(ve) — Offre publiée sur Senjob (Dakar, Sénégal).</description>
-    </item>
-    <item>
-      <title>Assistant (e) commercial — Annonceur CoinAfrique (Mermoz-Sacré Coeur, Dakar, Sénégal)</title>
-      <link>https://mouhac.github.io/door-waar/offres/assistant-e-commercial-coinafrique-live-6126263/</link>
-      <guid isPermaLink="true">https://mouhac.github.io/door-waar/offres/assistant-e-commercial-coinafrique-live-6126263/</guid>
-      <pubDate>Sat, 05 Dec 2026 00:00:00 GMT</pubDate>
-      <category>CoinAfrique</category>
-      <category>polyvalent-digital</category>
-      <description>Une entreprise a la place est a la recherche d&apos;un (e) assistant( e) commercial experimente. candidature recu uniquement par email; masdimmo2@gmail.com</description>
     </item>
     <item>
       <title>Offre d&apos;emploi - Assistante — Annonceur CoinAfrique (HLM, Dakar, Sénégal)</title>
@@ -238,13 +247,41 @@
       <description>About Kyra Kyra is an enterprise influencer marketing platform working with brands like SharkNinja, Coach, H&amp;M, Ray-Ban, and Converse. Our platform manages the full lifecycle — creator discovery, campaign management, content review, payments, analytics, and AI-powered intelligence across TikTok, Instagram, and YouTube.</description>
     </item>
     <item>
+      <title>Recrutement Laborex Sénégal (CFAO Healthcare) : Stagiaire en Communication &amp; Marketing Digital (Dakar – Session 2027) — Laborex Sénégal (Dakar, Sénégal)</title>
+      <link>https://mouhac.github.io/door-waar/offres/laborex-senegal-cfao-healthcare-stagiaire-wp-concoursn-466958/</link>
+      <guid isPermaLink="true">https://mouhac.github.io/door-waar/offres/laborex-senegal-cfao-healthcare-stagiaire-wp-concoursn-466958/</guid>
+      <pubDate>Fri, 04 Dec 2026 00:00:00 GMT</pubDate>
+      <category>Concoursn</category>
+      <category>community-social</category>
+      <category>video-motion</category>
+      <description>Laborex Sénégal recrute un(e) Recrutement Laborex Sénégal (CFAO Healthcare) : Stagiaire en Communication &amp; Marketing Digital (Dakar – Session 2027) (basé à Dakar, Sénégal, Stage). Compétences clés repérées : Community Management, Social Media, Canva, React, Reporting KPI. Profil orienté compétences pratiques et certifications bienvenu.</description>
+    </item>
+    <item>
       <title>Recrutement Wanatrack : Responsable Commercial Transit &amp; Transport de Conteneurs (Dakar – Session 2026) — Wanatrack (Dakar, Sénégal)</title>
       <link>https://mouhac.github.io/door-waar/offres/wanatrack-responsable-commercial-transit-wp-concoursn-466934/</link>
       <guid isPermaLink="true">https://mouhac.github.io/door-waar/offres/wanatrack-responsable-commercial-transit-wp-concoursn-466934/</guid>
       <pubDate>Fri, 04 Dec 2026 00:00:00 GMT</pubDate>
       <category>Concoursn</category>
       <category>polyvalent-digital</category>
-      <description>Recruteur via Concoursn recrute un(e) Recrutement Wanatrack : Responsable Commercial Transit &amp; Transport de Conteneurs (Dakar – Session 2026) (basé à Dakar, Sénégal, Freelance / Prestation). Compétences clés repérées : Excel avancé, React, Polyvalence. Profil orienté compétences pratiques et certifications bienvenu.</description>
+      <description>Wanatrack recrute un(e) Recrutement Wanatrack : Responsable Commercial Transit &amp; Transport de Conteneurs (Dakar – Session 2026) (basé à Dakar, Sénégal, Freelance / Prestation). Compétences clés repérées : Excel avancé, React, Polyvalence. Profil orienté compétences pratiques et certifications bienvenu.</description>
+    </item>
+    <item>
+      <title>Recrutement CLEANIC Sénégal : Assistant(e) Chimiste (Dakar – Session 2026) — CLEANIC Sénégal (Dakar, Sénégal)</title>
+      <link>https://mouhac.github.io/door-waar/offres/cleanic-senegal-assistant-e-chimiste-wp-concoursn-466938/</link>
+      <guid isPermaLink="true">https://mouhac.github.io/door-waar/offres/cleanic-senegal-assistant-e-chimiste-wp-concoursn-466938/</guid>
+      <pubDate>Fri, 04 Dec 2026 00:00:00 GMT</pubDate>
+      <category>Concoursn</category>
+      <category>polyvalent-digital</category>
+      <description>Recrutement CLEANIC Sénégal : Assistant(e) Chimiste (Dakar – Session 2026) La société CLEANIC Sénégal , dans le cadre du lancement et du renforcement des activités de son laboratoire de formulation et de production, recrute un(e) Assistant(e) Chimiste (H/F) à Dakar.</description>
+    </item>
+    <item>
+      <title>Recrutement AGL (Africa Global Logistics) : Spécialiste Finance &amp; Relations Bancaires (Session 2026) — Africa Global Logistics (Dakar, Sénégal)</title>
+      <link>https://mouhac.github.io/door-waar/offres/agl-africa-global-logistics-specialiste-wp-concoursn-466969/</link>
+      <guid isPermaLink="true">https://mouhac.github.io/door-waar/offres/agl-africa-global-logistics-specialiste-wp-concoursn-466969/</guid>
+      <pubDate>Fri, 04 Dec 2026 00:00:00 GMT</pubDate>
+      <category>Concoursn</category>
+      <category>data-bi</category>
+      <description>Recrutement AGL (Africa Global Logistics) : Spécialiste Finance &amp; Relations Bancaires (Session 2026) Africa Global Logistics (AGL - Groupe MSC) recrute un(e) Spécialiste Finance / Opérations Bancaires &amp; Rapprochements (H/F) à Dakar.</description>
     </item>
     <item>
       <title>AI Software Engineer (m/f/d) — Pplwise (Austria)</title>
@@ -255,15 +292,6 @@
       <category>ia-automatisation</category>
       <category>dev-apps</category>
       <description>pplwise recrute un(e) AI Software Engineer (m/f/d) (en 100% télétravail, Full-Time). Compétences clés repérées : polyvalence digitale et outils numériques. Profil orienté compétences pratiques et certifications bienvenu.</description>
-    </item>
-    <item>
-      <title>Recrutement AGL (Africa Global Logistics) : Spécialiste Finance &amp; Relations Bancaires (Session 2026) — Africa Global Logistics (Dakar, Sénégal)</title>
-      <link>https://mouhac.github.io/door-waar/offres/agl-africa-global-logistics-specialiste-wp-concoursn-466969/</link>
-      <guid isPermaLink="true">https://mouhac.github.io/door-waar/offres/agl-africa-global-logistics-specialiste-wp-concoursn-466969/</guid>
-      <pubDate>Fri, 04 Dec 2026 00:00:00 GMT</pubDate>
-      <category>Concoursn</category>
-      <category>data-bi</category>
-      <description>Recrutement AGL (Africa Global Logistics) : Spécialiste Finance &amp; Relations Bancaires (Session 2026) Africa Global Logistics (AGL - Groupe MSC) recrute un(e) Spécialiste Finance / Opérations Bancaires &amp; Rapprochements (H/F) à Dakar.</description>
     </item>
     <item>
       <title>Freelance Senior Campaign Manager, Luxury Jewellery (UK) — Kyra (UK)</title>
@@ -293,18 +321,18 @@
       <description>About Kyra Kyra is an enterprise influencer marketing platform working with brands like SharkNinja, Coach, H&amp;M, Ray-Ban, and Converse. Our platform manages the full lifecycle — creator discovery, campaign management, content review, payments, analytics, and AI-powered intelligence across TikTok, Instagram, and YouTube.</description>
     </item>
     <item>
-      <title>Freelance Campaign Manager, Beauty (UK/ Europe) — Kyra (Europe)</title>
-      <link>https://mouhac.github.io/door-waar/offres/freelance-campaign-manager-beauty-uk-europe-jobicy-167469/</link>
-      <guid isPermaLink="true">https://mouhac.github.io/door-waar/offres/freelance-campaign-manager-beauty-uk-europe-jobicy-167469/</guid>
+      <title>Talent Acquisition Partner (In-House Recruiter) · 3-Month Freelance Contract · Remote-First — Kyra (UK)</title>
+      <link>https://mouhac.github.io/door-waar/offres/talent-acquisition-partner-in-house-jobicy-167465/</link>
+      <guid isPermaLink="true">https://mouhac.github.io/door-waar/offres/talent-acquisition-partner-in-house-jobicy-167465/</guid>
       <pubDate>Fri, 04 Dec 2026 00:00:00 GMT</pubDate>
       <category>Jobicy</category>
       <category>community-social</category>
       <description>About Kyra Kyra is an enterprise influencer marketing platform working with brands like SharkNinja, Coach, H&amp;M, Ray-Ban, and Converse. Our platform manages the full lifecycle — creator discovery, campaign management, content review, payments, analytics, and AI-powered intelligence across TikTok, Instagram, and YouTube.</description>
     </item>
     <item>
-      <title>Talent Acquisition Partner (In-House Recruiter) · 3-Month Freelance Contract · Remote-First — Kyra (UK)</title>
-      <link>https://mouhac.github.io/door-waar/offres/talent-acquisition-partner-in-house-jobicy-167465/</link>
-      <guid isPermaLink="true">https://mouhac.github.io/door-waar/offres/talent-acquisition-partner-in-house-jobicy-167465/</guid>
+      <title>Freelance Campaign Manager, Beauty (UK/ Europe) — Kyra (Europe)</title>
+      <link>https://mouhac.github.io/door-waar/offres/freelance-campaign-manager-beauty-uk-europe-jobicy-167469/</link>
+      <guid isPermaLink="true">https://mouhac.github.io/door-waar/offres/freelance-campaign-manager-beauty-uk-europe-jobicy-167469/</guid>
       <pubDate>Fri, 04 Dec 2026 00:00:00 GMT</pubDate>
       <category>Jobicy</category>
       <category>community-social</category>
@@ -321,6 +349,15 @@
       <description>Who We Are Hi, we&apos;re DuckDuckGo, the online protection company and remote-first team of 400+ on a mission to raise the standard of trust online.</description>
     </item>
     <item>
+      <title>Recrutement AGL (Africa Global Logistics) : Magasinier / Gestionnaire d&apos;Entrepôt (Session 2026-2027) — Africa Global Logistics (Dakar, Sénégal)</title>
+      <link>https://mouhac.github.io/door-waar/offres/agl-africa-global-logistics-magasinier-wp-concoursn-466962/</link>
+      <guid isPermaLink="true">https://mouhac.github.io/door-waar/offres/agl-africa-global-logistics-magasinier-wp-concoursn-466962/</guid>
+      <pubDate>Fri, 04 Dec 2026 00:00:00 GMT</pubDate>
+      <category>Concoursn</category>
+      <category>polyvalent-digital</category>
+      <description>Africa Global Logistics recrute un(e) Recrutement AGL (Africa Global Logistics) : Magasinier / Gestionnaire d&apos;Entrepôt (Session 2026-2027) (basé à Dakar, Sénégal, CDI / CDD). Compétences clés repérées : polyvalence digitale et outils numériques. Profil orienté compétences pratiques et certifications bienvenu.</description>
+    </item>
+    <item>
       <title>Coordinateur(trice) marketing digital — Entreprise via Senjob (Dakar, Sénégal)</title>
       <link>https://mouhac.github.io/door-waar/offres/coordinateur-trice-marketing-digital-senjob-live-164975/</link>
       <guid isPermaLink="true">https://mouhac.github.io/door-waar/offres/coordinateur-trice-marketing-digital-senjob-live-164975/</guid>
@@ -331,33 +368,6 @@
       <description>Coordinateur(trice) marketing digital — Offre publiée sur Senjob (Dakar, Sénégal).</description>
     </item>
     <item>
-      <title>Recrutement AGL (Africa Global Logistics) : Magasinier / Gestionnaire d&apos;Entrepôt (Session 2026-2027) — Africa Global Logistics (Dakar, Sénégal)</title>
-      <link>https://mouhac.github.io/door-waar/offres/agl-africa-global-logistics-magasinier-wp-concoursn-466962/</link>
-      <guid isPermaLink="true">https://mouhac.github.io/door-waar/offres/agl-africa-global-logistics-magasinier-wp-concoursn-466962/</guid>
-      <pubDate>Fri, 04 Dec 2026 00:00:00 GMT</pubDate>
-      <category>Concoursn</category>
-      <category>polyvalent-digital</category>
-      <description>Recruteur via Concoursn recrute un(e) Recrutement AGL (Africa Global Logistics) : Magasinier / Gestionnaire d&apos;Entrepôt (Session 2026-2027) (basé à Dakar, Sénégal, CDI / CDD). Compétences clés repérées : polyvalence digitale et outils numériques. Profil orienté compétences pratiques et certifications bienvenu.</description>
-    </item>
-    <item>
-      <title>Recrutement Laborex Sénégal (CFAO Healthcare) : Stagiaire en Communication &amp; Marketing Digital (Dakar – Session 2027) — Laborex Sénégal (Dakar, Sénégal)</title>
-      <link>https://mouhac.github.io/door-waar/offres/laborex-senegal-cfao-healthcare-stagiaire-wp-concoursn-466958/</link>
-      <guid isPermaLink="true">https://mouhac.github.io/door-waar/offres/laborex-senegal-cfao-healthcare-stagiaire-wp-concoursn-466958/</guid>
-      <pubDate>Fri, 04 Dec 2026 00:00:00 GMT</pubDate>
-      <category>Concoursn</category>
-      <category>community-social</category>
-      <description>Recruteur via Concoursn recrute un(e) Recrutement Laborex Sénégal (CFAO Healthcare) : Stagiaire en Communication &amp; Marketing Digital (Dakar – Session 2027) (basé à Dakar, Sénégal, Stage). Compétences clés repérées : Community Management, Reporting KPI. Profil orienté compétences pratiques et certifications bienvenu.</description>
-    </item>
-    <item>
-      <title>Recrutement CLEANIC Sénégal : Assistant(e) Chimiste (Dakar – Session 2026) — CLEANIC Sénégal (Dakar, Sénégal)</title>
-      <link>https://mouhac.github.io/door-waar/offres/cleanic-senegal-assistant-e-chimiste-wp-concoursn-466938/</link>
-      <guid isPermaLink="true">https://mouhac.github.io/door-waar/offres/cleanic-senegal-assistant-e-chimiste-wp-concoursn-466938/</guid>
-      <pubDate>Fri, 04 Dec 2026 00:00:00 GMT</pubDate>
-      <category>Concoursn</category>
-      <category>polyvalent-digital</category>
-      <description>Recrutement CLEANIC Sénégal : Assistant(e) Chimiste (Dakar – Session 2026) La société CLEANIC Sénégal , dans le cadre du lancement et du renforcement des activités de son laboratoire de formulation et de production, recrute un(e) Assistant(e) Chimiste (H/F) à Dakar.</description>
-    </item>
-    <item>
       <title>Senior Java Developer in SaaS Startup — Pathway Solutions Gmbh (Berlin (Remote))</title>
       <link>https://mouhac.github.io/door-waar/offres/senior-java-developer-in-saas-startup-arbeitnow-senior-java-developer-in-saas/</link>
       <guid isPermaLink="true">https://mouhac.github.io/door-waar/offres/senior-java-developer-in-saas-startup-arbeitnow-senior-java-developer-in-saas/</guid>
@@ -365,15 +375,6 @@
       <category>Arbeitnow</category>
       <category>dev-apps</category>
       <description>At pathway Solutions GmbH , we&apos;re on a mission to automate accounting for E-Commerce and SaaS companies. Our goal is to free 10,000 entrepreneurs from the burden of manual bookkeeping so they can focus on what they do best: growing their business.</description>
-    </item>
-    <item>
-      <title>Business Developer B2B &amp; Sales Ops (Freelance) — AFFINITY (Berlin (Remote))</title>
-      <link>https://mouhac.github.io/door-waar/offres/business-developer-b2b-sales-ops-freelance-arbeitnow-business-developer-b2b-sales/</link>
-      <guid isPermaLink="true">https://mouhac.github.io/door-waar/offres/business-developer-b2b-sales-ops-freelance-arbeitnow-business-developer-b2b-sales/</guid>
-      <pubDate>Fri, 04 Dec 2026 00:00:00 GMT</pubDate>
-      <category>Arbeitnow</category>
-      <category>dev-apps</category>
-      <description>Chez Affinity, nous sommes convaincus que le recrutement n&apos;est pas une fonction support mais un moteur de croissance. Notre travail commence donc par comprendre où l’entreprise veut aller et ce dont ses équipes ont besoin pour y parvenir. Nos consultants RPO travaillent aux côtés des équipes RH et des managers.</description>
     </item>
   </channel>
 </rss>

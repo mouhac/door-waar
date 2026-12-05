@@ -1,12 +1,12 @@
 {
   "platform": "Door Waar",
-  "updatedAt": "2026-12-05T16:18:33.037Z",
-  "totalJobs": 99,
+  "updatedAt": "2026-12-05T23:37:00.430Z",
+  "totalJobs": 102,
   "liveFetchedCount": 0,
   "reprocessedOnly": true,
   "allDirectLinks": true,
   "hygiene": {
-    "deduplicatedCount": 11,
+    "deduplicatedCount": 0,
     "purgedExpiredCount": 0,
     "purgedOldCount": 0,
     "purgedDeadCount": 0
@@ -40,18 +40,18 @@
       "liveCount": 9
     },
     {
-      "name": "Arbeitnow",
-      "tier": 2,
-      "status": "ok",
-      "count": 22,
-      "liveCount": 1
-    },
-    {
       "name": "Jobicy",
       "tier": 2,
       "status": "ok",
-      "count": 19,
-      "liveCount": 4
+      "count": 24,
+      "liveCount": 5
+    },
+    {
+      "name": "Arbeitnow",
+      "tier": 2,
+      "status": "ok",
+      "count": 21,
+      "liveCount": 1
     },
     {
       "name": "Concoursn",
@@ -71,7 +71,7 @@
       "name": "Linkedin (JobSpy)",
       "tier": 2,
       "status": "cached",
-      "count": 3,
+      "count": 2,
       "liveCount": 0
     }
   ]
