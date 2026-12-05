@@ -1,12 +1,12 @@
 {
   "platform": "Door Waar",
-  "updatedAt": "2026-12-05T15:54:48.129Z",
-  "totalJobs": 45,
+  "updatedAt": "2026-12-05T16:18:33.037Z",
+  "totalJobs": 99,
   "liveFetchedCount": 0,
   "reprocessedOnly": true,
   "allDirectLinks": true,
   "hygiene": {
-    "deduplicatedCount": 0,
+    "deduplicatedCount": 11,
     "purgedExpiredCount": 0,
     "purgedOldCount": 0,
     "purgedDeadCount": 0
@@ -19,6 +19,13 @@
   ],
   "sources": [
     {
+      "name": "Senjob",
+      "tier": 1,
+      "status": "ok",
+      "count": 16,
+      "liveCount": 18
+    },
+    {
       "name": "Expat-Dakar",
       "tier": 1,
       "status": "ok",
@@ -26,45 +33,45 @@
       "liveCount": 0
     },
     {
-      "name": "Senjob",
-      "tier": 1,
-      "status": "ok",
-      "count": 10,
-      "liveCount": 0
-    },
-    {
       "name": "CoinAfrique",
       "tier": 1,
-      "status": "fallback",
+      "status": "ok",
       "count": 9,
-      "liveCount": 0
-    },
-    {
-      "name": "Remotive",
-      "tier": 2,
-      "status": "fallback",
-      "count": 5,
-      "liveCount": 0
-    },
-    {
-      "name": "Concoursn",
-      "tier": 2,
-      "status": "fallback",
-      "count": 4,
-      "liveCount": 0
+      "liveCount": 9
     },
     {
       "name": "Arbeitnow",
       "tier": 2,
-      "status": "fallback",
-      "count": 4,
-      "liveCount": 0
+      "status": "ok",
+      "count": 22,
+      "liveCount": 1
     },
     {
       "name": "Jobicy",
       "tier": 2,
-      "status": "fallback",
-      "count": 2,
+      "status": "ok",
+      "count": 19,
+      "liveCount": 4
+    },
+    {
+      "name": "Concoursn",
+      "tier": 2,
+      "status": "ok",
+      "count": 13,
+      "liveCount": 8
+    },
+    {
+      "name": "Remotive",
+      "tier": 2,
+      "status": "ok",
+      "count": 6,
+      "liveCount": 8
+    },
+    {
+      "name": "Linkedin (JobSpy)",
+      "tier": 2,
+      "status": "cached",
+      "count": 3,
       "liveCount": 0
     }
   ]
