@@ -1,9 +1,9 @@
 {
   "meta": {
     "platform": "Door Waar",
-    "updatedAt": "2026-12-04T20:03:12.470Z",
-    "totalJobs": 90,
-    "liveFetchedCount": 51,
+    "updatedAt": "2026-12-05T05:01:26.967Z",
+    "totalJobs": 98,
+    "liveFetchedCount": 53,
     "allDirectLinks": true,
     "prioritySites": [
       "https://senjob.com/",
@@ -16,7 +16,7 @@
         "name": "Senjob",
         "tier": 1,
         "status": "ok",
-        "count": 17,
+        "count": 18,
         "liveCount": 18
       },
       {
@@ -37,8 +37,8 @@
         "name": "Arbeitnow",
         "tier": 2,
         "status": "ok",
-        "count": 18,
-        "liveCount": 4
+        "count": 21,
+        "liveCount": 3
       },
       {
         "name": "Jobicy",
@@ -51,8 +51,8 @@
         "name": "Concoursn",
         "tier": 2,
         "status": "ok",
-        "count": 10,
-        "liveCount": 5
+        "count": 13,
+        "liveCount": 8
       },
       {
         "name": "Remotive",
@@ -65,7 +65,7 @@
         "name": "Linkedin (JobSpy)",
         "tier": 2,
         "status": "cached",
-        "count": 2,
+        "count": 3,
         "liveCount": 0
       }
     ]
@@ -117,7 +117,7 @@
       "contractType": "CDI / CDD",
       "source": "CoinAfrique",
       "sourceCategory": "priority-senegal",
-      "publishedAt": "2026-12-04",
+      "publishedAt": "2026-12-05",
       "deadline": null,
       "url": "https://sn.coinafrique.com/annonce/offres-demploi/offre-demploi-commerciale-6050979",
       "applyEmail": null,
@@ -220,7 +220,7 @@
       "contractType": "CDI / CDD",
       "source": "Senjob",
       "sourceCategory": "priority-senegal",
-      "publishedAt": "2026-12-04",
+      "publishedAt": "2026-12-05",
       "deadline": null,
       "url": "https://senjob.com/jobseekers/technicien-ne--it-polyvalent-e--–-cloud,-support---solutions-ia_e_164999.html",
       "applyEmail": null,
@@ -237,37 +237,6 @@
       "educationLabel": "Compétences & Portfolio prioritaires",
       "certificationsAccepted": true,
       "aiSummary": "Technicien(ne) IT Polyvalent(e) – Cloud, Support & Solutions IA — Offre publiée sur Senjob (Dakar, Sénégal).",
-      "defaultScore": 91
-    },
-    {
-      "id": "arbeitnow-social-media-content-marketing-manager-minijob-werkstudent-oder-freelance-berlin-242671",
-      "title": "Social Media & Content Marketing Manager (m/w/d) – Minijob, Werkstudent oder Freelance",
-      "company": "SnagZip",
-      "location": "Berlin (Remote)",
-      "region": "international",
-      "workMode": "remote",
-      "contractType": "Minijob (geringfügige beschäftigung) / side / berufseinstieg",
-      "source": "Arbeitnow",
-      "sourceCategory": "remote-international",
-      "publishedAt": "2026-12-03",
-      "url": "https://www.arbeitnow.com/jobs/companies/snagzip/social-media-content-marketing-manager-minijob-werkstudent-oder-freelance-berlin-242671",
-      "description": "Über uns\n\nSnagZip (https://snagzip.com) ist eine wachsende deutschsprachige Plattform für geprüfte Deals, Preisvergleiche und Kauf-Ratgeber. Produkt und Technik stehen – jetzt bauen wir gezielt unsere organische Reichweite über Social Media und Content-Marketing aus. Dafür suchen wir ab sofort eine kreative und umsetzungsstarke Verstärkung (m/w/d) im 100 % Remote-Modell (ca. 6–10 Stunden pro Woche oder projektbasiert).\n\nAufgaben\n\n• Konzeption und Erstellung aufmerksamkeitsstarker Kurzvideos (TikTok, Instagram Reels, YouTube Shorts) sowie grafischer Posts (Pinterest, X) zu aktuellen Top-Deals und Spartipps\n\n• Testen neuer Hooks, Formate und Posting-Zeiten, um kontinuierlich mehr relevante Besucher auf SnagZip.com zu bringen\n\n• Pflege eines einfachen Redaktionsplans in direkter Abstimmung mit dem Gründer\n\n• Reaktion auf Kommentare unter unseren Social-Media-Beiträgen und Förderung des Austauschs\n\n• Einfache Auswertung von Aufrufen, Klicks und Engagement, um erfolgreiche Themen gezielt auszubauen\n\nDein Profil\n\n• Erste praktische Erfahrung im Aufbau oder in der Betreuung von Social-Media-Kanälen (TikTok, Instagram, YouTube Shorts oder Pinterest – im Studium, beruflich oder über eigene Projekte)\n\n• Sicherer Umgang mit einfachen Video- und Grafik-Tools (z. B. CapCut, Canva oder vergleichbar)\n\n• Sehr gute Deutschkenntnisse und ein natürlicher, glaubwürdiger Ausdruck ohne Werbefloskeln\n\n• Eigenständige, verlässliche und zielorientierte Arbeitsweise im Homeoffice\n\nWas wir bieten\n\n• 10",
-      "domains": [
-        "community-social",
-        "video-motion"
-      ],
-      "skills": [
-        "Social Media",
-        "TikTok",
-        "Instagram",
-        "Montage Vidéo",
-        "CapCut",
-        "Canva"
-      ],
-      "educationLevel": "sans-diplome",
-      "educationLabel": "Compétences & Portfolio prioritaires",
-      "certificationsAccepted": true,
-      "aiSummary": "Über uns SnagZip (https://snagzip.com) ist eine wachsende deutschsprachige Plattform für geprüfte Deals, Preisvergleiche und Kauf-Ratgeber. Produkt und Technik stehen – jetzt bauen wir gezielt unsere organische Reichweite über Social Media und Content-Marketing aus.",
       "defaultScore": 91
     },
     {
@@ -336,7 +305,7 @@
       "contractType": "CDI / CDD",
       "source": "CoinAfrique",
       "sourceCategory": "priority-senegal",
-      "publishedAt": "2026-12-04",
+      "publishedAt": "2026-12-05",
       "deadline": null,
       "url": "https://sn.coinafrique.com/annonce/offres-demploi/community-manager-5947984",
       "applyEmail": null,
@@ -369,7 +338,7 @@
       "contractType": "Stage",
       "source": "CoinAfrique",
       "sourceCategory": "priority-senegal",
-      "publishedAt": "2026-12-04",
+      "publishedAt": "2026-12-05",
       "deadline": null,
       "url": "https://sn.coinafrique.com/annonce/offres-demploi/recrutement-community-manager-stagiaire-h-f-5878507",
       "applyEmail": null,
@@ -387,6 +356,37 @@
       "educationLabel": "Compétences & Portfolio prioritaires",
       "certificationsAccepted": true,
       "aiSummary": "Recrutement : community manager stagiaire (h/f) nous recherchons un(e) community manager stagiaire pour rejoindre notre équipe dès maintenant.",
+      "defaultScore": 89
+    },
+    {
+      "id": "arbeitnow-social-media-content-marketing-manager-minijob-werkstudent-oder-freelance-berlin-242671",
+      "title": "Social Media & Content Marketing Manager (m/w/d) – Minijob, Werkstudent oder Freelance",
+      "company": "SnagZip",
+      "location": "Berlin (Remote)",
+      "region": "international",
+      "workMode": "remote",
+      "contractType": "Minijob (geringfügige beschäftigung) / side / berufseinstieg",
+      "source": "Arbeitnow",
+      "sourceCategory": "remote-international",
+      "publishedAt": "2026-12-03",
+      "url": "https://www.arbeitnow.com/jobs/companies/snagzip/social-media-content-marketing-manager-minijob-werkstudent-oder-freelance-berlin-242671",
+      "description": "Über uns\n\nSnagZip (https://snagzip.com) ist eine wachsende deutschsprachige Plattform für geprüfte Deals, Preisvergleiche und Kauf-Ratgeber. Produkt und Technik stehen – jetzt bauen wir gezielt unsere organische Reichweite über Social Media und Content-Marketing aus. Dafür suchen wir ab sofort eine kreative und umsetzungsstarke Verstärkung (m/w/d) im 100 % Remote-Modell (ca. 6–10 Stunden pro Woche oder projektbasiert).\n\nAufgaben\n\n• Konzeption und Erstellung aufmerksamkeitsstarker Kurzvideos (TikTok, Instagram Reels, YouTube Shorts) sowie grafischer Posts (Pinterest, X) zu aktuellen Top-Deals und Spartipps\n\n• Testen neuer Hooks, Formate und Posting-Zeiten, um kontinuierlich mehr relevante Besucher auf SnagZip.com zu bringen\n\n• Pflege eines einfachen Redaktionsplans in direkter Abstimmung mit dem Gründer\n\n• Reaktion auf Kommentare unter unseren Social-Media-Beiträgen und Förderung des Austauschs\n\n• Einfache Auswertung von Aufrufen, Klicks und Engagement, um erfolgreiche Themen gezielt auszubauen\n\nDein Profil\n\n• Erste praktische Erfahrung im Aufbau oder in der Betreuung von Social-Media-Kanälen (TikTok, Instagram, YouTube Shorts oder Pinterest – im Studium, beruflich oder über eigene Projekte)\n\n• Sicherer Umgang mit einfachen Video- und Grafik-Tools (z. B. CapCut, Canva oder vergleichbar)\n\n• Sehr gute Deutschkenntnisse und ein natürlicher, glaubwürdiger Ausdruck ohne Werbefloskeln\n\n• Eigenständige, verlässliche und zielorientierte Arbeitsweise im Homeoffice\n\nWas wir bieten\n\n• 10",
+      "domains": [
+        "community-social",
+        "video-motion"
+      ],
+      "skills": [
+        "Social Media",
+        "TikTok",
+        "Instagram",
+        "Montage Vidéo",
+        "CapCut",
+        "Canva"
+      ],
+      "educationLevel": "sans-diplome",
+      "educationLabel": "Compétences & Portfolio prioritaires",
+      "certificationsAccepted": true,
+      "aiSummary": "Über uns SnagZip (https://snagzip.com) ist eine wachsende deutschsprachige Plattform für geprüfte Deals, Preisvergleiche und Kauf-Ratgeber. Produkt und Technik stehen – jetzt bauen wir gezielt unsere organische Reichweite über Social Media und Content-Marketing aus.",
       "defaultScore": 89
     },
     {
@@ -549,35 +549,6 @@
       "defaultScore": 88
     },
     {
-      "id": "senjob-live-164998",
-      "title": "Développeur Power Platform",
-      "company": "",
-      "location": "Dakar, Sénégal",
-      "region": "senegal",
-      "workMode": "onsite",
-      "contractType": "CDI / CDD",
-      "source": "Senjob",
-      "sourceCategory": "priority-senegal",
-      "publishedAt": "2026-12-03",
-      "deadline": null,
-      "url": "https://senjob.com/jobseekers/développeur-power-platform_e_164998.html",
-      "applyEmail": null,
-      "applyPhone": null,
-      "description": "Développeur Power Platform — Offre publiée sur Senjob (Dakar, Sénégal).",
-      "domains": [
-        "dev-apps",
-        "data-bi"
-      ],
-      "skills": [
-        "Power Platform"
-      ],
-      "educationLevel": "sans-diplome",
-      "educationLabel": "Compétences & Portfolio prioritaires",
-      "certificationsAccepted": true,
-      "aiSummary": "Cette structure recrute un(e) Développeur Power Platform (basé à Dakar, Sénégal, CDI / CDD). Compétences clés repérées : Power Platform. Profil orienté compétences pratiques et certifications bienvenu.",
-      "defaultScore": 88
-    },
-    {
       "id": "senjob-live-165097",
       "title": "Expert informatique web designer",
       "company": "Recruteur via Senjob",
@@ -631,6 +602,35 @@
       "educationLabel": "Compétences & Portfolio prioritaires",
       "certificationsAccepted": true,
       "aiSummary": "Recrutement AGL (Africa Global Logistics) : Spécialiste Finance & Relations Bancaires (Session 2026) Africa Global Logistics (AGL - Groupe MSC) recrute un(e) Spécialiste Finance / Opérations Bancaires & Rapprochements (H/F) à Dakar.",
+      "defaultScore": 86
+    },
+    {
+      "id": "senjob-live-164998",
+      "title": "Développeur Power Platform",
+      "company": "",
+      "location": "Dakar, Sénégal",
+      "region": "senegal",
+      "workMode": "onsite",
+      "contractType": "CDI / CDD",
+      "source": "Senjob",
+      "sourceCategory": "priority-senegal",
+      "publishedAt": "2026-12-03",
+      "deadline": null,
+      "url": "https://senjob.com/jobseekers/développeur-power-platform_e_164998.html",
+      "applyEmail": null,
+      "applyPhone": null,
+      "description": "Développeur Power Platform — Offre publiée sur Senjob (Dakar, Sénégal).",
+      "domains": [
+        "dev-apps",
+        "data-bi"
+      ],
+      "skills": [
+        "Power Platform"
+      ],
+      "educationLevel": "sans-diplome",
+      "educationLabel": "Compétences & Portfolio prioritaires",
+      "certificationsAccepted": true,
+      "aiSummary": "Cette structure recrute un(e) Développeur Power Platform (basé à Dakar, Sénégal, CDI / CDD). Compétences clés repérées : Power Platform. Profil orienté compétences pratiques et certifications bienvenu.",
       "defaultScore": 86
     },
     {
@@ -692,7 +692,7 @@
       "educationLabel": "Compétences & Portfolio prioritaires",
       "certificationsAccepted": true,
       "aiSummary": "Recruteur via Concoursn recrute un(e) Recrutement Fondation Heinrich Böll : Chargé(e) de Communication & Appui aux Programmes (Dakar – Session 2026) (basé à Dakar, Sénégal, CDI / CDD). Compétences clés repérées : Community Management, Social Media, Développement Web, Polyvalence. Profil orienté compétences pratiques et certifications bienvenu.",
-      "defaultScore": 86
+      "defaultScore": 84
     },
     {
       "id": "expatdakar-live-6874605",
@@ -765,7 +765,7 @@
       "contractType": "CDI / CDD",
       "source": "CoinAfrique",
       "sourceCategory": "priority-senegal",
-      "publishedAt": "2026-12-04",
+      "publishedAt": "2026-12-05",
       "deadline": null,
       "url": "https://sn.coinafrique.com/annonce/offres-demploi/offre-demploi-support-commercial-6117943",
       "applyEmail": null,
@@ -918,7 +918,7 @@
       "educationLabel": "Compétences & Portfolio prioritaires",
       "certificationsAccepted": true,
       "aiSummary": "Instagram, Facebook, LinkedIn - Kunde aus dem Finanzsektor hurra.com ist eine unabhängige digitale Performance-Agentur und Technologieanbieterin mit weltweiter Ausrichtung. Unser Team verbindet kreatives Online-Marketing mit Eigenentwicklungen wie DSGVO-konformen Tracking-Systemen und Anti-Klick-Betrugs-Technologien.",
-      "defaultScore": 83
+      "defaultScore": 81
     },
     {
       "id": "expatdakar-live-6870480",
@@ -1009,7 +1009,7 @@
       "contractType": "CDI / CDD",
       "source": "CoinAfrique",
       "sourceCategory": "priority-senegal",
-      "publishedAt": "2026-12-04",
+      "publishedAt": "2026-12-05",
       "deadline": null,
       "url": "https://sn.coinafrique.com/annonce/offres-demploi/offre-demploi-assistante-agence-de-recrutement-et-placement-de-personnel-6068872",
       "applyEmail": null,
@@ -1035,7 +1035,7 @@
       "contractType": "CDI / CDD",
       "source": "CoinAfrique",
       "sourceCategory": "priority-senegal",
-      "publishedAt": "2026-12-04",
+      "publishedAt": "2026-12-05",
       "deadline": null,
       "url": "https://sn.coinafrique.com/annonce/offres-demploi/offre-demploi-agent-commercial-independant-6062957",
       "applyEmail": null,
@@ -1061,7 +1061,7 @@
       "contractType": "CDI / CDD",
       "source": "CoinAfrique",
       "sourceCategory": "priority-senegal",
-      "publishedAt": "2026-12-04",
+      "publishedAt": "2026-12-05",
       "deadline": null,
       "url": "https://sn.coinafrique.com/annonce/offres-demploi/offre-demploi-assistante-commerciale-experimentee-5881156",
       "applyEmail": null,
@@ -1320,6 +1320,31 @@
       "defaultScore": 80
     },
     {
+      "id": "arbeitnow-remote-senior-data-scientist-research-eu-uk-berlin-48522",
+      "title": "Senior Data Scientist - Research EU/UK (m/f/x)",
+      "company": "Makersite GmbH",
+      "location": "Remote job (Remote)",
+      "region": "international",
+      "workMode": "remote",
+      "contractType": "Experienced / fulltime permanent",
+      "source": "Arbeitnow",
+      "sourceCategory": "remote-international",
+      "publishedAt": "2026-12-05",
+      "url": "https://www.arbeitnow.com/jobs/companies/makersite-gmbh/remote-senior-data-scientist-research-eu-uk-berlin-48522",
+      "description": "Senior Data Scientist - Research (m/f/x)\n\nLocation: EU\n\n(Remote)\n\nWho You’ll Work For :\n\nAt Makersite, we're pioneering the future of sustainable product development and digital collaboration. As a leading platform for product lifecycle management (PLM), we empower companies to make smarter, more sustainable decisions across their entire supply chain. Our cutting-edge software enables teams to design, prototype, and manufacture with transparency, efficiency, and responsibility—reducing environmental impact while optimizing performance.\n\nWe're a fast-growing, innovative company that thrives on creativity, collaboration, and continuous learning. If you're passionate about technology, sustainability, and creating meaningful impact, we’d love to hear from you. Join us and be a part of shaping the future of manufacturing and product innovation.\n\nWho we're looking for:\n\nAs part of our growing team, you will play a key role in shaping the future of sustainable product development. We’re looking for innovative, driven Data Scientists who are passionate about technology and sustainability to join us in building tools that enable companies to make smarter, more responsible decisions. In this role, you’ll have the opportunity to collaborate with talented professionals, contribute to cutting-edge projects, and help drive the digital transformation of industries worldwide. Ifyou're ready to make an impact and contribute to meaningful change, we want to hear from you!\n\nThis role is a fixed",
+      "domains": [
+        "data-bi"
+      ],
+      "skills": [
+        "Make"
+      ],
+      "educationLevel": "sans-diplome",
+      "educationLabel": "Compétences & Portfolio prioritaires",
+      "certificationsAccepted": true,
+      "aiSummary": "Senior Data Scientist - Research (m/f/x) Location: EU (Remote) Who You’ll Work For : At Makersite, we're pioneering the future of sustainable product development and digital collaboration.",
+      "defaultScore": 80
+    },
+    {
       "id": "arbeitnow-remote-technical-reviewer-ai-ml-cybersecurity-website-localization-multiple-languages-325440",
       "title": "Technical Reviewer (AI/ML & Cybersecurity) – Website Localization | Multiple Languages",
       "company": "LILT (Production)",
@@ -1371,106 +1396,6 @@
       "defaultScore": 80
     },
     {
-      "id": "jobicy-166693",
-      "title": "Senior Python Backend Engineer, Financial Systems",
-      "company": "BriteCore",
-      "location": "Argentina,  Brazil",
-      "region": "international",
-      "workMode": "remote",
-      "contractType": "Contract",
-      "source": "Jobicy",
-      "sourceCategory": "remote-international",
-      "publishedAt": "2026-12-03",
-      "url": "https://jobicy.com/jobs/166693-senior-python-backend-engineer-financial-systems",
-      "description": "AI for Makers\nWe're Makers. In 2025, we set out to build something most teams only talk about. We embedded AI so deeply into our development workflows that we were over 10x more productive. Being on the bleeding edge isn't a strategy here. We hack on AI tools because we can't help it. It's how we're wired.\n\nWe don't talk about the future of engineering. We're living it.\n\nLogistics\nThis is a fully remote based role, however candidates must be located in Argentina or Brazil . Note: this is a long-term Independent Contractor position.\n\nPlease submit your resume in English .\n\nOur tools & stack\n- Python, MySQL, AWS\n- Claude, Codex, Cursor, Copilot, LangChain, LangGraph, LangFuse, OpenRouter, FastMCP\n\nWhat you'll do\n- Push production AI agents into the platform’s most complex flows, and build the Python services and MCP servers that orchestrate them: tool layer, context handling, model routing through OpenRouter\n- Build the integration backbone the platform runs on: payments, identity, e-signature, real time data, at the latency live decisions demand\n- Build out the rules engines and configuration runtime that turn the platform into a product factory, with customers shipping entirely new products on top of us without us touching the code\n- Migrate whole companies onto the platform: importer pipelines, batch reconciliation services, zero data loss\n- Build and scale the multi-tenant batch systems that move real money every night: settlement runs, document pipelines, async workers, wh",
-      "domains": [
-        "dev-apps"
-      ],
-      "skills": [
-        "ChatGPT / LLM",
-        "Make",
-        "Python"
-      ],
-      "educationLevel": "sans-diplome",
-      "educationLabel": "Compétences & Portfolio prioritaires",
-      "certificationsAccepted": true,
-      "aiSummary": "In 2025, we set out to build something most teams only talk about. We embedded AI so deeply into our development workflows that we were over 10x more productive. Being on the bleeding edge isn't a strategy here.",
-      "defaultScore": 80
-    },
-    {
-      "id": "jobicy-166691",
-      "title": "Senior Python Backend Engineer",
-      "company": "BriteCore",
-      "location": "Argentina,  Brazil",
-      "region": "international",
-      "workMode": "remote",
-      "contractType": "Contract",
-      "source": "Jobicy",
-      "sourceCategory": "remote-international",
-      "publishedAt": "2026-12-03",
-      "url": "https://jobicy.com/jobs/166691-senior-python-backend-engineer",
-      "description": "AI for Makers\nWe're Makers. In 2025, we set out to build something most teams only talk about. We embedded AI so deeply into our development workflows that we were over 10x more productive. Being on the bleeding edge isn't a strategy here. We hack on AI tools because we can't help it. It's how we're wired.\n\nWe don't talk about the future of engineering. We're living it.\n\nLogistics\nThis is a fully remote based role, however candidates must be located in Argentina or Brazil . Note: this is a long-term Independent Contractor position.\n\nPlease submit your resume in English .\n\nOur tools & stack\n- Python, MySQL, AWS\n- Claude, Codex, Cursor, Copilot, LangChain, LangGraph, LangFuse, OpenRouter, FastMCP\n\nWhat you'll do\n- Push production AI agents into the platform's most complex flows. Build the MCP servers that orchestrate them: tool layer, context handling, model routing through OpenRouter\n- Build the integration layer that powers the platform and the AI agents on top of it: identity, e-signature, real time data services. Every call has a user or an agent on the other end\n- Build the rules engines, configuration runtime, and AI Copilots that turn the platform into a product factory. Customers ship entirely new products without us touching the code\n- Bring whole companies onto the platform: importer pipelines, schema mapping, hard go-live dates. Every customer's data shape is different. Every cutover has a deadline that doesn't move\n- Engineer the multi-tenant infrastructure companie",
-      "domains": [
-        "dev-apps"
-      ],
-      "skills": [
-        "ChatGPT / LLM",
-        "Make",
-        "Python"
-      ],
-      "educationLevel": "sans-diplome",
-      "educationLabel": "Compétences & Portfolio prioritaires",
-      "certificationsAccepted": true,
-      "aiSummary": "In 2025, we set out to build something most teams only talk about. We embedded AI so deeply into our development workflows that we were over 10x more productive. Being on the bleeding edge isn't a strategy here.",
-      "defaultScore": 80
-    },
-    {
-      "id": "arbeitnow-remote-staff-software-engineer-autonomy-480197",
-      "title": "Staff Software Engineer, Autonomy",
-      "company": "Swarmaero",
-      "location": "Remote (Remote)",
-      "region": "international",
-      "workMode": "remote",
-      "contractType": "Full Time",
-      "source": "Arbeitnow",
-      "sourceCategory": "remote-international",
-      "publishedAt": "2026-12-03",
-      "url": "https://www.arbeitnow.com/jobs/companies/swarmaero/remote-staff-software-engineer-autonomy-480197",
-      "description": "Swarm Aero is redefining air power, building the largest swarming UAV and the most versatile swarming aircraft network in the world. The company is moving quickly to launch the first aircraft designed specifically for swarming, as well as the Command & Control software to mobilize swarms of thousands of heterogeneous autonomous assets and empower human operators to achieve superhuman results.\n\nThe team has created and exited multiple startups, negotiated defense deals worth billions of dollars, and designed and built 30+ novel aircraft, with aerospace experience from Scaled Composites, Airbus, Archer Aviation, Blue Origin, and Boom Supersonic.\n\nAbout the Role\n\nWe've built an autonomy stack that already runs on real programs and real hardware, and we designed it to be platform-agnostic from the start. The next step is the one that matters most: scaling it onto our own aircraft to field the largest drone swarm in the world. We're looking for a Software Engineer, Autonomy to own that stack and lead the work.\n\nThis is a high-leverage technical role. You'll own the architectural direction for the perception, planning, and control systems running onboard every vehicle in the swarm, and you'll raise the bar for the autonomy engineers building around you.\n\nWhat You'll Do\n\n• Own and evolve our autonomy stack, extending proven robotic foundations with agentic AI for onboard reasoning, adaptation, and swarm coordination at scale.\n\n• Harden and extend the inter-robot and C2 communication",
-      "domains": [
-        "dev-apps"
-      ],
-      "skills": [],
-      "educationLevel": "sans-diplome",
-      "educationLabel": "Compétences & Portfolio prioritaires",
-      "certificationsAccepted": true,
-      "aiSummary": "Swarm Aero is redefining air power, building the largest swarming UAV and the most versatile swarming aircraft network in the world.",
-      "defaultScore": 80
-    },
-    {
-      "id": "arbeitnow-remote-software-engineer-autonomy-436420",
-      "title": "Software Engineer, Autonomy",
-      "company": "Swarmaero",
-      "location": "Remote (Remote)",
-      "region": "international",
-      "workMode": "remote",
-      "contractType": "Full Time",
-      "source": "Arbeitnow",
-      "sourceCategory": "remote-international",
-      "publishedAt": "2026-12-03",
-      "url": "https://www.arbeitnow.com/jobs/companies/swarmaero/remote-software-engineer-autonomy-436420",
-      "description": "Swarm Aero is redefining air power, building the largest swarming UAV and the most versatile swarming aircraft network in the world. The company is moving quickly to launch the first aircraft designed specifically for swarming, as well as the Command & Control software to mobilize swarms of thousands of heterogeneous autonomous assets and empower human operators to achieve superhuman results.\n\nThe team has created and exited multiple startups, negotiated defense deals worth billions of dollars, and designed and built 30+ novel aircraft, with aerospace experience from Scaled Composites, Airbus, Archer Aviation, Blue Origin, and Boom Supersonic.\n\nAbout the Role\n\nWe've built an autonomy stack that already runs on real programs and real hardware, and we designed it to be platform-agnostic from the start. The next step is the one that matters most: scaling it onto our own aircraft to field the largest drone swarm in the world. We're looking for a Software Engineer, Autonomy to own that stack and lead the work.\n\nThis is a high-leverage technical role. You'll own the architectural direction for the perception, planning, and control systems running onboard every vehicle in the swarm, and you'll raise the bar for the autonomy engineers building around you.\n\nWhat You'll Do\n\n• Own and evolve our autonomy stack, extending proven robotic foundations with agentic AI for onboard reasoning, adaptation, and swarm coordination at scale.\n\n• Harden and extend the inter-robot and C2 communication",
-      "domains": [
-        "dev-apps"
-      ],
-      "skills": [],
-      "educationLevel": "sans-diplome",
-      "educationLabel": "Compétences & Portfolio prioritaires",
-      "certificationsAccepted": true,
-      "aiSummary": "Swarm Aero is redefining air power, building the largest swarming UAV and the most versatile swarming aircraft network in the world.",
-      "defaultScore": 80
-    },
-    {
       "id": "senjob-live-165174",
       "title": "Community manager",
       "company": "",
@@ -1480,7 +1405,7 @@
       "contractType": "CDI / CDD",
       "source": "Senjob",
       "sourceCategory": "priority-senegal",
-      "publishedAt": "2026-12-04",
+      "publishedAt": "2026-12-05",
       "deadline": null,
       "url": "https://senjob.com/jobseekers/community-manager_e_165174.html",
       "applyEmail": null,
@@ -1508,7 +1433,7 @@
       "contractType": "CDI / CDD",
       "source": "Senjob",
       "sourceCategory": "priority-senegal",
-      "publishedAt": "2026-12-04",
+      "publishedAt": "2026-12-05",
       "deadline": null,
       "url": "https://senjob.com/jobseekers/community-manager-expérimenté-e--pour-boutique-gaming_e_165020.html",
       "applyEmail": null,
@@ -1524,6 +1449,31 @@
       "educationLabel": "Compétences & Portfolio prioritaires",
       "certificationsAccepted": true,
       "aiSummary": "Community Manager expérimenté(e) pour boutique gaming — Offre publiée sur Senjob (Dakar, Sénégal).",
+      "defaultScore": 79
+    },
+    {
+      "id": "arbeitnow-developpeurse-back-end-senior-nouvelle-app-avec-1m-users-prete-a-passer-un-cap-paris-353839",
+      "title": "Développeur·se Back-end senior : nouvelle app avec +1M users prête à passer un cap !",
+      "company": "iara.",
+      "location": "Paris (Remote)",
+      "region": "international",
+      "workMode": "remote",
+      "contractType": "Auto-entrepreneur/indépendant / freelance / professionnel / expérimenté",
+      "source": "Arbeitnow",
+      "sourceCategory": "remote-international",
+      "publishedAt": "2026-12-04",
+      "url": "https://www.arbeitnow.fr/jobs/companies/iara/developpeurse-back-end-senior-nouvelle-app-avec-1m-users-prete-a-passer-un-cap-paris-353839",
+      "description": "Hello 👋\n\n✨ App lancée il y a 18 mois (SaaS + marketplace)\n🐾 Déjà utilisée par plusieurs centaines de milliers d’utilisateurs chaque mois, dont +20 000 pros chaque jour\n🚀 Top 50 App Store de sa catégorie au quotidien\n💸 1M d’ARR dépassé en un temps record , 0 € dépensé en publicité à ce jour\n🌍 Marché massif, équipe de 15-20 personnes, vision long terme claire\n\nNotre ambition ? Devenir l'app #1 de notre secteur. La différenciation est là, la traction aussi. Pour passer le prochain cap, on cherche un·e Développeur·se Back-end senior qui prendra la main sur le run applicatif et les paiements, aux côtés d'Olivier, notre CTO.\n\n👉 Remote ou dans nos bureaux du Marais (Paris).\n\n🎯 Ta mission\n\nTu deviens le pilier du back-end au quotidien : la prod tient, les pros sont payées, les features sortent. Concrètement :\n\n• Run et mises en prod : déploiements back-end synchronisés avec les releases iOS, Android et web, feature flags, configuration.\n\n• Performance applicative : requêtes et jobs lourds, optimisation MongoDB/Redis, montée en charge des nouvelles features, en lien avec notre DevOps qui gère l'infra.\n\n• Paiements : Stripe Connect (virements aux pros, acomptes, commissions, wallets), incidents et litiges.\n\nTu travailles avec le CTO, une équipe back-end et les équipes iOS, Android et produit.\n\n🔍 Profil recherché\n\n• 5+ ans d'expérience en back-end, idéalement sur un produit mobile-first en production.\n\n• Expérience obligatoire sur les paiements , idéalement Stripe Connect : wall",
+      "domains": [
+        "dev-apps"
+      ],
+      "skills": [
+        "Publicité digitale"
+      ],
+      "educationLevel": "sans-diplome",
+      "educationLabel": "Compétences & Portfolio prioritaires",
+      "certificationsAccepted": true,
+      "aiSummary": "iara. recrute un(e) Développeur·se Back-end senior : nouvelle app avec +1M users prête à passer un cap ! (en 100% télétravail, Auto-entrepreneur/indépendant / freelance / professionnel / expérimenté). Compétences clés repérées : Publicité digitale. Profil orienté compétences pratiques et certifications bienvenu.",
       "defaultScore": 79
     },
     {
@@ -1553,31 +1503,6 @@
       "defaultScore": 79
     },
     {
-      "id": "jobicy-166697",
-      "title": "AI Science Writer, Nebius Academy (Contract)",
-      "company": "Nebius",
-      "location": "Europe",
-      "region": "international",
-      "workMode": "remote",
-      "contractType": "Contract",
-      "source": "Jobicy",
-      "sourceCategory": "remote-international",
-      "publishedAt": "2026-12-03",
-      "url": "https://jobicy.com/jobs/166697-ai-science-writer-nebius-academy-contract-3",
-      "description": "About Nebius :\n\nNebius is leading a new era in cloud infrastructure for the global AI economy. We are building a full-stack AI cloud platform that supports developers and enterprises from data and model training through to production deployment, without the cost and complexity of building large in-house AI/ML infrastructure.\n\nBuilt by engineers, for engineers. From large-scale GPU orchestration to inference optimization, we own the hard problems across compute, storage, networking and applied AI.\n\nListed on Nasdaq (NBIS) and headquartered in Amsterdam, we have a global footprint with R&D hubs across Europe, the UK, North America and Israel. Our team of 1,500+ includes hundreds of engineers with deep expertise across hardware, software and AI R&D.\n\nAbout Nebius Academy and Nebius Science\n\nNebius Academy is Nebius’s education and research initiative. It offers advanced programs in machine learning and generative AI, supports academic research through cloud grants, and works with universities and research institutions around the world.\n\nNebius Science is the research media lab within Nebius Academy. We cover AI research, AI-driven science, and the people and ideas shaping both fields.\n\nSince launching in 2026, Nebius Science has highlighted the work of our researchers, covered major AI conferences and emerging research trends, and developed joint editorial projects with recipients of Nebius research grants.\n\nOur work spans original features, technical explainers, weekly Paper Pi",
-      "domains": [
-        "ia-automatisation"
-      ],
-      "skills": [
-        "IA Générative"
-      ],
-      "educationLevel": "sans-diplome",
-      "educationLabel": "Compétences & Portfolio prioritaires",
-      "certificationsAccepted": true,
-      "aiSummary": "About Nebius : Nebius is leading a new era in cloud infrastructure for the global AI economy.",
-      "defaultScore": 79
-    },
-    {
       "id": "senjob-live-165189",
       "title": "Chargé(e) des données (Data Officer)",
       "company": "Recruteur via Senjob",
@@ -1601,6 +1526,106 @@
       "educationLabel": "Compétences & Portfolio prioritaires",
       "certificationsAccepted": true,
       "aiSummary": "Recruteur via Senjob recherche un profil Chargé(e) des données (Data Officer) (basé à Dakar, Sénégal). Compétences clés détectées : polyvalence digitale et maîtrise des outils numériques.",
+      "defaultScore": 78
+    },
+    {
+      "id": "jobicy-166693",
+      "title": "Senior Python Backend Engineer, Financial Systems",
+      "company": "BriteCore",
+      "location": "Argentina,  Brazil",
+      "region": "international",
+      "workMode": "remote",
+      "contractType": "Contract",
+      "source": "Jobicy",
+      "sourceCategory": "remote-international",
+      "publishedAt": "2026-12-03",
+      "url": "https://jobicy.com/jobs/166693-senior-python-backend-engineer-financial-systems",
+      "description": "AI for Makers\nWe're Makers. In 2025, we set out to build something most teams only talk about. We embedded AI so deeply into our development workflows that we were over 10x more productive. Being on the bleeding edge isn't a strategy here. We hack on AI tools because we can't help it. It's how we're wired.\n\nWe don't talk about the future of engineering. We're living it.\n\nLogistics\nThis is a fully remote based role, however candidates must be located in Argentina or Brazil . Note: this is a long-term Independent Contractor position.\n\nPlease submit your resume in English .\n\nOur tools & stack\n- Python, MySQL, AWS\n- Claude, Codex, Cursor, Copilot, LangChain, LangGraph, LangFuse, OpenRouter, FastMCP\n\nWhat you'll do\n- Push production AI agents into the platform’s most complex flows, and build the Python services and MCP servers that orchestrate them: tool layer, context handling, model routing through OpenRouter\n- Build the integration backbone the platform runs on: payments, identity, e-signature, real time data, at the latency live decisions demand\n- Build out the rules engines and configuration runtime that turn the platform into a product factory, with customers shipping entirely new products on top of us without us touching the code\n- Migrate whole companies onto the platform: importer pipelines, batch reconciliation services, zero data loss\n- Build and scale the multi-tenant batch systems that move real money every night: settlement runs, document pipelines, async workers, wh",
+      "domains": [
+        "dev-apps"
+      ],
+      "skills": [
+        "ChatGPT / LLM",
+        "Make",
+        "Python"
+      ],
+      "educationLevel": "sans-diplome",
+      "educationLabel": "Compétences & Portfolio prioritaires",
+      "certificationsAccepted": true,
+      "aiSummary": "In 2025, we set out to build something most teams only talk about. We embedded AI so deeply into our development workflows that we were over 10x more productive. Being on the bleeding edge isn't a strategy here.",
+      "defaultScore": 78
+    },
+    {
+      "id": "jobicy-166691",
+      "title": "Senior Python Backend Engineer",
+      "company": "BriteCore",
+      "location": "Argentina,  Brazil",
+      "region": "international",
+      "workMode": "remote",
+      "contractType": "Contract",
+      "source": "Jobicy",
+      "sourceCategory": "remote-international",
+      "publishedAt": "2026-12-03",
+      "url": "https://jobicy.com/jobs/166691-senior-python-backend-engineer",
+      "description": "AI for Makers\nWe're Makers. In 2025, we set out to build something most teams only talk about. We embedded AI so deeply into our development workflows that we were over 10x more productive. Being on the bleeding edge isn't a strategy here. We hack on AI tools because we can't help it. It's how we're wired.\n\nWe don't talk about the future of engineering. We're living it.\n\nLogistics\nThis is a fully remote based role, however candidates must be located in Argentina or Brazil . Note: this is a long-term Independent Contractor position.\n\nPlease submit your resume in English .\n\nOur tools & stack\n- Python, MySQL, AWS\n- Claude, Codex, Cursor, Copilot, LangChain, LangGraph, LangFuse, OpenRouter, FastMCP\n\nWhat you'll do\n- Push production AI agents into the platform's most complex flows. Build the MCP servers that orchestrate them: tool layer, context handling, model routing through OpenRouter\n- Build the integration layer that powers the platform and the AI agents on top of it: identity, e-signature, real time data services. Every call has a user or an agent on the other end\n- Build the rules engines, configuration runtime, and AI Copilots that turn the platform into a product factory. Customers ship entirely new products without us touching the code\n- Bring whole companies onto the platform: importer pipelines, schema mapping, hard go-live dates. Every customer's data shape is different. Every cutover has a deadline that doesn't move\n- Engineer the multi-tenant infrastructure companie",
+      "domains": [
+        "dev-apps"
+      ],
+      "skills": [
+        "ChatGPT / LLM",
+        "Make",
+        "Python"
+      ],
+      "educationLevel": "sans-diplome",
+      "educationLabel": "Compétences & Portfolio prioritaires",
+      "certificationsAccepted": true,
+      "aiSummary": "In 2025, we set out to build something most teams only talk about. We embedded AI so deeply into our development workflows that we were over 10x more productive. Being on the bleeding edge isn't a strategy here.",
+      "defaultScore": 78
+    },
+    {
+      "id": "arbeitnow-remote-staff-software-engineer-autonomy-480197",
+      "title": "Staff Software Engineer, Autonomy",
+      "company": "Swarmaero",
+      "location": "Remote (Remote)",
+      "region": "international",
+      "workMode": "remote",
+      "contractType": "Full Time",
+      "source": "Arbeitnow",
+      "sourceCategory": "remote-international",
+      "publishedAt": "2026-12-03",
+      "url": "https://www.arbeitnow.com/jobs/companies/swarmaero/remote-staff-software-engineer-autonomy-480197",
+      "description": "Swarm Aero is redefining air power, building the largest swarming UAV and the most versatile swarming aircraft network in the world. The company is moving quickly to launch the first aircraft designed specifically for swarming, as well as the Command & Control software to mobilize swarms of thousands of heterogeneous autonomous assets and empower human operators to achieve superhuman results.\n\nThe team has created and exited multiple startups, negotiated defense deals worth billions of dollars, and designed and built 30+ novel aircraft, with aerospace experience from Scaled Composites, Airbus, Archer Aviation, Blue Origin, and Boom Supersonic.\n\nAbout the Role\n\nWe've built an autonomy stack that already runs on real programs and real hardware, and we designed it to be platform-agnostic from the start. The next step is the one that matters most: scaling it onto our own aircraft to field the largest drone swarm in the world. We're looking for a Software Engineer, Autonomy to own that stack and lead the work.\n\nThis is a high-leverage technical role. You'll own the architectural direction for the perception, planning, and control systems running onboard every vehicle in the swarm, and you'll raise the bar for the autonomy engineers building around you.\n\nWhat You'll Do\n\n• Own and evolve our autonomy stack, extending proven robotic foundations with agentic AI for onboard reasoning, adaptation, and swarm coordination at scale.\n\n• Harden and extend the inter-robot and C2 communication",
+      "domains": [
+        "dev-apps"
+      ],
+      "skills": [],
+      "educationLevel": "sans-diplome",
+      "educationLabel": "Compétences & Portfolio prioritaires",
+      "certificationsAccepted": true,
+      "aiSummary": "Swarm Aero is redefining air power, building the largest swarming UAV and the most versatile swarming aircraft network in the world.",
+      "defaultScore": 78
+    },
+    {
+      "id": "arbeitnow-remote-software-engineer-autonomy-436420",
+      "title": "Software Engineer, Autonomy",
+      "company": "Swarmaero",
+      "location": "Remote (Remote)",
+      "region": "international",
+      "workMode": "remote",
+      "contractType": "Full Time",
+      "source": "Arbeitnow",
+      "sourceCategory": "remote-international",
+      "publishedAt": "2026-12-03",
+      "url": "https://www.arbeitnow.com/jobs/companies/swarmaero/remote-software-engineer-autonomy-436420",
+      "description": "Swarm Aero is redefining air power, building the largest swarming UAV and the most versatile swarming aircraft network in the world. The company is moving quickly to launch the first aircraft designed specifically for swarming, as well as the Command & Control software to mobilize swarms of thousands of heterogeneous autonomous assets and empower human operators to achieve superhuman results.\n\nThe team has created and exited multiple startups, negotiated defense deals worth billions of dollars, and designed and built 30+ novel aircraft, with aerospace experience from Scaled Composites, Airbus, Archer Aviation, Blue Origin, and Boom Supersonic.\n\nAbout the Role\n\nWe've built an autonomy stack that already runs on real programs and real hardware, and we designed it to be platform-agnostic from the start. The next step is the one that matters most: scaling it onto our own aircraft to field the largest drone swarm in the world. We're looking for a Software Engineer, Autonomy to own that stack and lead the work.\n\nThis is a high-leverage technical role. You'll own the architectural direction for the perception, planning, and control systems running onboard every vehicle in the swarm, and you'll raise the bar for the autonomy engineers building around you.\n\nWhat You'll Do\n\n• Own and evolve our autonomy stack, extending proven robotic foundations with agentic AI for onboard reasoning, adaptation, and swarm coordination at scale.\n\n• Harden and extend the inter-robot and C2 communication",
+      "domains": [
+        "dev-apps"
+      ],
+      "skills": [],
+      "educationLevel": "sans-diplome",
+      "educationLabel": "Compétences & Portfolio prioritaires",
+      "certificationsAccepted": true,
+      "aiSummary": "Swarm Aero is redefining air power, building the largest swarming UAV and the most versatile swarming aircraft network in the world.",
       "defaultScore": 78
     },
     {
@@ -1792,6 +1817,31 @@
       "defaultScore": 77
     },
     {
+      "id": "jobicy-166697",
+      "title": "AI Science Writer, Nebius Academy (Contract)",
+      "company": "Nebius",
+      "location": "Europe",
+      "region": "international",
+      "workMode": "remote",
+      "contractType": "Contract",
+      "source": "Jobicy",
+      "sourceCategory": "remote-international",
+      "publishedAt": "2026-12-03",
+      "url": "https://jobicy.com/jobs/166697-ai-science-writer-nebius-academy-contract-3",
+      "description": "About Nebius :\n\nNebius is leading a new era in cloud infrastructure for the global AI economy. We are building a full-stack AI cloud platform that supports developers and enterprises from data and model training through to production deployment, without the cost and complexity of building large in-house AI/ML infrastructure.\n\nBuilt by engineers, for engineers. From large-scale GPU orchestration to inference optimization, we own the hard problems across compute, storage, networking and applied AI.\n\nListed on Nasdaq (NBIS) and headquartered in Amsterdam, we have a global footprint with R&D hubs across Europe, the UK, North America and Israel. Our team of 1,500+ includes hundreds of engineers with deep expertise across hardware, software and AI R&D.\n\nAbout Nebius Academy and Nebius Science\n\nNebius Academy is Nebius’s education and research initiative. It offers advanced programs in machine learning and generative AI, supports academic research through cloud grants, and works with universities and research institutions around the world.\n\nNebius Science is the research media lab within Nebius Academy. We cover AI research, AI-driven science, and the people and ideas shaping both fields.\n\nSince launching in 2026, Nebius Science has highlighted the work of our researchers, covered major AI conferences and emerging research trends, and developed joint editorial projects with recipients of Nebius research grants.\n\nOur work spans original features, technical explainers, weekly Paper Pi",
+      "domains": [
+        "ia-automatisation"
+      ],
+      "skills": [
+        "IA Générative"
+      ],
+      "educationLevel": "sans-diplome",
+      "educationLabel": "Compétences & Portfolio prioritaires",
+      "certificationsAccepted": true,
+      "aiSummary": "About Nebius : Nebius is leading a new era in cloud infrastructure for the global AI economy.",
+      "defaultScore": 77
+    },
+    {
       "id": "wp-concoursn-466790",
       "title": "Recrutement RMO Sénégal : Assistant(e) de Direction (Dakar – Session 2026)",
       "company": "Recruteur via Concoursn",
@@ -1855,7 +1905,7 @@
       "contractType": "CDI / CDD",
       "source": "Senjob",
       "sourceCategory": "priority-senegal",
-      "publishedAt": "2026-12-04",
+      "publishedAt": "2026-12-05",
       "deadline": null,
       "url": "https://senjob.com/jobseekers/coordinateur-trice--logistique_e_165180.html",
       "applyEmail": null,
@@ -1881,7 +1931,7 @@
       "contractType": "CDI / CDD",
       "source": "Senjob",
       "sourceCategory": "priority-senegal",
-      "publishedAt": "2026-12-04",
+      "publishedAt": "2026-12-05",
       "deadline": null,
       "url": "https://senjob.com/jobseekers/gestionnaire-de-portabilité-–-opérations-télécoms-entreprises_e_164900.html",
       "applyEmail": null,
@@ -1907,7 +1957,7 @@
       "contractType": "CDI / CDD",
       "source": "Senjob",
       "sourceCategory": "priority-senegal",
-      "publishedAt": "2026-12-04",
+      "publishedAt": "2026-12-05",
       "deadline": null,
       "url": "https://senjob.com/jobseekers/informaticien-gestionnaire-de-flotte-et-suivi-gps_e_165072.html",
       "applyEmail": null,
@@ -1933,7 +1983,7 @@
       "contractType": "CDI / CDD",
       "source": "Senjob",
       "sourceCategory": "priority-senegal",
-      "publishedAt": "2026-12-04",
+      "publishedAt": "2026-12-05",
       "deadline": null,
       "url": "https://senjob.com/jobseekers/webmaster_e_164843.html",
       "applyEmail": null,
@@ -1961,7 +2011,7 @@
       "contractType": "CDI / CDD",
       "source": "Senjob",
       "sourceCategory": "priority-senegal",
-      "publishedAt": "2026-12-04",
+      "publishedAt": "2026-12-05",
       "deadline": null,
       "url": "https://senjob.com/jobseekers/chargé·e-de-communication-et-d’appui-aux-programmes_e_165163.html",
       "applyEmail": null,
@@ -1980,6 +2030,32 @@
       "defaultScore": 76
     },
     {
+      "id": "senjob-live-164764",
+      "title": "Assistant(e) administratif(ve)",
+      "company": "",
+      "location": "Dakar, Sénégal",
+      "region": "senegal",
+      "workMode": "onsite",
+      "contractType": "CDI / CDD",
+      "source": "Senjob",
+      "sourceCategory": "priority-senegal",
+      "publishedAt": "2026-12-05",
+      "deadline": null,
+      "url": "https://senjob.com/jobseekers/assistant-e--administratif-ve-_e_164764.html",
+      "applyEmail": null,
+      "applyPhone": null,
+      "description": "Assistant(e) administratif(ve) — Offre publiée sur Senjob (Dakar, Sénégal).",
+      "domains": [
+        "polyvalent-digital"
+      ],
+      "skills": [],
+      "educationLevel": "sans-diplome",
+      "educationLabel": "Compétences & Portfolio prioritaires",
+      "certificationsAccepted": true,
+      "aiSummary": "Assistant(e) administratif(ve) — Offre publiée sur Senjob (Dakar, Sénégal).",
+      "defaultScore": 76
+    },
+    {
       "id": "coinafrique-live-6126263",
       "title": "Assistant (e) commercial",
       "company": "Annonceur CoinAfrique",
@@ -1989,7 +2065,7 @@
       "contractType": "CDI / CDD",
       "source": "CoinAfrique",
       "sourceCategory": "priority-senegal",
-      "publishedAt": "2026-12-04",
+      "publishedAt": "2026-12-05",
       "deadline": null,
       "url": "https://sn.coinafrique.com/annonce/offres-demploi/assistant-e-commercial-6126263",
       "applyEmail": "masdimmo2@gmail.com",
@@ -2015,7 +2091,7 @@
       "contractType": "CDI / CDD",
       "source": "CoinAfrique",
       "sourceCategory": "priority-senegal",
-      "publishedAt": "2026-12-04",
+      "publishedAt": "2026-12-05",
       "deadline": null,
       "url": "https://sn.coinafrique.com/annonce/offres-demploi/offre-demploi-assistante-5866584",
       "applyEmail": null,
@@ -2029,6 +2105,57 @@
       "educationLabel": "Compétences & Portfolio prioritaires",
       "certificationsAccepted": true,
       "aiSummary": "Recrutement : assistante destination : atelier de couture adresse : marché hlm horaire : 09h-19h salaire : à discuter nb: âgée de 30ans et plus urgent :une personne disponible, prête pour commencer",
+      "defaultScore": 76
+    },
+    {
+      "id": "wp-concoursn-466979",
+      "title": "SIF recrute 01 Assistant du directeur DPOI",
+      "company": "SIF",
+      "location": "Dakar, Sénégal",
+      "region": "senegal",
+      "workMode": "onsite",
+      "contractType": "CDI / CDD",
+      "source": "Concoursn",
+      "sourceCategory": "local-senegal",
+      "publishedAt": "2026-12-04",
+      "deadline": null,
+      "url": "https://concoursn.com/sif-recrute-01-assistant-du-directeur-dpoi/",
+      "applyEmail": null,
+      "applyPhone": null,
+      "description": "Créé en 1991, le SIF est une organisation non gouvernementale (ONG) internationale de secours d’urgence et de développement. Le SIF agit dans une stricte neutralité, sans distinction d’origine, de genre ni de religion et se consacre à atténuer les souffrances des populations les plus démunies dans le monde.\n\nMission\n\nSous la responsabilité du Directeur du Département des Programmes et Opérations à l’International (DPOI), l’Assistant(e) du directeur DPOI apporte un soutien administratif et opérationnel en assistant le directeur dans ses fonctions et ses interactions avec les Desks, le Pôle Méthodologie et Qualité (PMQ) et les autres départements support du SIF.\n\nVos principales missions seront les suivantes (liste non exhaustive et évolutive) :\n\n• Organiser les déplacements du Directeur du DPOI (prise de rendez-vous, réservation des billets de train/d’avion, organisation de l’hébergement, etc.) ;\n\n• Concevoir et rédiger pour le Directeur du DPOI des courriers, des rapports, des notes de service, des présentations PowerPoint, etc. ;\n\n• Procéder au classement et à l’archivage (papier et électronique) des documents clés du Directeur ;\n\n• Concevoir et mettre à jour les outils de suivi d’activités du Directeur (tableaux de bord, chronogrammes, etc.) ;\n\n• Suivre les demandes de validation des propositions reçues du terrain ;\n\n• Assurer le suivi du circuit des signatures pour les validations de projet ;\n\n• Relire, harmoniser et mettre en forme les rapports et documents institutionnels récurrents (Rapport CA, Rapport Semestriel DPOI, Rapport Annuel, etc.) ;\n\n• Coordonner l’organisation du Séminaire Annuel des Missions pour les Chefs de Mission et les Administrateurs ;\n\n• Effectuer le suivi budgétaire des différents budgets dont le DPOI est responsable ;\n\n• Mettre à jour les diff",
+      "domains": [
+        "polyvalent-digital"
+      ],
+      "skills": [
+        "Reporting KPI"
+      ],
+      "educationLevel": "sans-diplome",
+      "educationLabel": "Compétences & Portfolio prioritaires",
+      "certificationsAccepted": true,
+      "aiSummary": "Créé en 1991, le SIF est une organisation non gouvernementale (ONG) internationale de secours d’urgence et de développement. Le SIF agit dans une stricte neutralité, sans distinction d’origine, de genre ni de religion et se consacre à atténuer les souffrances des populations les plus démunies dans le monde.",
+      "defaultScore": 76
+    },
+    {
+      "id": "arbeitnow-business-developer-b2b-sales-ops-freelance-berlin-39537",
+      "title": "Business Developer B2B & Sales Ops (Freelance)",
+      "company": "AFFINITY",
+      "location": "Berlin (Remote)",
+      "region": "international",
+      "workMode": "remote",
+      "contractType": "Travailleur indépendant / freelance / freelance / professionnel / expérimenté",
+      "source": "Arbeitnow",
+      "sourceCategory": "remote-international",
+      "publishedAt": "2026-12-04",
+      "url": "https://www.arbeitnow.com/jobs/companies/affinity/business-developer-b2b-sales-ops-freelance-berlin-39537",
+      "description": "Chez Affinity, nous sommes convaincus que le recrutement n'est pas une fonction support mais un moteur de croissance.\n\nNotre travail commence donc par comprendre où l’entreprise veut aller et ce dont ses équipes ont besoin pour y parvenir.\n\nNos consultants RPO travaillent aux côtés des équipes RH et des managers. Ils allient la connaissance des métiers, de la culture et des priorités du client à la force de frappe d’un cabinet spécialisé.\n\nNous voulons faire grandir Affinity en préservant cette relation de proximité. En tant que Business Developer B2B & Sales Ops , tu participeras à cette ambition dès les premiers échanges avec les entreprises. Avec le fondateur, tu construiras une démarche commerciale qui prend le temps de comprendre leurs besoins et s’appuie sur des outils et des méthodes que tu feras évoluer au fil de tes échanges.\n\nOuvrir de nouveaux comptes\n\n• Identifier les entreprises à cibler et les bons interlocuteurs, principalement des responsables Talent Acquisition et des DRH.\n\n• Repérer les signaux qui justifient une prise de contact, comme une hausse des recrutements, l’ouverture d’un site ou la réorganisation d’une équipe.\n\n• Appeler directement les décideurs, traiter leurs objections et compléter les appels par des relances ciblées par e-mail ou sur LinkedIn.\n\n• Qualifier le besoin, le calendrier et les interlocuteurs impliqués, puis transmettre au fondateur le contexte nécessaire pour mener le rendez-vous.\n\nStructurer la prospection\n\n• Mettre en place et ten",
+      "domains": [
+        "dev-apps"
+      ],
+      "skills": [],
+      "educationLevel": "sans-diplome",
+      "educationLabel": "Compétences & Portfolio prioritaires",
+      "certificationsAccepted": true,
+      "aiSummary": "Chez Affinity, nous sommes convaincus que le recrutement n'est pas une fonction support mais un moteur de croissance. Notre travail commence donc par comprendre où l’entreprise veut aller et ce dont ses équipes ont besoin pour y parvenir. Nos consultants RPO travaillent aux côtés des équipes RH et des managers.",
       "defaultScore": 76
     },
     {
@@ -2082,106 +2209,28 @@
       "defaultScore": 76
     },
     {
-      "id": "arbeitnow-full-stack-software-engineer-produktentwicklung-kundenbetreuung-porza-42868",
-      "title": "Full Stack Software Engineer – Produktentwicklung & Kundenbetreuung (m/w/d)",
-      "company": "BlitzSimple SA",
-      "location": "Berlin (Remote)",
-      "region": "international",
-      "workMode": "remote",
-      "contractType": "Freiberufler / selbstständiger / freelance / berufserfahren",
-      "source": "Arbeitnow",
-      "sourceCategory": "remote-international",
-      "publishedAt": "2026-12-03",
-      "url": "https://www.arbeitnow.ch/jobs/companies/blitzsimple-sa/full-stack-software-engineer-produktentwicklung-kundenbetreuung-porza-42868",
-      "description": "100 % · Remote (Europa) · Deutsch C1/C2 · KI-gestützte Softwareentwicklung\n\nEntwickle Software. Verstehe unsere Kunden. Übernimm Verantwortung.\n\nWir sind ein kleines Schweizer Softwareunternehmen, das digitale Lösungen für Zeitungsverlage entwickelt. Unsere Produkte unterstützen Verlage bei der digitalen Veröffentlichung ihrer Inhalte – von Websites und E-Paper über mobile Apps bis hin zu Newslettern, Werbung und weiteren digitalen Angeboten.\n\nWir haben kurze Entscheidungswege, langjährige Kundenbeziehungen und viele Ideen für neue Produkte.\n\nWir suchen jemanden, der nicht einfach nur Aufgaben abarbeitet, sondern Verantwortung für unsere Produkte und die tägliche Zusammenarbeit mit unseren Kunden übernimmt .\n\nDu verstehst die Anliegen unserer Verlage, findest passende Lösungen und setzt diese selbstständig um. Gleichzeitig entwickelst du neue Funktionen, verbesserst bestehende Produkte und gestaltest die Weiterentwicklung unseres Unternehmens aktiv mit.\n\nDabei setzt du moderne KI-Entwicklungswerkzeuge wie Claude Code oder Codex ein. Für uns zählt nicht, wie viel Code du schreibst, sondern wie gut du Probleme verstehst und löst.\n\nDeine Aufgaben\n\nSoftware entwickeln und verbessern\n\n• Du entwickelst unsere Websites, CMS-Funktionen und digitalen Publishing-Produkte weiter.\n\n• Du konzipierst und realisierst neue Funktionen und Produkte, beispielsweise Newsletter-Auswertungen, moderne Website-Designs oder Lösungen für redaktionelle Abläufe.\n\n• Du arbeitest mit PHP, JavaScript, HTML",
+      "id": "jobspy-linkedin-5279207",
+      "title": "Marketing sur les réseaux sociaux",
+      "company": "OUTILS & CO",
+      "location": "Rufisque, Dakar Region, Senegal",
+      "region": "senegal",
+      "workMode": "onsite",
+      "contractType": "CDI / CDD",
+      "source": "Linkedin (JobSpy)",
+      "sourceCategory": "global-board",
+      "publishedAt": "2026-12-05",
+      "url": "https://www.linkedin.com/jobs/view/4496156333",
+      "description": "Offre Marketing sur les réseaux sociaux chez OUTILS & CO trouvée sur Linkedin.",
       "domains": [
-        "dev-apps"
+        "community-social"
       ],
       "skills": [
-        "ChatGPT / LLM",
-        "Développement Web",
-        "JavaScript",
-        "PHP / Laravel"
+        "Social Media"
       ],
       "educationLevel": "sans-diplome",
       "educationLabel": "Compétences & Portfolio prioritaires",
       "certificationsAccepted": true,
-      "aiSummary": "100 % · Remote (Europa) · Deutsch C1/C2 · KI-gestützte Softwareentwicklung Entwickle Software. Wir sind ein kleines Schweizer Softwareunternehmen, das digitale Lösungen für Zeitungsverlage entwickelt.",
-      "defaultScore": 76
-    },
-    {
-      "id": "jobicy-166705",
-      "title": "Frontend Software Engineer",
-      "company": "Amplemarket",
-      "location": "EMEA,  LATAM",
-      "region": "international",
-      "workMode": "remote",
-      "contractType": "Full-Time",
-      "source": "Jobicy",
-      "sourceCategory": "remote-international",
-      "publishedAt": "2026-12-03",
-      "url": "https://jobicy.com/jobs/166705-frontend-software-engineer-2",
-      "description": "What is Amplemarket all about?\n\nAmplemarket's premise is that a lot of the playbooks used by B2B sales teams that worked 5 years ago don't cut it anymore.\n\nIn today's environment, sales teams need to have a tremendous amount of information about their prospects to decide when is the best moment and channel to reach out in the most relevant way. You can't do this with 5 different data/sales enablement point solutions that don't share the same data schema and barely communicate with each other. Amplemarket is the all-in-one compound solution that enables this.\n\nOur AI-powered sales platform helps B2B companies generate more opportunities thanks to our advanced lead generation engine, hyper-personalized sequencing, omnichannel outreach, and AI-powered smart actions. We are backed by Y Combinator, and we are powering the sales teams at some of the fastest-growing companies in the world like Deel, Moveworks, H1 and Vanta.\n\nImportant Notice: Beware of Recruitment Scams\n\nIt has come to our attention that there are fraudulent activities targeting job seekers, where individuals are impersonating Amplemarket by using fake profiles, domains, and emails.\nPlease be informed that Amplemarket always uses our main domain (amplemarket.com) for all hiring and recruitment purposes. Any communication or offer not originating from an amplemarket.com email address should be regarded as suspicious.\n\n• We will never request personal financial information (such as bank account details) during the ini",
-      "domains": [
-        "dev-apps"
-      ],
-      "skills": [],
-      "educationLevel": "sans-diplome",
-      "educationLabel": "Compétences & Portfolio prioritaires",
-      "certificationsAccepted": true,
-      "aiSummary": "What is Amplemarket all about? Amplemarket's premise is that a lot of the playbooks used by B2B sales teams that worked 5 years ago don't cut it anymore.",
-      "defaultScore": 76
-    },
-    {
-      "id": "jobicy-166694",
-      "title": "FP&A Automation Analyst (Remote - Brazil)",
-      "company": "Loadsmart",
-      "location": "Brazil",
-      "region": "international",
-      "workMode": "remote",
-      "contractType": "Contract",
-      "source": "Jobicy",
-      "sourceCategory": "remote-international",
-      "publishedAt": "2026-12-03",
-      "url": "https://jobicy.com/jobs/166694-fp-a-automation-analyst-remote-brazil",
-      "description": "ARE YOU INTERESTED IN JOINING AN INNOVATIVE LOGISTICS TECHNOLOGY COMPANY?\n\nLoadsmart is a growth-stage technology company valued at over $1 billion (a true Tech Unicorn)!\n\nWe are a collection of industry veterans and user-centered engineers using innovative technology to fearlessly reinvent the future of freight by helping shippers, brokers, warehouses and carriers to move more with less.\n\nWith headquarters in Chicago and a globally distributed remote team, Loadsmart continues to attract top talent committed to driving meaningful change. We seek professionals who embody our core values: curiosity, clarity, results, commitment, and teamwork.\n\nLoadsmart's Finance team is looking for a Brazil based analyst who can use AI to automate the repetitive work in FP&A and take ownership of our monthly and quarterly incentive calculations.\n\nThis is a hybrid role: part finance analyst, part automation builder. You will turn manual spreadsheet and reporting workflows into reliable, AI-assisted pipelines, and you will make sure the people who earn variable compensation are paid accurately and on time. We care more about what you can build and how you think, so candidates from FP&A, data analytics, analytics engineering, or AI/automation backgrounds are all welcome to apply.\n\nTEAM: Finance\n\nLOCATION: Remote from anywhere in Brazil\n\nWHAT YOU WILL DO:\n\n• Automate recurring FP&A work by identifying and prioritizing manual workflows (budget roll-ups, variance analysis, forecast refreshes, monthl",
-      "domains": [
-        "ia-automatisation"
-      ],
-      "skills": [
-        "Make",
-        "Data Analytics",
-        "Reporting KPI"
-      ],
-      "educationLevel": "sans-diplome",
-      "educationLabel": "Compétences & Portfolio prioritaires",
-      "certificationsAccepted": true,
-      "aiSummary": "ARE YOU INTERESTED IN JOINING AN INNOVATIVE LOGISTICS TECHNOLOGY COMPANY? Loadsmart is a growth-stage technology company valued at over $1 billion (a true Tech Unicorn)!",
-      "defaultScore": 76
-    },
-    {
-      "id": "arbeitnow-remote-ios-developer-hilversum-257196",
-      "title": "iOS Developer",
-      "company": "Dawn Technology",
-      "location": "Werken op afstand (Remote)",
-      "region": "international",
-      "workMode": "remote",
-      "contractType": "Mid / fulltime permanent",
-      "source": "Arbeitnow",
-      "sourceCategory": "remote-international",
-      "publishedAt": "2026-12-03",
-      "url": "https://www.arbeitnow.nl/jobs/companies/dawn-technology/remote-ios-developer-hilversum-257196",
-      "description": "iOS Developer – Maatwerk Software met Impact\n\nWij weten dat wat op het eerste gezicht eenvoudig lijkt, vaak complexer is dan men denkt. En wij begrijpen dat technologie geen barrière mag zijn, maar juist de verbinding naar een bestendige maatschappij.\n\nBij Dawn Technology bouwen we niet zomaar digitale oplossingen. We ontwikkelen hoogwaardige maatwerk software die het leven van mensen verrijkt. Binnen onze Smart Devices afdeling bouwen we apps die impact maken. Van media apps voor bedrijven als Pathé en RTL met miljoenen gebruikers, tot de app van het KNMI waarmee we belangrijke weerswaarschuwingen zoals code rood meldingen afgeven. We maken geen compromissen op kwaliteit en zoeken altijd naar de best mogelijke oplossing, tot in de kleinste details.\n\nOm onze groeiambities te realiseren zoeken we een ervaren iOS Developer . Iemand die energie krijgt van het bouwen aan apps die miljoenen mensen dagelijks gebruiken. Je denkt verder dan code alleen en werkt graag samen aan betekenisvolle producten.\n\nJouw rol\n\nAls iOS Developer ben je een ervaren software engineer die graag kennis deelt binnen een hecht team. Je zet de gebruikerservaring altijd centraal en bouwt mee aan stabiele, schaalbare mobiele architecturen. De techstack met Swift, SwiftUI, UIKit, MVVM-C en TCA is voor jou bekend terrein.\n\nJe werkt nauw samen met product owners, testers en Android engineers aan complete platformen. Samen vertalen jullie complexe klantvragen naar vloeiende mobiele applicaties. Je krijgt de vri",
-      "domains": [
-        "dev-apps"
-      ],
-      "skills": [
-        "Make"
-      ],
-      "educationLevel": "sans-diplome",
-      "educationLabel": "Compétences & Portfolio prioritaires",
-      "certificationsAccepted": true,
-      "aiSummary": "iOS Developer – Maatwerk Software met Impact Wij weten dat wat op het eerste gezicht eenvoudig lijkt, vaak complexer is dan men denkt. En wij begrijpen dat technologie geen barrière mag zijn, maar juist de verbinding naar een bestendige maatschappij. Bij Dawn Technology bouwen we niet zomaar digitale oplossingen.",
+      "aiSummary": "Offre Marketing sur les réseaux sociaux chez OUTILS & CO trouvée sur Linkedin.",
       "defaultScore": 76
     },
     {
@@ -2211,32 +2260,6 @@
       "defaultScore": 75
     },
     {
-      "id": "jobspy-linkedin-967525",
-      "title": "(Fluent English & French) Video Editor for Social Media Content (Remote)",
-      "company": "SupportYourApp",
-      "location": "Dakar, Dakar Region, Senegal",
-      "region": "senegal",
-      "workMode": "remote",
-      "contractType": "CDI / CDD",
-      "source": "Linkedin (JobSpy)",
-      "sourceCategory": "global-board",
-      "publishedAt": "2026-11-27",
-      "url": "https://www.linkedin.com/jobs/view/4495584727",
-      "description": "Offre (Fluent English & French) Video Editor for Social Media Content (Remote) chez SupportYourApp trouvée sur Linkedin.",
-      "domains": [
-        "community-social"
-      ],
-      "skills": [
-        "Social Media",
-        "Montage Vidéo"
-      ],
-      "educationLevel": "sans-diplome",
-      "educationLabel": "Compétences & Portfolio prioritaires",
-      "certificationsAccepted": true,
-      "aiSummary": "Offre (Fluent English & French) Video Editor for Social Media Content (Remote) chez SupportYourApp trouvée sur Linkedin.",
-      "defaultScore": 75
-    },
-    {
       "id": "senjob-live-165119",
       "title": "Responsable informatique & intégration ERP",
       "company": "Recruteur via Senjob",
@@ -2263,6 +2286,109 @@
       "educationLabel": "Compétences & Portfolio prioritaires",
       "certificationsAccepted": true,
       "aiSummary": "VDN Tech Group recrute son Responsable informatique & intégration ERP. Votre terrain : l’ensemble du groupe.",
+      "defaultScore": 74
+    },
+    {
+      "id": "arbeitnow-full-stack-software-engineer-produktentwicklung-kundenbetreuung-porza-42868",
+      "title": "Full Stack Software Engineer – Produktentwicklung & Kundenbetreuung (m/w/d)",
+      "company": "BlitzSimple SA",
+      "location": "Berlin (Remote)",
+      "region": "international",
+      "workMode": "remote",
+      "contractType": "Freiberufler / selbstständiger / freelance / berufserfahren",
+      "source": "Arbeitnow",
+      "sourceCategory": "remote-international",
+      "publishedAt": "2026-12-03",
+      "url": "https://www.arbeitnow.ch/jobs/companies/blitzsimple-sa/full-stack-software-engineer-produktentwicklung-kundenbetreuung-porza-42868",
+      "description": "100 % · Remote (Europa) · Deutsch C1/C2 · KI-gestützte Softwareentwicklung\n\nEntwickle Software. Verstehe unsere Kunden. Übernimm Verantwortung.\n\nWir sind ein kleines Schweizer Softwareunternehmen, das digitale Lösungen für Zeitungsverlage entwickelt. Unsere Produkte unterstützen Verlage bei der digitalen Veröffentlichung ihrer Inhalte – von Websites und E-Paper über mobile Apps bis hin zu Newslettern, Werbung und weiteren digitalen Angeboten.\n\nWir haben kurze Entscheidungswege, langjährige Kundenbeziehungen und viele Ideen für neue Produkte.\n\nWir suchen jemanden, der nicht einfach nur Aufgaben abarbeitet, sondern Verantwortung für unsere Produkte und die tägliche Zusammenarbeit mit unseren Kunden übernimmt .\n\nDu verstehst die Anliegen unserer Verlage, findest passende Lösungen und setzt diese selbstständig um. Gleichzeitig entwickelst du neue Funktionen, verbesserst bestehende Produkte und gestaltest die Weiterentwicklung unseres Unternehmens aktiv mit.\n\nDabei setzt du moderne KI-Entwicklungswerkzeuge wie Claude Code oder Codex ein. Für uns zählt nicht, wie viel Code du schreibst, sondern wie gut du Probleme verstehst und löst.\n\nDeine Aufgaben\n\nSoftware entwickeln und verbessern\n\n• Du entwickelst unsere Websites, CMS-Funktionen und digitalen Publishing-Produkte weiter.\n\n• Du konzipierst und realisierst neue Funktionen und Produkte, beispielsweise Newsletter-Auswertungen, moderne Website-Designs oder Lösungen für redaktionelle Abläufe.\n\n• Du arbeitest mit PHP, JavaScript, HTML",
+      "domains": [
+        "dev-apps"
+      ],
+      "skills": [
+        "ChatGPT / LLM",
+        "Développement Web",
+        "JavaScript",
+        "PHP / Laravel"
+      ],
+      "educationLevel": "sans-diplome",
+      "educationLabel": "Compétences & Portfolio prioritaires",
+      "certificationsAccepted": true,
+      "aiSummary": "100 % · Remote (Europa) · Deutsch C1/C2 · KI-gestützte Softwareentwicklung Entwickle Software. Wir sind ein kleines Schweizer Softwareunternehmen, das digitale Lösungen für Zeitungsverlage entwickelt.",
+      "defaultScore": 74
+    },
+    {
+      "id": "jobicy-166705",
+      "title": "Frontend Software Engineer",
+      "company": "Amplemarket",
+      "location": "EMEA,  LATAM",
+      "region": "international",
+      "workMode": "remote",
+      "contractType": "Full-Time",
+      "source": "Jobicy",
+      "sourceCategory": "remote-international",
+      "publishedAt": "2026-12-03",
+      "url": "https://jobicy.com/jobs/166705-frontend-software-engineer-2",
+      "description": "What is Amplemarket all about?\n\nAmplemarket's premise is that a lot of the playbooks used by B2B sales teams that worked 5 years ago don't cut it anymore.\n\nIn today's environment, sales teams need to have a tremendous amount of information about their prospects to decide when is the best moment and channel to reach out in the most relevant way. You can't do this with 5 different data/sales enablement point solutions that don't share the same data schema and barely communicate with each other. Amplemarket is the all-in-one compound solution that enables this.\n\nOur AI-powered sales platform helps B2B companies generate more opportunities thanks to our advanced lead generation engine, hyper-personalized sequencing, omnichannel outreach, and AI-powered smart actions. We are backed by Y Combinator, and we are powering the sales teams at some of the fastest-growing companies in the world like Deel, Moveworks, H1 and Vanta.\n\nImportant Notice: Beware of Recruitment Scams\n\nIt has come to our attention that there are fraudulent activities targeting job seekers, where individuals are impersonating Amplemarket by using fake profiles, domains, and emails.\nPlease be informed that Amplemarket always uses our main domain (amplemarket.com) for all hiring and recruitment purposes. Any communication or offer not originating from an amplemarket.com email address should be regarded as suspicious.\n\n• We will never request personal financial information (such as bank account details) during the ini",
+      "domains": [
+        "dev-apps"
+      ],
+      "skills": [],
+      "educationLevel": "sans-diplome",
+      "educationLabel": "Compétences & Portfolio prioritaires",
+      "certificationsAccepted": true,
+      "aiSummary": "What is Amplemarket all about? Amplemarket's premise is that a lot of the playbooks used by B2B sales teams that worked 5 years ago don't cut it anymore.",
+      "defaultScore": 74
+    },
+    {
+      "id": "jobicy-166694",
+      "title": "FP&A Automation Analyst (Remote - Brazil)",
+      "company": "Loadsmart",
+      "location": "Brazil",
+      "region": "international",
+      "workMode": "remote",
+      "contractType": "Contract",
+      "source": "Jobicy",
+      "sourceCategory": "remote-international",
+      "publishedAt": "2026-12-03",
+      "url": "https://jobicy.com/jobs/166694-fp-a-automation-analyst-remote-brazil",
+      "description": "ARE YOU INTERESTED IN JOINING AN INNOVATIVE LOGISTICS TECHNOLOGY COMPANY?\n\nLoadsmart is a growth-stage technology company valued at over $1 billion (a true Tech Unicorn)!\n\nWe are a collection of industry veterans and user-centered engineers using innovative technology to fearlessly reinvent the future of freight by helping shippers, brokers, warehouses and carriers to move more with less.\n\nWith headquarters in Chicago and a globally distributed remote team, Loadsmart continues to attract top talent committed to driving meaningful change. We seek professionals who embody our core values: curiosity, clarity, results, commitment, and teamwork.\n\nLoadsmart's Finance team is looking for a Brazil based analyst who can use AI to automate the repetitive work in FP&A and take ownership of our monthly and quarterly incentive calculations.\n\nThis is a hybrid role: part finance analyst, part automation builder. You will turn manual spreadsheet and reporting workflows into reliable, AI-assisted pipelines, and you will make sure the people who earn variable compensation are paid accurately and on time. We care more about what you can build and how you think, so candidates from FP&A, data analytics, analytics engineering, or AI/automation backgrounds are all welcome to apply.\n\nTEAM: Finance\n\nLOCATION: Remote from anywhere in Brazil\n\nWHAT YOU WILL DO:\n\n• Automate recurring FP&A work by identifying and prioritizing manual workflows (budget roll-ups, variance analysis, forecast refreshes, monthl",
+      "domains": [
+        "ia-automatisation"
+      ],
+      "skills": [
+        "Make",
+        "Data Analytics",
+        "Reporting KPI"
+      ],
+      "educationLevel": "sans-diplome",
+      "educationLabel": "Compétences & Portfolio prioritaires",
+      "certificationsAccepted": true,
+      "aiSummary": "ARE YOU INTERESTED IN JOINING AN INNOVATIVE LOGISTICS TECHNOLOGY COMPANY? Loadsmart is a growth-stage technology company valued at over $1 billion (a true Tech Unicorn)!",
+      "defaultScore": 74
+    },
+    {
+      "id": "arbeitnow-remote-ios-developer-hilversum-257196",
+      "title": "iOS Developer",
+      "company": "Dawn Technology",
+      "location": "Werken op afstand (Remote)",
+      "region": "international",
+      "workMode": "remote",
+      "contractType": "Mid / fulltime permanent",
+      "source": "Arbeitnow",
+      "sourceCategory": "remote-international",
+      "publishedAt": "2026-12-03",
+      "url": "https://www.arbeitnow.nl/jobs/companies/dawn-technology/remote-ios-developer-hilversum-257196",
+      "description": "iOS Developer – Maatwerk Software met Impact\n\nWij weten dat wat op het eerste gezicht eenvoudig lijkt, vaak complexer is dan men denkt. En wij begrijpen dat technologie geen barrière mag zijn, maar juist de verbinding naar een bestendige maatschappij.\n\nBij Dawn Technology bouwen we niet zomaar digitale oplossingen. We ontwikkelen hoogwaardige maatwerk software die het leven van mensen verrijkt. Binnen onze Smart Devices afdeling bouwen we apps die impact maken. Van media apps voor bedrijven als Pathé en RTL met miljoenen gebruikers, tot de app van het KNMI waarmee we belangrijke weerswaarschuwingen zoals code rood meldingen afgeven. We maken geen compromissen op kwaliteit en zoeken altijd naar de best mogelijke oplossing, tot in de kleinste details.\n\nOm onze groeiambities te realiseren zoeken we een ervaren iOS Developer . Iemand die energie krijgt van het bouwen aan apps die miljoenen mensen dagelijks gebruiken. Je denkt verder dan code alleen en werkt graag samen aan betekenisvolle producten.\n\nJouw rol\n\nAls iOS Developer ben je een ervaren software engineer die graag kennis deelt binnen een hecht team. Je zet de gebruikerservaring altijd centraal en bouwt mee aan stabiele, schaalbare mobiele architecturen. De techstack met Swift, SwiftUI, UIKit, MVVM-C en TCA is voor jou bekend terrein.\n\nJe werkt nauw samen met product owners, testers en Android engineers aan complete platformen. Samen vertalen jullie complexe klantvragen naar vloeiende mobiele applicaties. Je krijgt de vri",
+      "domains": [
+        "dev-apps"
+      ],
+      "skills": [
+        "Make"
+      ],
+      "educationLevel": "sans-diplome",
+      "educationLabel": "Compétences & Portfolio prioritaires",
+      "certificationsAccepted": true,
+      "aiSummary": "iOS Developer – Maatwerk Software met Impact Wij weten dat wat op het eerste gezicht eenvoudig lijkt, vaak complexer is dan men denkt. En wij begrijpen dat technologie geen barrière mag zijn, maar juist de verbinding naar een bestendige maatschappij. Bij Dawn Technology bouwen we niet zomaar digitale oplossingen.",
       "defaultScore": 74
     },
     {
@@ -2341,6 +2467,32 @@
       "certificationsAccepted": true,
       "aiSummary": "About Us Fieldguide is establishing a new state of trust for global commerce and capital markets through automating and streamlining the work of assurance and audit practitioners specifically within cybersecurity, privacy, and financial audit.",
       "defaultScore": 74
+    },
+    {
+      "id": "jobspy-linkedin-967525",
+      "title": "(Fluent English & French) Video Editor for Social Media Content (Remote)",
+      "company": "SupportYourApp",
+      "location": "Dakar, Dakar Region, Senegal",
+      "region": "senegal",
+      "workMode": "remote",
+      "contractType": "CDI / CDD",
+      "source": "Linkedin (JobSpy)",
+      "sourceCategory": "global-board",
+      "publishedAt": "2026-11-27",
+      "url": "https://www.linkedin.com/jobs/view/4495584727",
+      "description": "Offre (Fluent English & French) Video Editor for Social Media Content (Remote) chez SupportYourApp trouvée sur Linkedin.",
+      "domains": [
+        "community-social"
+      ],
+      "skills": [
+        "Social Media",
+        "Montage Vidéo"
+      ],
+      "educationLevel": "sans-diplome",
+      "educationLabel": "Compétences & Portfolio prioritaires",
+      "certificationsAccepted": true,
+      "aiSummary": "Offre (Fluent English & French) Video Editor for Social Media Content (Remote) chez SupportYourApp trouvée sur Linkedin.",
+      "defaultScore": 71
     },
     {
       "id": "expatdakar-live-6823174",
@@ -2479,6 +2631,60 @@
       "certificationsAccepted": false,
       "aiSummary": "Implantée à Dakar, ALTEN Sénégal est la filiale du groupe ALTEN, leader mondial de l'ingénierie et du conseil en technologies.",
       "defaultScore": 61
+    },
+    {
+      "id": "wp-concoursn-466995",
+      "title": "Le SIF recrute 01 Coordinateur logistique volant H/F",
+      "company": "SIF",
+      "location": "Dakar, Sénégal",
+      "region": "senegal",
+      "workMode": "onsite",
+      "contractType": "CDI / CDD",
+      "source": "Concoursn",
+      "sourceCategory": "local-senegal",
+      "publishedAt": "2026-12-04",
+      "deadline": null,
+      "url": "https://concoursn.com/le-sif-recrute-01-coordinateur-logistique-volant-h-f-2/",
+      "applyEmail": null,
+      "applyPhone": null,
+      "description": "Créé en 1991, le SIF est une organisation non gouvernementale (ONG) internationale de secours d’urgence et de développement. Le SIF agit dans une stricte neutralité, sans distinction d’origine, de genre ni de religion et se consacre à atténuer les souffrances des populations les plus démunies dans le monde.\n\nMission\n\nDans le cadre de votre rôle de soutien aux missions et en tant que Coordinateur Logistique Volant H/F, vous effectuez des missions d’intérim, de soutien ou de recadrage, visant à améliorer la qualité du travail logistique des équipes de terrain, dans les domaines de la gestion de la logistique, gestion des achats, etc.\n\nVos principales missions seront les suivantes (liste non exhaustive et évolutive) :\n\n• Assurer l’intérim d’un poste de logisticien / coordinateur logistique d’une mission en cas de vacance de ces postes ;\n\n• Coordonner, planifier et garantir le suivi des activités logistiques de la mission ;\n\n• Mettre à jour régulièrement, intégrer et surveiller la mise en œuvre du plan de sécurité de la mission ;\n\n• En coordination avec les desks, veiller à ce que toutes les activités d’achat et de logistique respectent les procédures logistiques pertinentes ;\n\n• Contribuer à l’élaboration de la stratégie opérationnelle de la mission d’un point de vue logistique ;\n\n• Superviser l’équipe logistique le cas échéant.\n\nExpériences / Formation\n\n• Diplôme requis : Bac+5 en logistique ou diplôme de Responsable Logistique de l’action humanitaire type Bioforce.\n\n• Un minimum de 3 ans d’expérience en tant que logisticien(e) sur le terrain dans le secteur humanitaire.\n\n• Maîtrise des outils de gestion de cycle de projet.\n\n• Capacité à travailler aussi bien dans l’urgence que sur des dossiers de fonds.\n\n• Rigueur, sang-froid, professionnalisme et réactivité surtout en c",
+      "domains": [
+        "polyvalent-digital"
+      ],
+      "skills": [
+        "React"
+      ],
+      "educationLevel": "master",
+      "educationLabel": "Master / Bac+5",
+      "certificationsAccepted": false,
+      "aiSummary": "Créé en 1991, le SIF est une organisation non gouvernementale (ONG) internationale de secours d’urgence et de développement. Le SIF agit dans une stricte neutralité, sans distinction d’origine, de genre ni de religion et se consacre à atténuer les souffrances des populations les plus démunies dans le monde.",
+      "defaultScore": 57
+    },
+    {
+      "id": "wp-concoursn-466985",
+      "title": "ONG Le SIF recrute 01 Coordinateur administratif volant h/F",
+      "company": "SIF",
+      "location": "Dakar, Sénégal",
+      "region": "senegal",
+      "workMode": "onsite",
+      "contractType": "CDI / CDD",
+      "source": "Concoursn",
+      "sourceCategory": "local-senegal",
+      "publishedAt": "2026-12-04",
+      "deadline": null,
+      "url": "https://concoursn.com/ong-le-sif-recrute-01-coordinateur-administratif-volant-h-f/",
+      "applyEmail": null,
+      "applyPhone": null,
+      "description": "Créé en 1991, le SIF est une organisation non gouvernementale (ONG) internationale de secours d’urgence et de développement. Le SIF agit dans une stricte neutralité, sans distinction d’origine, de genre ni de religion et se consacre à atténuer les souffrances des populations les plus démunies dans le monde.\n\nMission\n\nRattaché(e) au Directeur des Programmes et Opérations Internationales et dans le cadre de votre rôle de soutien aux missions, vous effectuez des missions d’intérim, de soutien ou de recadrage, visant à améliorer la qualité du travail administratif des équipes de terrain, dans les domaines de la comptabilité, de la gestion financière et budgétaire, des ressources humaines et de l’organisation administrative.\n\nVos principales missions seront les suivantes (liste non exhaustive et évolutive):\n\n• Assurer l’intérim d’un poste d’administrateur / coordinateur administratif d’un programme en cas de vacance de ces postes sur une mission ;\n\n• Gérer le recrutement, la formation et l’accompagnement de membres de l’équipe administrative d’une mission ;\n\n• Venir en appui à une équipe administrative en difficulté ;\n\n• Participer à l’ouverture ou à la fermeture d’une mission ;\n\n• Évaluer la qualité des « services administratifs » d’une mission ;\n\n• Venir en appui aux services Contrôle de Gestion, Comptabilité Missions et RH Missions du siège.\n\nExpériences / Formation\n\n• Diplôme requis : Bac+5 type école de commerce/ Gestion et administration des entreprises.\n\n• Expérience de minimum 3 ans requise sur un poste d’administrateur terrain et/ou expérience en contrôle de gestion mission eu siège d’une ONG.\n\n• Compétences managériales et rédactionnelles, très bonnes capacités d’analyse de contexte (gestion de la sécurité, contexte humanitaire…).\n\n• Maîtrise des outils de gestion ",
+      "domains": [
+        "polyvalent-digital"
+      ],
+      "skills": [],
+      "educationLevel": "master",
+      "educationLabel": "Master / Bac+5",
+      "certificationsAccepted": false,
+      "aiSummary": "Créé en 1991, le SIF est une organisation non gouvernementale (ONG) internationale de secours d’urgence et de développement. Le SIF agit dans une stricte neutralité, sans distinction d’origine, de genre ni de religion et se consacre à atténuer les souffrances des populations les plus démunies dans le monde.",
+      "defaultScore": 57
     },
     {
       "id": "remotive-2069746",
