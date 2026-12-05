@@ -1,9 +1,9 @@
 {
   "meta": {
     "platform": "Door Waar",
-    "updatedAt": "2026-12-05T05:01:26.967Z",
-    "totalJobs": 98,
-    "liveFetchedCount": 53,
+    "updatedAt": "2026-12-05T14:52:19.620Z",
+    "totalJobs": 103,
+    "liveFetchedCount": 48,
     "allDirectLinks": true,
     "prioritySites": [
       "https://senjob.com/",
@@ -37,15 +37,15 @@
         "name": "Arbeitnow",
         "tier": 2,
         "status": "ok",
-        "count": 21,
-        "liveCount": 3
+        "count": 22,
+        "liveCount": 1
       },
       {
         "name": "Jobicy",
         "tier": 2,
         "status": "ok",
-        "count": 15,
-        "liveCount": 7
+        "count": 19,
+        "liveCount": 4
       },
       {
         "name": "Concoursn",
@@ -237,6 +237,32 @@
       "educationLabel": "Compétences & Portfolio prioritaires",
       "certificationsAccepted": true,
       "aiSummary": "Technicien(ne) IT Polyvalent(e) – Cloud, Support & Solutions IA — Offre publiée sur Senjob (Dakar, Sénégal).",
+      "defaultScore": 91
+    },
+    {
+      "id": "jobicy-167549",
+      "title": "Full Stack AI Engineer",
+      "company": "Enumerate",
+      "location": "LATAM",
+      "region": "international",
+      "workMode": "remote",
+      "contractType": "Contract",
+      "source": "Jobicy",
+      "sourceCategory": "remote-international",
+      "publishedAt": "2026-12-05",
+      "url": "https://jobicy.com/jobs/167549-full-stack-ai-engineer-2",
+      "description": "Enumerate is hiring a Full Stack AI Engineer to join our AI Pod. This is a highly hands-on engineering role focused on building and delivering AI-powered product capabilities. We are looking for a strong full-stack developer who has practical experience building applications using Large Language Models (LLMs), understands the modern AI application stack, and brings strong data engineering instincts. The ideal candidate can work across frontend interfaces, backend services, LLM integrations, and enterprise data platforms to turn AI capabilities into reliable, scalable product features.\n\nThis is a remote contractor opportunity for candidates located in LATAM who are comfortable working in an English-speaking professional environment.\n\nKey Responsibilities\n\nEnd-to-End Feature Development\n\n• Design and implement user-facing features across frontend and backend systems\n\n• Build and evolve APIs and services that integrate data pipelines and product workflows\n\n• Translate product requirements and UX designs into high-quality, maintainable code\n\n• Rapidly prototype and iterate based on user feedback and experimentation results\n\nAI Application Development\n\n• Design, build, and deploy AI-powered product features using LLMs and modern AI development frameworks.\n\n• Implement LLM application patterns including prompt engineering, retrieval-augmented generation (RAG), embeddings, vector search, and tool/function calling.\n\n• Build backend services that integrate LLMs with application workfl",
+      "domains": [
+        "ia-automatisation",
+        "dev-apps"
+      ],
+      "skills": [
+        "ChatGPT / LLM"
+      ],
+      "educationLevel": "sans-diplome",
+      "educationLabel": "Compétences & Portfolio prioritaires",
+      "certificationsAccepted": true,
+      "aiSummary": "Enumerate is hiring a Full Stack AI Engineer to join our AI Pod. This is a highly hands-on engineering role focused on building and delivering AI-powered product capabilities.",
       "defaultScore": 91
     },
     {
@@ -894,6 +920,33 @@
       "defaultScore": 83
     },
     {
+      "id": "jobicy-167553",
+      "title": "AI DevOps Engineer",
+      "company": "Lingaro",
+      "location": "Poland",
+      "region": "international",
+      "workMode": "remote",
+      "contractType": "Full-Time",
+      "source": "Jobicy",
+      "sourceCategory": "remote-international",
+      "publishedAt": "2026-12-05",
+      "url": "https://jobicy.com/jobs/167553-ai-devops-engineer",
+      "description": "Seeking a Lead AI DevOps Engineer to oversee design and delivery of advanced AI/ML/GenAI solutions. The role combines cloud engineering and automation with hands-on leadership in deploying and integrating LLM/SLM models into enterprise applications, ensuring security, scalability, and operational excellence.\n\nTasks:\n\nThe person will act as a senior member of the Data Science & AI Competency Center, AI Engineering team, guiding delivery and coordinating workstreams.\n\n• Leading architecture and deployment of AI/ML/GenAI solutions (LLM/SLM at scale).\n\n• Driving automation of infrastructure, model lifecycle and inference pipelines.\n\n• Overseeing CI/CD processes for AI/ML/GenAI workloads.\n\n• Designing secure, scalable cloud infrastructures (Azure-focused).\n\n• Acting as technical advisor for stakeholders and client-facing solution design.\n\n• Mentoring engineers, promoting best practices, and fostering innovation in GenAI adoption.\n\n• Coordinating cross-functional teams to align AI engineering with business outcomes.\n\n• Ensuring cost optimization, monitoring and compliance across environments.\n\nWhat We're Looking For:\n\n•\n5+ years in DevOps/Cloud Engineering with AI/ML/GenAI project experience.\n\n•\nProven experience deploying LLMs/SLMs (model serving, inference optimization, RAG, GenAI apps).\n\n•\nExpert proficiency in Linux and macOS administration; Windows a plus.\n\n•\nAdvanced Python and scripting (Bash/PowerShell) for automation and integration.\n\n•\nDeep knowledge of IaC (Terraform, An",
+      "domains": [
+        "ia-automatisation"
+      ],
+      "skills": [
+        "ChatGPT / LLM",
+        "Python",
+        "Excel avancé"
+      ],
+      "educationLevel": "sans-diplome",
+      "educationLabel": "Compétences & Portfolio prioritaires",
+      "certificationsAccepted": true,
+      "aiSummary": "Seeking a Lead AI DevOps Engineer to oversee design and delivery of advanced AI/ML/GenAI solutions. The role combines cloud engineering and automation with hands-on leadership in deploying and integrating LLM/SLM models into enterprise applications, ensuring security, scalability, and operational excellence.",
+      "defaultScore": 82
+    },
+    {
       "id": "arbeitnow-freelancer-organic-social-media-content-creative-stuttgart-25876",
       "title": "Freelancer (m/w/d) Organic Social Media Content & Creative",
       "company": "hurra.com",
@@ -1158,6 +1211,81 @@
       "educationLabel": "Licence / Bac+3",
       "certificationsAccepted": true,
       "aiSummary": "Recrutement CLEANIC Sénégal : Assistant(e) Chimiste (Dakar – Session 2026) La société CLEANIC Sénégal , dans le cadre du lancement et du renforcement des activités de son laboratoire de formulation et de production, recrute un(e) Assistant(e) Chimiste (H/F) à Dakar.",
+      "defaultScore": 80
+    },
+    {
+      "id": "jobicy-167556",
+      "title": "Azure Data Engineer",
+      "company": "Lingaro",
+      "location": "Mexico",
+      "region": "international",
+      "workMode": "remote",
+      "contractType": "Full-Time",
+      "source": "Jobicy",
+      "sourceCategory": "remote-international",
+      "publishedAt": "2026-12-05",
+      "url": "https://jobicy.com/jobs/167556-azure-data-engineer",
+      "description": "• Building data pipelines to ingest data from various sources such as databases, APIs, or streaming platforms. Integrating and transforming data to ensure its compatibility with the target data model or format\n\n• Designing and optimizing data storage architectures, including data lakes, data warehouses, or distributed file systems. Implementing techniques like partitioning, compression, or indexing to optimize data storage and retrieval. Identifying and resolving bottlenecks, tuning queries, and implementing caching strategies to enhance data retrieval speed and overall system efficiency.\n\n• Designing and implementing data models that support efficient data storage, retrieval, and analysis. Collaborating with data scientists and analysts to understand their requirements and provide them with well-structured and optimized data for analysis and modeling purposes.\n\n• Collaborating with cross-functional teams including data scientists, analysts, and business stakeholders to understand their requirements and provide technical solutions. Communicating complex technical concepts to non-technical stakeholders in a clear and concise manner.\n\n• Independence and responsibility for delivering a solution\n\n• Ability to work under Agile and Scrum development methodologies\n\n• Train and mentor junior data engineers, providing guidance and knowledge transfer\n\n• Designing and implementing data processing systems on Azure platform. This involves writing efficient and scalable code to process, tr",
+      "domains": [
+        "data-bi"
+      ],
+      "skills": [],
+      "educationLevel": "sans-diplome",
+      "educationLabel": "Compétences & Portfolio prioritaires",
+      "certificationsAccepted": true,
+      "aiSummary": "Building data pipelines to ingest data from various sources such as databases, APIs, or streaming platforms.",
+      "defaultScore": 80
+    },
+    {
+      "id": "jobicy-167554",
+      "title": "AI/ML Engineer - freelancer",
+      "company": "Lingaro",
+      "location": "Poland",
+      "region": "international",
+      "workMode": "remote",
+      "contractType": "Contract",
+      "source": "Jobicy",
+      "sourceCategory": "remote-international",
+      "publishedAt": "2026-12-05",
+      "url": "https://jobicy.com/jobs/167554-ai-ml-engineer-freelancer",
+      "description": "Tasks:\n\n• Build and continuously evolve shared AI capabilities, reusable services, and engineering accelerators that can be adopted across multiple construction software products.\n\n• Design and implement production-grade AI systems including LLM-based experiences, retrieval pipelines, tool use, orchestration layers, and agentic workflows.\n\n• Create human- and machine-executable technical artifacts such as specs, evals, interface definitions, and workflow contracts that improve clarity, speed, and quality of delivery.\n\n• Define and apply evaluation-driven development loops for AI systems, covering quality, reliability, latency, cost, grounding, and other relevant performance dimensions.\n\n• Partner with product teams to identify high-value cross-product opportunities, support integration of shared capabilities, and recommend patterns without owning product-specific architecture decisions.\n\n• Contribute to AI-native engineering practices inside the team through Spec-Driven Development, AI-assisted development workflows, automated testing, and intelligent engineering agents.\n\n• Apply practical standards and guardrails for AI reliability, observability, governance, security, and responsible production use of AI solutions delivered by the central team.\n\n• Prototype and validate new technical approaches quickly, turning emerging AI capabilities into scalable building blocks with clear business relevance.\n\n• Support and guide other engineers through technical collaboration, peer revi",
+      "domains": [
+        "ia-automatisation"
+      ],
+      "skills": [
+        "ChatGPT / LLM"
+      ],
+      "educationLevel": "sans-diplome",
+      "educationLabel": "Compétences & Portfolio prioritaires",
+      "certificationsAccepted": true,
+      "aiSummary": "Tasks: Build and continuously evolve shared AI capabilities, reusable services, and engineering accelerators that can be adopted across multiple construction software products.",
+      "defaultScore": 80
+    },
+    {
+      "id": "arbeitnow-senior-marketing-manager-seo-geo-social-for-a-dtc-brand-us-based-remote-netherlands-220470",
+      "title": "Senior Marketing Manager (SEO, GEO & Social) for a DTC brand (US-Based/Remote)",
+      "company": "Pairedrecruiting",
+      "location": "Netherlands (Remote)",
+      "region": "international",
+      "workMode": "remote",
+      "contractType": "Full time",
+      "source": "Arbeitnow",
+      "sourceCategory": "remote-international",
+      "publishedAt": "2026-12-05",
+      "url": "https://www.arbeitnow.nl/jobs/companies/pairedrecruiting/senior-marketing-manager-seo-geo-social-for-a-dtc-brand-us-based-remote-netherlands-220470",
+      "description": "We are a high-growth e-commerce company, with deep experience building and scaling successful DTC brands. Our team operates in a high-performance environment, with approximately $1M per month in ad spend . We’re looking for an exceptional marketing operator who wants to work closely with experienced e-commerce entrepreneurs and have a meaningful impact on the growth of the business.\n\nThis is not a role for someone looking to simply manage a marketing calendar. We’re looking for a hands-on workhorse who is highly ambitious, moves quickly, takes ownership, and knows how to execute.\n\nAbout the Role\n\nWe’re looking for a Marketing Manager – SEO, GEO & Social to own and coordinate key areas of our organic marketing and content strategy.\n\nYou’ll work closely with the leadership team and manage/coordinate the SEO team, GEO initiatives, copywriting, social media, and testing initiatives. You’ll also work directly with the team to identify opportunities, launch experiments, and improve marketing performance.\n\nThe ideal candidate has a strong DTC/e-commerce background , understands performance marketing, and has experience working with brands at meaningful scale.\n\nKey Responsibilities\n\nSEO & GEO\n\n• Manage and coordinate the SEO team and ensure SEO initiatives are executed effectively.\n\n• Own SEO priorities, strategy, content opportunities, and performance tracking.\n\n• Work closely with the team on GEO (Generative Engine Optimization) and increasing brand visibility across AI-powered sea",
+      "domains": [
+        "wordpress-web"
+      ],
+      "skills": [
+        "SEO",
+        "Social Media",
+        "E-commerce"
+      ],
+      "educationLevel": "sans-diplome",
+      "educationLabel": "Compétences & Portfolio prioritaires",
+      "certificationsAccepted": true,
+      "aiSummary": "We are a high-growth e-commerce company, with deep experience building and scaling successful DTC brands. Our team operates in a high-performance environment, with approximately $1M per month in ad spend .",
       "defaultScore": 80
     },
     {
