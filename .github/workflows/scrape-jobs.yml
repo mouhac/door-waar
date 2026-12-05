@@ -41,16 +41,31 @@ jobs:
           HF_TOKEN: ${{ secrets.HF_TOKEN }}
         run: python scraper/jobspy_hf_enricher.py
 
-      - name: Recalculer les scores et vérifier les tests qualité
+      - name: Nettoyer, dédoublonner et re-scorer sans double scraping
+        run: node scraper/fetch-jobs.mjs --reprocess-only
+
+      - name: Générer les pages statiques, sitemap et flux RSS
         run: |
-          node scraper/fetch-jobs.mjs
-          node --test tests/scoring.test.mjs
+          if [ -f scraper/generate-static-pages.mjs ]; then
+            node scraper/generate-static-pages.mjs
+          else
+            echo "scraper/generate-static-pages.mjs absent — étape ignorée."
+          fi
+
+      - name: Vérifier les tests qualité
+        run: node --test tests/scoring.test.mjs
 
       - name: Publier les nouvelles offres sur GitHub Pages
         run: |
           git config user.name "Door Waar Bot"
           git config user.email "bot@door-waar.local"
-          git add data/jobs.json data/stats.json
+          PATHS_TO_ADD="data/jobs.json data/stats.json"
+          for p in offres sitemap.xml feed.xml; do
+            if [ -e "$p" ]; then
+              PATHS_TO_ADD="$PATHS_TO_ADD $p"
+            fi
+          done
+          git add -A -- $PATHS_TO_ADD
           if git diff --cached --quiet; then
             echo "Aucune nouvelle offre à publier."
           else

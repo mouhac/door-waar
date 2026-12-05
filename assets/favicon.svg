@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64">
+  <defs>
+    <linearGradient id="dw-fav-grad" x1="10" y1="42" x2="56" y2="8" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#00E676" />
+      <stop offset="32%" stop-color="#00C49A" />
+      <stop offset="68%" stop-color="#005FD1" />
+      <stop offset="100%" stop-color="#00249C" />
+    </linearGradient>
+    <linearGradient id="dw-fav-head" x1="25" y1="10" x2="39" y2="10" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#00D98B" />
+      <stop offset="55%" stop-color="#007ACC" />
+      <stop offset="100%" stop-color="#0035AD" />
+    </linearGradient>
+  </defs>
+
+  <!-- Crisp rounded white squircle for legibility on both light and dark browser tabs -->
+  <rect x="2" y="2" width="60" height="60" rx="15" fill="#FFFFFF" stroke="#E0E6F7" stroke-width="2" />
+
+  <g transform="translate(5.76 5.12) scale(0.82)">
+    <path
+      fill="url(#dw-fav-grad)"
+      d="M19.8 25.8
+         C15.0 29.2 12.6 34.0 12.6 39.2
+         C12.6 47.8 22.4 55.2 32.0 61.6
+         C41.6 55.2 51.4 47.8 51.4 39.2
+         C51.4 34.0 49.0 29.2 44.2 25.8
+         L40.6 31.0
+         C43.2 33.1 44.6 35.9 44.6 39.0
+         C44.6 45.2 39.0 50.0 32.0 50.0
+         C25.0 50.0 19.4 45.2 19.4 39.0
+         C19.4 35.9 20.8 33.1 23.4 31.0
+         Z"
+    />
+    <circle cx="31.8" cy="10.2" r="5.6" fill="url(#dw-fav-head)" />
+    <path
+      fill="url(#dw-fav-grad)"
+      d="M13.6 16.0
+         C20.0 17.6 25.8 18.4 30.2 18.4
+         L31.8 19.8
+         L33.4 18.4
+         C39.2 17.6 45.2 14.2 50.6 9.4
+         C45.2 19.8 38.8 31.6 32.0 43.8
+         C26.4 31.6 20.8 22.8 13.6 16.0
+         Z"
+    />
+    <path
+      fill="#FFFFFF"
+      d="M30.7 19.6
+         L33.0 19.6
+         L32.6 21.2
+         L33.8 27.6
+         L31.85 30.1
+         L29.9 27.6
+         L31.1 21.2
+         Z"
+    />
+  </g>
+</svg>

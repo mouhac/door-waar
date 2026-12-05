@@ -1,9 +1,16 @@
 {
   "platform": "Door Waar",
-  "updatedAt": "2026-12-02T23:13:13.436Z",
-  "totalJobs": 46,
+  "updatedAt": "2026-12-05T15:54:48.129Z",
+  "totalJobs": 45,
   "liveFetchedCount": 0,
+  "reprocessedOnly": true,
   "allDirectLinks": true,
+  "hygiene": {
+    "deduplicatedCount": 0,
+    "purgedExpiredCount": 0,
+    "purgedOldCount": 0,
+    "purgedDeadCount": 0
+  },
   "prioritySites": [
     "https://senjob.com/",
     "https://www.expat-dakar.com/emploi",
@@ -22,7 +29,7 @@
       "name": "Senjob",
       "tier": 1,
       "status": "ok",
-      "count": 11,
+      "count": 10,
       "liveCount": 0
     },
     {

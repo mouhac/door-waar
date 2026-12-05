@@ -46,6 +46,10 @@
   box-sizing: border-box;
 }
 
+[hidden] {
+  display: none !important;
+}
+
 html {
   scroll-behavior: smooth;
 }
@@ -137,11 +141,14 @@ svg {
 }
 
 .nav-link {
+  display: inline-flex;
+  align-items: center;
   font-size: 0.94rem;
   font-weight: 500;
+  line-height: 1.4;
   color: var(--navy);
   text-decoration: none;
-  padding: 6px 0;
+  padding: 7px 0;
   border-bottom: 2px solid transparent;
   transition: color 0.18s ease, border-color 0.18s ease;
 }
@@ -164,7 +171,38 @@ svg {
 .header-actions {
   display: flex;
   align-items: center;
-  gap: 10px;
+  gap: 8px;
+}
+
+.btn-icon-square {
+  width: 36px;
+  height: 36px;
+  border-radius: var(--radius-sm);
+  border: 1px solid var(--border-strong);
+  background: #ffffff;
+  color: var(--navy);
+  display: inline-grid;
+  place-items: center;
+  cursor: pointer;
+  flex-shrink: 0;
+  transition: color 0.16s ease, border-color 0.16s ease, background-color 0.16s ease;
+}
+
+.btn-icon-square:hover {
+  border-color: var(--primary);
+  color: var(--primary);
+  background: var(--primary-soft);
+}
+
+.btn-icon-square:focus-visible {
+  outline: 2px solid var(--primary);
+  outline-offset: 2px;
+}
+
+.btn-toolbar {
+  height: 36px;
+  padding: 0 12px;
+  font-size: 0.8rem;
 }
 
 .btn-menu-toggle {
@@ -316,14 +354,14 @@ svg {
 .search-field {
   display: flex;
   align-items: center;
-  gap: 7px;
-  padding: 0 8px;
+  gap: 6px;
+  padding: 0 7px;
   min-width: 0;
-  flex: 0 1 155px;
+  flex: 1 1 158px;
 }
 
 .search-field-grow {
-  flex: 1 1 210px;
+  flex: 1.25 1 195px;
 }
 
 .field-icon {
@@ -736,10 +774,9 @@ svg {
 
 .toolbar-row {
   display: flex;
-  align-items: center;
-  justify-content: space-between;
-  gap: 16px;
-  flex-wrap: wrap;
+  flex-direction: column;
+  align-items: stretch;
+  gap: 12px;
   margin-bottom: 24px;
   padding: 14px 16px;
   background: var(--bg-card);
@@ -751,7 +788,7 @@ svg {
   display: grid;
   grid-template-columns: repeat(4, minmax(0, 1fr));
   gap: 10px;
-  flex: 1 1 700px;
+  width: 100%;
 }
 
 .select-wrap {
@@ -789,7 +826,20 @@ svg {
 .toolbar-meta {
   display: flex;
   align-items: center;
-  gap: 12px;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 10px;
+  width: 100%;
+  padding-top: 12px;
+  border-top: 1px solid var(--border);
+}
+
+.toolbar-meta-left,
+.toolbar-meta-right {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 8px;
 }
 
 .count-pill {
@@ -800,17 +850,26 @@ svg {
   border: 1px solid var(--border);
   border-radius: var(--radius-full);
   padding: 6px 12px;
+  white-space: nowrap;
 }
 
 .link-reset {
-  background: none;
-  border: 0;
-  color: var(--primary);
+  background: #ffffff;
+  border: 1px solid var(--border-strong);
+  border-radius: var(--radius-sm);
+  color: var(--navy);
   font-family: inherit;
-  font-size: 0.84rem;
+  font-size: 0.8rem;
   font-weight: 600;
+  padding: 7px 12px;
   cursor: pointer;
-  text-decoration: underline;
+  text-decoration: none;
+}
+
+.link-reset:hover {
+  border-color: var(--primary);
+  color: var(--primary);
+  background: var(--primary-soft);
 }
 
 .sync-notice {
@@ -1065,40 +1124,59 @@ svg {
   padding-top: 14px;
   border-top: 1px solid var(--border);
   display: flex;
-  align-items: center;
-  justify-content: space-between;
-  flex-wrap: wrap;
+  flex-direction: column;
   gap: 10px;
 }
 
 .job-source-block {
   display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 6px 10px;
+  min-width: 0;
+}
+
+.job-source-info {
+  display: flex;
   flex-direction: column;
   min-width: 0;
-  flex: 1 1 130px;
+  flex: 1 1 140px;
 }
 
 .job-source-name {
   font-size: 0.78rem;
   font-weight: 700;
   color: var(--navy);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
 }
 
 .job-deadline {
   font-size: 0.74rem;
   color: var(--text-muted);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
 }
 
 .job-footer-actions {
-  display: flex;
-  align-items: center;
-  gap: 6px;
-  flex-shrink: 0;
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 8px;
+  width: 100%;
+}
+
+.job-footer-actions:has(> :only-child) {
+  grid-template-columns: 1fr;
 }
 
 .btn-card {
   font-size: 0.8rem;
-  padding: 8px 12px;
+  height: 35px;
+  padding: 0 12px;
+  width: 100%;
 }
 
 .applied-toggle {
@@ -1114,8 +1192,8 @@ svg {
   font-size: 0.72rem;
   font-weight: 600;
   cursor: pointer;
-  margin-top: 4px;
   width: fit-content;
+  white-space: nowrap;
 }
 
 .applied-toggle:hover,
@@ -1285,13 +1363,15 @@ svg {
 
 .footer-links {
   display: flex;
-  gap: 20px;
+  flex-wrap: wrap;
+  gap: 10px 20px;
 }
 
 .footer-links a {
   text-decoration: none;
   color: var(--text-muted);
   font-weight: 500;
+  white-space: nowrap;
 }
 
 .footer-links a:hover {
