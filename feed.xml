@@ -6,7 +6,25 @@
     <atom:link href="https://mouhac.github.io/door-waar/feed.xml" rel="self" type="application/rss+xml" />
     <description>Flux RSS gratuit des dernières offres vérifiées au Sénégal (Dakar) et en télétravail international, agrégées par Door Waar.</description>
     <language>fr-sn</language>
-    <lastBuildDate>Sun, 06 Dec 2026 14:51:06 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 06 Dec 2026 23:44:35 GMT</lastBuildDate>
+    <item>
+      <title>Senior Backend Engineer — Teleport (UK, USA)</title>
+      <link>https://mouhac.github.io/door-waar/offres/senior-backend-engineer-jobicy-167777/</link>
+      <guid isPermaLink="true">https://mouhac.github.io/door-waar/offres/senior-backend-engineer-jobicy-167777/</guid>
+      <pubDate>Sun, 06 Dec 2026 00:00:00 GMT</pubDate>
+      <category>Jobicy</category>
+      <category>dev-apps</category>
+      <description>About Teleport Don&apos;t wait for the future of infrastructure. Teleport is the AI Infrastructure Identity Company. We&apos;re solving one of the hardest problems in security: giving every human, machine, workload, and AI agent a cryptographically secured identity, improving engineering velocity while maintaining security.</description>
+    </item>
+    <item>
+      <title>Responsable des vues · ET Créations (vidéo, IA et UGC) — Eva Travel (Bordeaux (Remote))</title>
+      <link>https://mouhac.github.io/door-waar/offres/responsable-des-vues-et-creations-video-ia-arbeitnow-responsable-des-vues-et/</link>
+      <guid isPermaLink="true">https://mouhac.github.io/door-waar/offres/responsable-des-vues-et-creations-video-ia-arbeitnow-responsable-des-vues-et/</guid>
+      <pubDate>Sun, 06 Dec 2026 00:00:00 GMT</pubDate>
+      <category>Arbeitnow</category>
+      <category>ia-automatisation</category>
+      <description>Chez nous, chaque vue qualifiée te rapporte. ET Créations, c&apos;est ma marque de mode : des pièces ajustables qu&apos;on porte de mille façons. Notre produit phare, Ton Indispensable, est un haut qui se porte de dizaines de manières différentes : parfait pour la vidéo.</description>
+    </item>
     <item>
       <title>SEO Manager (m/f/d) — We Love X GmbH (Berlin (Remote))</title>
       <link>https://mouhac.github.io/door-waar/offres/seo-manager-m-f-d-arbeitnow-seo-manager-berlin-474258/</link>
@@ -15,6 +33,15 @@
       <category>Arbeitnow</category>
       <category>wordpress-web</category>
       <description>About the Job We&apos;re looking for an SEO Manager to get hands-on with our affiliate portfolio and grow it. You&apos;ll work directly with some of the biggest publishers in the world, and your work will show up in the numbers — fast.</description>
+    </item>
+    <item>
+      <title>Remote Werkstudent:in AI, Automatisierung &amp; Business Development (m/w/d) — Turnover Recruitment GmbH (Berlin (Remote))</title>
+      <link>https://mouhac.github.io/door-waar/offres/remote-werkstudent-in-ai-automatisierung-arbeitnow-remote-werkstudentin-ai/</link>
+      <guid isPermaLink="true">https://mouhac.github.io/door-waar/offres/remote-werkstudent-in-ai-automatisierung-arbeitnow-remote-werkstudentin-ai/</guid>
+      <pubDate>Sun, 06 Dec 2026 00:00:00 GMT</pubDate>
+      <category>Arbeitnow</category>
+      <category>ia-automatisation</category>
+      <description>Turnover Recruitment ist eine spezialisierte Recruiting-Beratung für E-Commerce-Unternehmen. Jetzt wollen wir innerhalb von Turnover neue Geschäftsideen testen. Dafür suchen wir jemanden, der sehr fit in AI und Automatisierung ist und Lust hat, gemeinsam mit uns aus einer ersten Idee einen konkreten Markttest zu machen.</description>
     </item>
     <item>
       <title>Freelance Technical Product Owner – Enterprise AI &amp; AWS Cloud (m/w/d) | Remote — Time to hire (Berlin (Remote))</title>
@@ -26,13 +53,13 @@
       <description>Projektumfeld Für ein Kundenprojekt innerhalb suchen wir einen erfahrenen Technical Product Owner zur strategischen und operativen Weiterentwicklung einer zentralen KI-Plattform.</description>
     </item>
     <item>
-      <title>Senior Mobile Software Engineer - Android &amp; iOS — Cresta (Canada, USA)</title>
-      <link>https://mouhac.github.io/door-waar/offres/senior-mobile-software-engineer-android-ios-jobicy-167756/</link>
-      <guid isPermaLink="true">https://mouhac.github.io/door-waar/offres/senior-mobile-software-engineer-android-ios-jobicy-167756/</guid>
+      <title>Senior Machine Learning Engineer: ML Recall / Search Quality — Constructor (Remote (Remote))</title>
+      <link>https://mouhac.github.io/door-waar/offres/senior-machine-learning-engineer-ml-recall-arbeitnow-remote-senior-machine/</link>
+      <guid isPermaLink="true">https://mouhac.github.io/door-waar/offres/senior-machine-learning-engineer-ml-recall-arbeitnow-remote-senior-machine/</guid>
       <pubDate>Sun, 06 Dec 2026 00:00:00 GMT</pubDate>
-      <category>Jobicy</category>
-      <category>dev-apps</category>
-      <description>Cresta unlocks the true potential of the customer experience, turning every conversation into a competitive advantage.</description>
+      <category>Arbeitnow</category>
+      <category>ia-automatisation</category>
+      <description>About Us Launched in 2019, Constructor is an AI-first search and discovery platform that helps hundreds of millions of shoppers find the right products at the right time and enables leading global e-commerce companies to drive meaningful revenue and conversion gains.</description>
     </item>
     <item>
       <title>Senior Full Stack Engineer - Conversation Intelligence — Cresta (Canada, USA)</title>
@@ -51,6 +78,33 @@
       <category>Jobicy</category>
       <category>ia-automatisation</category>
       <description>Cresta unlocks the true potential of the customer experience, turning every conversation into a competitive advantage.</description>
+    </item>
+    <item>
+      <title>Senior Mobile Software Engineer - Android &amp; iOS — Cresta (Canada, USA)</title>
+      <link>https://mouhac.github.io/door-waar/offres/senior-mobile-software-engineer-android-ios-jobicy-167756/</link>
+      <guid isPermaLink="true">https://mouhac.github.io/door-waar/offres/senior-mobile-software-engineer-android-ios-jobicy-167756/</guid>
+      <pubDate>Sun, 06 Dec 2026 00:00:00 GMT</pubDate>
+      <category>Jobicy</category>
+      <category>dev-apps</category>
+      <description>Cresta unlocks the true potential of the customer experience, turning every conversation into a competitive advantage.</description>
+    </item>
+    <item>
+      <title>Stagiaire en Communication &amp; Marketing Digital — Entreprise via Senjob (Dakar, Sénégal)</title>
+      <link>https://mouhac.github.io/door-waar/offres/stagiaire-en-communication-marketing-digital-senjob-live-165249/</link>
+      <guid isPermaLink="true">https://mouhac.github.io/door-waar/offres/stagiaire-en-communication-marketing-digital-senjob-live-165249/</guid>
+      <pubDate>Sun, 06 Dec 2026 00:00:00 GMT</pubDate>
+      <category>Senjob</category>
+      <category>community-social</category>
+      <description>Stagiaire en Communication &amp; Marketing Digital — Offre publiée sur Senjob (Dakar, Sénégal).</description>
+    </item>
+    <item>
+      <title>Coordinateur du Développement des Partenariats Institutionnels — Entreprise via Senjob (Dakar, Sénégal)</title>
+      <link>https://mouhac.github.io/door-waar/offres/coordinateur-du-developpement-des-senjob-live-165225/</link>
+      <guid isPermaLink="true">https://mouhac.github.io/door-waar/offres/coordinateur-du-developpement-des-senjob-live-165225/</guid>
+      <pubDate>Sun, 06 Dec 2026 00:00:00 GMT</pubDate>
+      <category>Senjob</category>
+      <category>polyvalent-digital</category>
+      <description>Coordinateur du Développement des Partenariats Institutionnels — Offre publiée sur Senjob (Dakar, Sénégal).</description>
     </item>
     <item>
       <title>Offre d&apos;emploi - Commerciale — Annonceur CoinAfrique (Medina, Dakar, Sénégal)</title>
@@ -92,15 +146,6 @@
       <description>Technicien(ne) IT Polyvalent(e) – Cloud, Support &amp; Solutions IA — Offre publiée sur Senjob (Dakar, Sénégal).</description>
     </item>
     <item>
-      <title>AI Solutions Engineer — Superside (Canada)</title>
-      <link>https://mouhac.github.io/door-waar/offres/ai-solutions-engineer-jobicy-167559/</link>
-      <guid isPermaLink="true">https://mouhac.github.io/door-waar/offres/ai-solutions-engineer-jobicy-167559/</guid>
-      <pubDate>Sat, 05 Dec 2026 00:00:00 GMT</pubDate>
-      <category>Jobicy</category>
-      <category>ia-automatisation</category>
-      <description>Superside is hiring an AI Solutions Engineer to be the technical partner to our Account Executives and Account Managers before a deal closes.</description>
-    </item>
-    <item>
       <title>AI/ML Engineer - freelancer — Lingaro (Poland)</title>
       <link>https://mouhac.github.io/door-waar/offres/ai-ml-engineer-freelancer-jobicy-167554/</link>
       <guid isPermaLink="true">https://mouhac.github.io/door-waar/offres/ai-ml-engineer-freelancer-jobicy-167554/</guid>
@@ -108,6 +153,15 @@
       <category>Jobicy</category>
       <category>ia-automatisation</category>
       <description>Tasks: Build and continuously evolve shared AI capabilities, reusable services, and engineering accelerators that can be adopted across multiple construction software products.</description>
+    </item>
+    <item>
+      <title>AI Solutions Engineer — Superside (Canada)</title>
+      <link>https://mouhac.github.io/door-waar/offres/ai-solutions-engineer-jobicy-167559/</link>
+      <guid isPermaLink="true">https://mouhac.github.io/door-waar/offres/ai-solutions-engineer-jobicy-167559/</guid>
+      <pubDate>Sat, 05 Dec 2026 00:00:00 GMT</pubDate>
+      <category>Jobicy</category>
+      <category>ia-automatisation</category>
+      <description>Superside is hiring an AI Solutions Engineer to be the technical partner to our Account Executives and Account Managers before a deal closes.</description>
     </item>
     <item>
       <title>Senior Rust Developer — Workato (Germany)</title>
@@ -173,15 +227,6 @@
       <description>About Nebius : Nebius is leading a new era in cloud infrastructure for the global AI economy.</description>
     </item>
     <item>
-      <title>Software Engineer in Hardware Infrastructure Observability — Nebius (Europe)</title>
-      <link>https://mouhac.github.io/door-waar/offres/software-engineer-in-hardware-jobicy-167586/</link>
-      <guid isPermaLink="true">https://mouhac.github.io/door-waar/offres/software-engineer-in-hardware-jobicy-167586/</guid>
-      <pubDate>Sat, 05 Dec 2026 00:00:00 GMT</pubDate>
-      <category>Jobicy</category>
-      <category>dev-apps</category>
-      <description>About Nebius : Nebius is leading a new era in cloud infrastructure for the global AI economy.</description>
-    </item>
-    <item>
       <title>Azure Data Engineer — Lingaro (Mexico)</title>
       <link>https://mouhac.github.io/door-waar/offres/azure-data-engineer-jobicy-167556/</link>
       <guid isPermaLink="true">https://mouhac.github.io/door-waar/offres/azure-data-engineer-jobicy-167556/</guid>
@@ -189,6 +234,15 @@
       <category>Jobicy</category>
       <category>data-bi</category>
       <description>Building data pipelines to ingest data from various sources such as databases, APIs, or streaming platforms.</description>
+    </item>
+    <item>
+      <title>Software Engineer in Hardware Infrastructure Observability — Nebius (Europe)</title>
+      <link>https://mouhac.github.io/door-waar/offres/software-engineer-in-hardware-jobicy-167586/</link>
+      <guid isPermaLink="true">https://mouhac.github.io/door-waar/offres/software-engineer-in-hardware-jobicy-167586/</guid>
+      <pubDate>Sat, 05 Dec 2026 00:00:00 GMT</pubDate>
+      <category>Jobicy</category>
+      <category>dev-apps</category>
+      <description>About Nebius : Nebius is leading a new era in cloud infrastructure for the global AI economy.</description>
     </item>
     <item>
       <title>Senior Data Scientist - Research EU/UK (m/f/x) — Makersite GmbH (Remote job (Remote))</title>
@@ -318,61 +372,6 @@
       <category>Concoursn</category>
       <category>polyvalent-digital</category>
       <description>Recrutement CLEANIC Sénégal : Assistant(e) Chimiste (Dakar – Session 2026) La société CLEANIC Sénégal , dans le cadre du lancement et du renforcement des activités de son laboratoire de formulation et de production, recrute un(e) Assistant(e) Chimiste (H/F) à Dakar.</description>
-    </item>
-    <item>
-      <title>Recrutement AGL (Africa Global Logistics) : Spécialiste Finance &amp; Relations Bancaires (Session 2026) — Africa Global Logistics (Dakar, Sénégal)</title>
-      <link>https://mouhac.github.io/door-waar/offres/agl-africa-global-logistics-specialiste-wp-concoursn-466969/</link>
-      <guid isPermaLink="true">https://mouhac.github.io/door-waar/offres/agl-africa-global-logistics-specialiste-wp-concoursn-466969/</guid>
-      <pubDate>Fri, 04 Dec 2026 00:00:00 GMT</pubDate>
-      <category>Concoursn</category>
-      <category>data-bi</category>
-      <description>Recrutement AGL (Africa Global Logistics) : Spécialiste Finance &amp; Relations Bancaires (Session 2026) Africa Global Logistics (AGL - Groupe MSC) recrute un(e) Spécialiste Finance / Opérations Bancaires &amp; Rapprochements (H/F) à Dakar.</description>
-    </item>
-    <item>
-      <title>AI Software Engineer (m/f/d) — Pplwise (Austria)</title>
-      <link>https://mouhac.github.io/door-waar/offres/ai-software-engineer-m-f-d-jobicy-167184/</link>
-      <guid isPermaLink="true">https://mouhac.github.io/door-waar/offres/ai-software-engineer-m-f-d-jobicy-167184/</guid>
-      <pubDate>Fri, 04 Dec 2026 00:00:00 GMT</pubDate>
-      <category>Jobicy</category>
-      <category>ia-automatisation</category>
-      <category>dev-apps</category>
-      <description>pplwise recrute un(e) AI Software Engineer (m/f/d) (en 100% télétravail, Full-Time). Compétences clés repérées : polyvalence digitale et outils numériques. Profil orienté compétences pratiques et certifications bienvenu.</description>
-    </item>
-    <item>
-      <title>Freelance Senior Campaign Manager, Luxury Jewellery (UK) — Kyra (UK)</title>
-      <link>https://mouhac.github.io/door-waar/offres/freelance-senior-campaign-manager-luxury-jobicy-167483/</link>
-      <guid isPermaLink="true">https://mouhac.github.io/door-waar/offres/freelance-senior-campaign-manager-luxury-jobicy-167483/</guid>
-      <pubDate>Fri, 04 Dec 2026 00:00:00 GMT</pubDate>
-      <category>Jobicy</category>
-      <category>community-social</category>
-      <description>About Kyra Kyra is an enterprise influencer marketing platform working with brands like SharkNinja, Coach, H&amp;M, Ray-Ban, and Converse. Our platform manages the full lifecycle — creator discovery, campaign management, content review, payments, analytics, and AI-powered intelligence across TikTok, Instagram, and YouTube.</description>
-    </item>
-    <item>
-      <title>Freelance Senior Campaign Manager Fintech (UK/Europe) — Kyra (France, Germany, Netherlands, UK)</title>
-      <link>https://mouhac.github.io/door-waar/offres/freelance-senior-campaign-manager-fintech-jobicy-167480/</link>
-      <guid isPermaLink="true">https://mouhac.github.io/door-waar/offres/freelance-senior-campaign-manager-fintech-jobicy-167480/</guid>
-      <pubDate>Fri, 04 Dec 2026 00:00:00 GMT</pubDate>
-      <category>Jobicy</category>
-      <category>community-social</category>
-      <description>About Kyra Kyra is an enterprise influencer marketing platform working with brands like SharkNinja, Coach, H&amp;M, Ray-Ban, and Converse. Our platform manages the full lifecycle — creator discovery, campaign management, content review, payments, analytics, and AI-powered intelligence across TikTok, Instagram, and YouTube.</description>
-    </item>
-    <item>
-      <title>Freelance Campaign Manager H&amp;M Fashion &amp; Retail (Brazil) — Kyra (Brazil)</title>
-      <link>https://mouhac.github.io/door-waar/offres/freelance-campaign-manager-h-m-fashion-jobicy-167477/</link>
-      <guid isPermaLink="true">https://mouhac.github.io/door-waar/offres/freelance-campaign-manager-h-m-fashion-jobicy-167477/</guid>
-      <pubDate>Fri, 04 Dec 2026 00:00:00 GMT</pubDate>
-      <category>Jobicy</category>
-      <category>community-social</category>
-      <description>About Kyra Kyra is an enterprise influencer marketing platform working with brands like SharkNinja, Coach, H&amp;M, Ray-Ban, and Converse. Our platform manages the full lifecycle — creator discovery, campaign management, content review, payments, analytics, and AI-powered intelligence across TikTok, Instagram, and YouTube.</description>
-    </item>
-    <item>
-      <title>Freelance Campaign Manager, Beauty (UK/ Europe) — Kyra (Europe)</title>
-      <link>https://mouhac.github.io/door-waar/offres/freelance-campaign-manager-beauty-uk-europe-jobicy-167469/</link>
-      <guid isPermaLink="true">https://mouhac.github.io/door-waar/offres/freelance-campaign-manager-beauty-uk-europe-jobicy-167469/</guid>
-      <pubDate>Fri, 04 Dec 2026 00:00:00 GMT</pubDate>
-      <category>Jobicy</category>
-      <category>community-social</category>
-      <description>About Kyra Kyra is an enterprise influencer marketing platform working with brands like SharkNinja, Coach, H&amp;M, Ray-Ban, and Converse. Our platform manages the full lifecycle — creator discovery, campaign management, content review, payments, analytics, and AI-powered intelligence across TikTok, Instagram, and YouTube.</description>
     </item>
   </channel>
 </rss>
