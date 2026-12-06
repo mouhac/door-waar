@@ -6,7 +6,7 @@
     <atom:link href="https://mouhac.github.io/door-waar/feed.xml" rel="self" type="application/rss+xml" />
     <description>Flux RSS gratuit des dernières offres vérifiées au Sénégal (Dakar) et en télétravail international, agrégées par Door Waar.</description>
     <language>fr-sn</language>
-    <lastBuildDate>Sat, 05 Dec 2026 23:37:00 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 06 Dec 2026 04:42:52 GMT</lastBuildDate>
     <item>
       <title>Offre d&apos;emploi - Commerciale — Annonceur CoinAfrique (Medina, Dakar, Sénégal)</title>
       <link>https://mouhac.github.io/door-waar/offres/commerciale-coinafrique-live-6050979/</link>
@@ -182,15 +182,6 @@
       <description>About Nebius : Nebius is leading a new era in cloud infrastructure for the global AI economy.</description>
     </item>
     <item>
-      <title>Informaticien Gestionnaire de Flotte et Suivi GPS — Entreprise via Senjob (Dakar, Sénégal)</title>
-      <link>https://mouhac.github.io/door-waar/offres/informaticien-gestionnaire-de-flotte-et-senjob-live-165072/</link>
-      <guid isPermaLink="true">https://mouhac.github.io/door-waar/offres/informaticien-gestionnaire-de-flotte-et-senjob-live-165072/</guid>
-      <pubDate>Sat, 05 Dec 2026 00:00:00 GMT</pubDate>
-      <category>Senjob</category>
-      <category>polyvalent-digital</category>
-      <description>Informaticien Gestionnaire de Flotte et Suivi GPS — Offre publiée sur Senjob (Dakar, Sénégal).</description>
-    </item>
-    <item>
       <title>Assistant (e) commercial — Annonceur CoinAfrique (Mermoz-Sacré Coeur, Dakar, Sénégal)</title>
       <link>https://mouhac.github.io/door-waar/offres/assistant-e-commercial-coinafrique-live-6126263/</link>
       <guid isPermaLink="true">https://mouhac.github.io/door-waar/offres/assistant-e-commercial-coinafrique-live-6126263/</guid>
@@ -198,15 +189,6 @@
       <category>CoinAfrique</category>
       <category>polyvalent-digital</category>
       <description>Une entreprise a la place est a la recherche d&apos;un (e) assistant( e) commercial experimente. candidature recu uniquement par email; masdimmo2@gmail.com</description>
-    </item>
-    <item>
-      <title>Chargé·e de communication et d’appui aux programmes — Entreprise via Senjob (Dakar, Sénégal)</title>
-      <link>https://mouhac.github.io/door-waar/offres/charge-e-de-communication-et-d-appui-aux-senjob-live-165163/</link>
-      <guid isPermaLink="true">https://mouhac.github.io/door-waar/offres/charge-e-de-communication-et-d-appui-aux-senjob-live-165163/</guid>
-      <pubDate>Sat, 05 Dec 2026 00:00:00 GMT</pubDate>
-      <category>Senjob</category>
-      <category>polyvalent-digital</category>
-      <description>Chargé·e de communication et d’appui aux programmes — Offre publiée sur Senjob (Dakar, Sénégal).</description>
     </item>
     <item>
       <title>Offre d&apos;emploi - Assistante — Annonceur CoinAfrique (HLM, Dakar, Sénégal)</title>
@@ -225,6 +207,24 @@
       <category>Linkedin (JobSpy)</category>
       <category>community-social</category>
       <description>Offre Marketing sur les réseaux sociaux chez OUTILS &amp; CO trouvée sur Linkedin.</description>
+    </item>
+    <item>
+      <title>Informaticien Gestionnaire de Flotte et Suivi GPS — Entreprise via Senjob (Dakar, Sénégal)</title>
+      <link>https://mouhac.github.io/door-waar/offres/informaticien-gestionnaire-de-flotte-et-senjob-live-165072/</link>
+      <guid isPermaLink="true">https://mouhac.github.io/door-waar/offres/informaticien-gestionnaire-de-flotte-et-senjob-live-165072/</guid>
+      <pubDate>Sat, 05 Dec 2026 00:00:00 GMT</pubDate>
+      <category>Senjob</category>
+      <category>polyvalent-digital</category>
+      <description>Informaticien Gestionnaire de Flotte et Suivi GPS — Offre publiée sur Senjob (Dakar, Sénégal).</description>
+    </item>
+    <item>
+      <title>Chargé·e de communication et d’appui aux programmes — Entreprise via Senjob (Dakar, Sénégal)</title>
+      <link>https://mouhac.github.io/door-waar/offres/charge-e-de-communication-et-d-appui-aux-senjob-live-165163/</link>
+      <guid isPermaLink="true">https://mouhac.github.io/door-waar/offres/charge-e-de-communication-et-d-appui-aux-senjob-live-165163/</guid>
+      <pubDate>Sat, 05 Dec 2026 00:00:00 GMT</pubDate>
+      <category>Senjob</category>
+      <category>polyvalent-digital</category>
+      <description>Chargé·e de communication et d’appui aux programmes — Offre publiée sur Senjob (Dakar, Sénégal).</description>
     </item>
     <item>
       <title>Mandatory/Voluntary Internship(Unpaid): Agentic Backend / Full-Stack Developer for AI SaaS — IndieKidz GmbH (Berlin (Remote))</title>

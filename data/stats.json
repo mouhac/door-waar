@@ -1,6 +1,6 @@
 {
   "platform": "Door Waar",
-  "updatedAt": "2026-12-05T23:37:00.430Z",
+  "updatedAt": "2026-12-06T04:42:52.295Z",
   "totalJobs": 102,
   "liveFetchedCount": 0,
   "reprocessedOnly": true,
@@ -23,7 +23,7 @@
       "tier": 1,
       "status": "ok",
       "count": 16,
-      "liveCount": 18
+      "liveCount": 0
     },
     {
       "name": "Expat-Dakar",
