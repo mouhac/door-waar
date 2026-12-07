@@ -1,7 +1,7 @@
 {
   "platform": "Door Waar",
-  "updatedAt": "2026-12-07T05:01:19.442Z",
-  "totalJobs": 114,
+  "updatedAt": "2026-12-07T17:49:36.112Z",
+  "totalJobs": 133,
   "liveFetchedCount": 0,
   "reprocessedOnly": true,
   "allDirectLinks": true,
@@ -37,28 +37,28 @@
       "tier": 1,
       "status": "ok",
       "count": 9,
-      "liveCount": 9
+      "liveCount": 0
     },
     {
       "name": "Jobicy",
       "tier": 2,
       "status": "ok",
-      "count": 28,
-      "liveCount": 1
+      "count": 36,
+      "liveCount": 8
     },
     {
       "name": "Arbeitnow",
       "tier": 2,
       "status": "ok",
-      "count": 26,
-      "liveCount": 2
+      "count": 31,
+      "liveCount": 5
     },
     {
       "name": "Concoursn",
       "tier": 2,
       "status": "ok",
-      "count": 13,
-      "liveCount": 7
+      "count": 19,
+      "liveCount": 6
     },
     {
       "name": "Remotive",
