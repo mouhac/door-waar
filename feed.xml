@@ -6,7 +6,25 @@
     <atom:link href="https://mouhac.github.io/door-waar/feed.xml" rel="self" type="application/rss+xml" />
     <description>Flux RSS gratuit des dernières offres vérifiées au Sénégal (Dakar) et en télétravail international, agrégées par Door Waar.</description>
     <language>fr-sn</language>
-    <lastBuildDate>Sun, 06 Dec 2026 23:44:35 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 07 Dec 2026 05:01:19 GMT</lastBuildDate>
+    <item>
+      <title>Stagiaire en Communication &amp; Marketing Digital — Entreprise via Senjob (Dakar, Sénégal)</title>
+      <link>https://mouhac.github.io/door-waar/offres/stagiaire-en-communication-marketing-digital-senjob-live-165249/</link>
+      <guid isPermaLink="true">https://mouhac.github.io/door-waar/offres/stagiaire-en-communication-marketing-digital-senjob-live-165249/</guid>
+      <pubDate>Mon, 07 Dec 2026 00:00:00 GMT</pubDate>
+      <category>Senjob</category>
+      <category>community-social</category>
+      <description>Stagiaire en Communication &amp; Marketing Digital — Offre publiée sur Senjob (Dakar, Sénégal).</description>
+    </item>
+    <item>
+      <title>Coordinateur du Développement des Partenariats Institutionnels — Entreprise via Senjob (Dakar, Sénégal)</title>
+      <link>https://mouhac.github.io/door-waar/offres/coordinateur-du-developpement-des-senjob-live-165225/</link>
+      <guid isPermaLink="true">https://mouhac.github.io/door-waar/offres/coordinateur-du-developpement-des-senjob-live-165225/</guid>
+      <pubDate>Mon, 07 Dec 2026 00:00:00 GMT</pubDate>
+      <category>Senjob</category>
+      <category>polyvalent-digital</category>
+      <description>Coordinateur du Développement des Partenariats Institutionnels — Offre publiée sur Senjob (Dakar, Sénégal).</description>
+    </item>
     <item>
       <title>Senior Backend Engineer — Teleport (UK, USA)</title>
       <link>https://mouhac.github.io/door-waar/offres/senior-backend-engineer-jobicy-167777/</link>
@@ -87,24 +105,6 @@
       <category>Jobicy</category>
       <category>dev-apps</category>
       <description>Cresta unlocks the true potential of the customer experience, turning every conversation into a competitive advantage.</description>
-    </item>
-    <item>
-      <title>Stagiaire en Communication &amp; Marketing Digital — Entreprise via Senjob (Dakar, Sénégal)</title>
-      <link>https://mouhac.github.io/door-waar/offres/stagiaire-en-communication-marketing-digital-senjob-live-165249/</link>
-      <guid isPermaLink="true">https://mouhac.github.io/door-waar/offres/stagiaire-en-communication-marketing-digital-senjob-live-165249/</guid>
-      <pubDate>Sun, 06 Dec 2026 00:00:00 GMT</pubDate>
-      <category>Senjob</category>
-      <category>community-social</category>
-      <description>Stagiaire en Communication &amp; Marketing Digital — Offre publiée sur Senjob (Dakar, Sénégal).</description>
-    </item>
-    <item>
-      <title>Coordinateur du Développement des Partenariats Institutionnels — Entreprise via Senjob (Dakar, Sénégal)</title>
-      <link>https://mouhac.github.io/door-waar/offres/coordinateur-du-developpement-des-senjob-live-165225/</link>
-      <guid isPermaLink="true">https://mouhac.github.io/door-waar/offres/coordinateur-du-developpement-des-senjob-live-165225/</guid>
-      <pubDate>Sun, 06 Dec 2026 00:00:00 GMT</pubDate>
-      <category>Senjob</category>
-      <category>polyvalent-digital</category>
-      <description>Coordinateur du Développement des Partenariats Institutionnels — Offre publiée sur Senjob (Dakar, Sénégal).</description>
     </item>
     <item>
       <title>Offre d&apos;emploi - Commerciale — Annonceur CoinAfrique (Medina, Dakar, Sénégal)</title>
@@ -227,15 +227,6 @@
       <description>About Nebius : Nebius is leading a new era in cloud infrastructure for the global AI economy.</description>
     </item>
     <item>
-      <title>Azure Data Engineer — Lingaro (Mexico)</title>
-      <link>https://mouhac.github.io/door-waar/offres/azure-data-engineer-jobicy-167556/</link>
-      <guid isPermaLink="true">https://mouhac.github.io/door-waar/offres/azure-data-engineer-jobicy-167556/</guid>
-      <pubDate>Sat, 05 Dec 2026 00:00:00 GMT</pubDate>
-      <category>Jobicy</category>
-      <category>data-bi</category>
-      <description>Building data pipelines to ingest data from various sources such as databases, APIs, or streaming platforms.</description>
-    </item>
-    <item>
       <title>Software Engineer in Hardware Infrastructure Observability — Nebius (Europe)</title>
       <link>https://mouhac.github.io/door-waar/offres/software-engineer-in-hardware-jobicy-167586/</link>
       <guid isPermaLink="true">https://mouhac.github.io/door-waar/offres/software-engineer-in-hardware-jobicy-167586/</guid>
@@ -243,6 +234,15 @@
       <category>Jobicy</category>
       <category>dev-apps</category>
       <description>About Nebius : Nebius is leading a new era in cloud infrastructure for the global AI economy.</description>
+    </item>
+    <item>
+      <title>Azure Data Engineer — Lingaro (Mexico)</title>
+      <link>https://mouhac.github.io/door-waar/offres/azure-data-engineer-jobicy-167556/</link>
+      <guid isPermaLink="true">https://mouhac.github.io/door-waar/offres/azure-data-engineer-jobicy-167556/</guid>
+      <pubDate>Sat, 05 Dec 2026 00:00:00 GMT</pubDate>
+      <category>Jobicy</category>
+      <category>data-bi</category>
+      <description>Building data pipelines to ingest data from various sources such as databases, APIs, or streaming platforms.</description>
     </item>
     <item>
       <title>Senior Data Scientist - Research EU/UK (m/f/x) — Makersite GmbH (Remote job (Remote))</title>
@@ -299,15 +299,6 @@
       <description>Une entreprise a la place est a la recherche d&apos;un (e) assistant( e) commercial experimente. candidature recu uniquement par email; masdimmo2@gmail.com</description>
     </item>
     <item>
-      <title>Chargé·e de communication et d’appui aux programmes — Entreprise via Senjob (Dakar, Sénégal)</title>
-      <link>https://mouhac.github.io/door-waar/offres/charge-e-de-communication-et-d-appui-aux-senjob-live-165163/</link>
-      <guid isPermaLink="true">https://mouhac.github.io/door-waar/offres/charge-e-de-communication-et-d-appui-aux-senjob-live-165163/</guid>
-      <pubDate>Sat, 05 Dec 2026 00:00:00 GMT</pubDate>
-      <category>Senjob</category>
-      <category>polyvalent-digital</category>
-      <description>Chargé·e de communication et d’appui aux programmes — Offre publiée sur Senjob (Dakar, Sénégal).</description>
-    </item>
-    <item>
       <title>Offre d&apos;emploi - Assistante — Annonceur CoinAfrique (HLM, Dakar, Sénégal)</title>
       <link>https://mouhac.github.io/door-waar/offres/assistante-coinafrique-live-5866584/</link>
       <guid isPermaLink="true">https://mouhac.github.io/door-waar/offres/assistante-coinafrique-live-5866584/</guid>
@@ -315,6 +306,15 @@
       <category>CoinAfrique</category>
       <category>polyvalent-digital</category>
       <description>Recrutement : assistante destination : atelier de couture adresse : marché hlm horaire : 09h-19h salaire : à discuter nb: âgée de 30ans et plus urgent :une personne disponible, prête pour commencer</description>
+    </item>
+    <item>
+      <title>Chargé·e de communication et d’appui aux programmes — Entreprise via Senjob (Dakar, Sénégal)</title>
+      <link>https://mouhac.github.io/door-waar/offres/charge-e-de-communication-et-d-appui-aux-senjob-live-165163/</link>
+      <guid isPermaLink="true">https://mouhac.github.io/door-waar/offres/charge-e-de-communication-et-d-appui-aux-senjob-live-165163/</guid>
+      <pubDate>Sat, 05 Dec 2026 00:00:00 GMT</pubDate>
+      <category>Senjob</category>
+      <category>polyvalent-digital</category>
+      <description>Chargé·e de communication et d’appui aux programmes — Offre publiée sur Senjob (Dakar, Sénégal).</description>
     </item>
     <item>
       <title>Marketing sur les réseaux sociaux — OUTILS &amp; CO (Rufisque, Dakar Region, Senegal)</title>

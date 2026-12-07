@@ -1,6 +1,6 @@
 {
   "platform": "Door Waar",
-  "updatedAt": "2026-12-06T23:44:35.174Z",
+  "updatedAt": "2026-12-07T05:01:19.442Z",
   "totalJobs": 114,
   "liveFetchedCount": 0,
   "reprocessedOnly": true,
@@ -51,7 +51,7 @@
       "tier": 2,
       "status": "ok",
       "count": 26,
-      "liveCount": 4
+      "liveCount": 2
     },
     {
       "name": "Concoursn",
