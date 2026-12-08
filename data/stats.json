@@ -1,7 +1,7 @@
 {
   "platform": "Door Waar",
-  "updatedAt": "2026-12-07T17:49:36.112Z",
-  "totalJobs": 133,
+  "updatedAt": "2026-12-08T05:55:50.007Z",
+  "totalJobs": 137,
   "liveFetchedCount": 0,
   "reprocessedOnly": true,
   "allDirectLinks": true,
@@ -23,7 +23,7 @@
       "tier": 1,
       "status": "ok",
       "count": 19,
-      "liveCount": 18
+      "liveCount": 0
     },
     {
       "name": "Expat-Dakar",
@@ -37,28 +37,28 @@
       "tier": 1,
       "status": "ok",
       "count": 9,
-      "liveCount": 0
+      "liveCount": 9
     },
     {
       "name": "Jobicy",
       "tier": 2,
       "status": "ok",
       "count": 36,
-      "liveCount": 8
+      "liveCount": 3
     },
     {
       "name": "Arbeitnow",
       "tier": 2,
       "status": "ok",
       "count": 31,
-      "liveCount": 5
+      "liveCount": 1
     },
     {
       "name": "Concoursn",
       "tier": 2,
       "status": "ok",
-      "count": 19,
-      "liveCount": 6
+      "count": 23,
+      "liveCount": 10
     },
     {
       "name": "Remotive",
