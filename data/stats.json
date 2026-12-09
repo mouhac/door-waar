@@ -1,7 +1,7 @@
 {
   "platform": "Door Waar",
-  "updatedAt": "2026-12-09T03:01:33.141Z",
-  "totalJobs": 161,
+  "updatedAt": "2026-12-09T19:37:56.699Z",
+  "totalJobs": 168,
   "liveFetchedCount": 0,
   "reprocessedOnly": true,
   "allDirectLinks": true,
@@ -23,7 +23,7 @@
       "tier": 1,
       "status": "ok",
       "count": 20,
-      "liveCount": 0
+      "liveCount": 18
     },
     {
       "name": "Expat-Dakar",
@@ -43,29 +43,29 @@
       "name": "Jobicy",
       "tier": 2,
       "status": "ok",
-      "count": 45,
-      "liveCount": 7
+      "count": 46,
+      "liveCount": 2
     },
     {
       "name": "Arbeitnow",
       "tier": 2,
       "status": "ok",
-      "count": 36,
-      "liveCount": 6
+      "count": 39,
+      "liveCount": 4
     },
     {
       "name": "Concoursn",
       "tier": 2,
       "status": "ok",
-      "count": 30,
-      "liveCount": 9
+      "count": 34,
+      "liveCount": 7
     },
     {
       "name": "Remotive",
       "tier": 2,
       "status": "ok",
-      "count": 6,
-      "liveCount": 8
+      "count": 5,
+      "liveCount": 7
     },
     {
       "name": "Linkedin (JobSpy)",
