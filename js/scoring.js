@@ -1,183 +1,504 @@
 /**
- * Door Waar — Moteur d'analyse NLP, de scoring V2 par priorité,
- * radar anti-arnaques, analyseur CV local et génération de candidatures.
+ * Door Waar — Moteur Universel V3 (15 secteurs Sénégal & Remote),
+ * matching métier libre (free-text), scoring neutre / personnalisé,
+ * radar anti-arnaques, analyseur CV local et génération dynamique de candidatures.
  * Partagé entre l'application Web (frontend) et le bot d'agrégation (Node.js).
  * Zéro dépendance externe, 100% déterministe avec enrichissement IA optionnel (Hugging Face).
  */
 
 export const DOMAIN_CATALOG = [
   {
-    id: 'community-social',
-    label: 'Community & Social Media',
-    shortLabel: 'Social Media',
-    icon: 'megaphone',
-    color: '#3C65F5',
+    id: 'restauration-alimentation',
+    label: 'Restauration, Boucherie & Alimentation',
+    shortLabel: 'Restauration & Boucherie',
+    icon: 'storefront',
+    color: '#D97706',
     titleKeywords: [
-      'community manager', 'community management', 'social media', 'reseaux sociaux',
-      'createur de contenu', 'creatrice de contenu', 'content creator', 'tiktok',
-      'marketing digital', 'publicite digitale', 'media buyer', 'traffic manager'
+      'boucher', 'boucherie', 'charcutier', 'charcuterie', 'decoupe viande', 'viande',
+      'poissonnier', 'boulanger', 'boulangerie', 'patissier', 'patisserie',
+      'cuisinier', 'cuisiniere', 'chef cuisinier', 'commis de cuisine',
+      'serveur', 'serveuse', 'barman', 'traiteur', 'restauration', 'restaurant',
+      'plongeur', 'agroalimentaire', 'haccp', 'fast food'
     ],
     bodyKeywords: [
-      'community manager', 'community management', 'social media', 'calendrier editorial',
-      'animation des reseaux', 'gestion des reseaux sociaux', 'meta ads', 'facebook ads',
-      'tiktok', 'instagram', 'createur de contenu', 'creatrice de contenu',
-      'marketing digital', 'campagnes publicitaires', 'moderation des communautes'
+      'boucher', 'boucherie', 'charcutier', 'charcuterie', 'decoupe viande', 'decoupe de viande',
+      'viande', 'poissonnier', 'boulanger', 'boulangerie', 'patissier', 'patisserie',
+      'cuisinier', 'cuisiniere', 'chef cuisinier', 'commis de cuisine',
+      'serveur', 'serveuse', 'barman', 'traiteur', 'restauration', 'restaurant',
+      'plongeur', 'agroalimentaire', 'haccp', 'hygiene alimentaire', 'fast food'
     ]
   },
   {
-    id: 'wordpress-web',
-    label: 'WordPress & Sites Web',
-    shortLabel: 'WordPress',
-    icon: 'globe',
-    color: '#3C65F5',
+    id: 'commerce-vente',
+    label: 'Commerce, Vente & Client',
+    shortLabel: 'Commerce & Vente',
+    icon: 'briefcase',
+    color: '#2563EB',
     titleKeywords: [
-      'wordpress', 'woocommerce', 'elementor', 'webmaster', 'web designer',
-      'webdesigner', 'integrateur web', 'seo', 'shopify', 'prestashop'
+      'commercial', 'commerciale', 'vendeur', 'vendeuse', 'caissier', 'caissiere',
+      'teleconseiller', 'teleoperateur', 'conseiller client', 'service client',
+      'relation client', 'boutique', 'supermarche', 'rayon', 'distribution',
+      'prospection', 'business developer', 'agent commercial', 'responsable des ventes',
+      'merchandising', 'charge de clientele'
     ],
     bodyKeywords: [
-      'wordpress', 'woocommerce', 'elementor', 'webmaster', 'web designer',
-      'integrateur web', 'creation de site', 'refonte de site', 'administration de site',
-      'referencement naturel', 'optimisation seo', 'tunnels de vente', 'cms'
+      'commercial', 'commerciale', 'vendeur', 'vendeuse', 'caissier', 'caissiere',
+      'teleconseiller', 'teleoperateur', 'conseiller client', 'service client',
+      'relation client', 'boutique', 'supermarche', 'mise en rayon', 'distribution',
+      'prospection commerciale', 'business developer', 'agent commercial',
+      'responsable des ventes', 'merchandising', 'charge de clientele', 'portefeuille client'
     ]
   },
   {
-    id: 'ia-automatisation',
-    label: 'IA & Automatisation',
-    shortLabel: 'IA & Auto',
-    icon: 'cpu',
-    color: '#3C65F5',
+    id: 'btp-artisanat',
+    label: 'BTP, Artisanat & Maintenance',
+    shortLabel: 'BTP & Artisanat',
+    icon: 'cube',
+    color: '#B45309',
     titleKeywords: [
-      'intelligence artificielle', 'ia', 'ai', 'automatisation', 'automation',
-      'machine learning', 'deep learning', 'llm', 'n8n', 'zapier', 'chatbot',
-      'generative ai', 'ia generative', 'prompt engineer', 'no-code', 'nocode'
+      'macon', 'maconnerie', 'plombier', 'plomberie', 'electricien', 'electricite',
+      'menuisier', 'menuiserie', 'soudeur', 'soudure', 'peintre', 'carreleur',
+      'mecanicien', 'mecanique', 'frigoriste', 'climatisation', 'froid',
+      'maintenance', 'technicien de maintenance', 'conducteur de travaux',
+      'genie civil', 'btp', 'chantier', 'architecte', 'topographe',
+      'couturier', 'tailleur', 'coiffeur', 'coiffeuse', 'estheticienne'
     ],
     bodyKeywords: [
-      'intelligence artificielle', 'ia generative', 'generative ai', 'machine learning',
-      'deep learning', 'llm', 'chatgpt', 'openai', 'claude', 'n8n', 'zapier',
-      'make.com', 'power automate', 'automatisation des taches', 'automatisation des processus',
-      'assistant conversationnel', 'chatbot', 'agent ia', 'solutions ia', 'rag'
+      'macon', 'maconnerie', 'plombier', 'plomberie', 'sanitaire', 'electricien', 'electricite',
+      'menuisier', 'menuiserie', 'soudeur', 'soudure', 'peintre batiment', 'carreleur',
+      'mecanicien', 'mecanique', 'frigoriste', 'climatisation', 'froid industriel',
+      'technicien de maintenance', 'maintenance preventive', 'conducteur de travaux',
+      'genie civil', 'btp', 'chantier', 'architecte', 'topographe',
+      'couturier', 'tailleur', 'coiffeur', 'coiffeuse', 'estheticienne'
     ]
   },
   {
-    id: 'video-motion',
-    label: 'Montage Vidéo & Motion',
-    shortLabel: 'Vidéo & Motion',
-    icon: 'film-strip',
-    color: '#3C65F5',
+    id: 'transport-logistique',
+    label: 'Transport, Chauffeurs & Logistique',
+    shortLabel: 'Transport & Logistique',
+    icon: 'map-pin',
+    color: '#0E7490',
     titleKeywords: [
-      'montage video', 'monteur video', 'motion design', 'motion designer',
-      'after effects', 'premiere pro', 'graphiste', 'infographiste', 'infographie',
-      'designer digital', 'audiovisuel', 'videaste', 'youtube', 'studio graphique'
+      'chauffeur', 'conducteur', 'poids lourd', 'livreur', 'coursier',
+      'logistique', 'logisticien', 'magasinier', 'cariste', 'gestionnaire de stock',
+      'transitaire', 'transit', 'declarant en douane', 'douane', 'supply chain',
+      'approvisionnement', 'flotte', 'transport', 'permis b', 'permis c', 'permis d'
     ],
     bodyKeywords: [
-      'montage video', 'monteur video', 'motion design', 'after effects',
-      'premiere pro', 'capcut', 'graphiste', 'infographiste', 'infographie',
-      'audiovisuel', 'tournage', 'reels', 'shorts', 'youtube', 'studio graphique',
-      'creation de visuels', 'retouche photo', 'canva'
+      'chauffeur', 'conducteur', 'poids lourd', 'livreur', 'coursier',
+      'logistique', 'logisticien', 'magasinier', 'cariste', 'gestionnaire de stock',
+      'gestion des stocks', 'transitaire', 'transit', 'declarant en douane', 'douane',
+      'supply chain', 'approvisionnement', 'gestion de flotte', 'transport de marchandises',
+      'permis b', 'permis c', 'permis d', 'livraison'
     ]
   },
   {
-    id: 'dev-apps',
-    label: 'Développement Apps & Web',
-    shortLabel: 'Dev Apps',
+    id: 'sante-social',
+    label: 'Santé, Pharmacie & Social',
+    shortLabel: 'Santé & Social',
+    icon: 'seal-check',
+    color: '#059669',
+    titleKeywords: [
+      'infirmier', 'infirmiere', 'aide soignant', 'aide-soignant', 'medecin', 'docteur',
+      'pharmacien', 'pharmacienne', 'preparateur en pharmacie', 'delegue medical',
+      'sage femme', 'sage-femme', 'laborantin', 'biologiste', 'dentiste',
+      'kinesitherapeute', 'nutritionniste', 'sante', 'clinique', 'hopital',
+      'travailleur social', 'assistant social'
+    ],
+    bodyKeywords: [
+      'infirmier', 'infirmiere', 'soins infirmiers', 'aide soignant', 'aide-soignant',
+      'medecin', 'docteur', 'pharmacien', 'pharmacienne', 'preparateur en pharmacie',
+      'delegue medical', 'sage femme', 'sage-femme', 'laborantin', 'biologiste',
+      'dentiste', 'kinesitherapeute', 'nutritionniste', 'sante publique', 'clinique',
+      'hopital', 'officine', 'travailleur social', 'assistant social', 'patients'
+    ]
+  },
+  {
+    id: 'data-finance',
+    label: 'Finance, Compta & Data',
+    shortLabel: 'Finance & Data',
+    icon: 'chart-bar',
+    color: '#0F766E',
+    titleKeywords: [
+      'comptable', 'comptabilite', 'aide comptable', 'auditeur', 'audit',
+      'controleur de gestion', 'controle de gestion', 'finance', 'financier',
+      'tresorier', 'banque', 'microfinance', 'assurance', 'caissier principal',
+      'fiscaliste', 'syscohada', 'sage', 'power bi', 'powerbi', 'data analyst',
+      'data scientist', 'data engineer', 'excel', 'sql', 'reporting',
+      'business intelligence', 'analyste'
+    ],
+    bodyKeywords: [
+      'comptable', 'comptabilite', 'aide comptable', 'auditeur', 'audit financier',
+      'controleur de gestion', 'controle de gestion', 'finance', 'financier',
+      'tresorier', 'tresorerie', 'banque', 'microfinance', 'assurance',
+      'caissier principal', 'fiscaliste', 'declarations fiscales', 'rapprochements bancaires',
+      'syscohada', 'sage', 'power bi', 'powerbi', 'power platform', 'data analyst',
+      'data scientist', 'data engineer', 'excel avance', 'sql', 'reporting financier',
+      'business intelligence', 'tableaux de bord', 'tableau de bord', 'base de donnees'
+    ]
+  },
+  {
+    id: 'admin-rh-juridique',
+    label: 'Administration, RH & Juridique',
+    shortLabel: 'Admin, RH & Droit',
+    icon: 'file-text',
+    color: '#4338CA',
+    titleKeywords: [
+      'assistant administratif', 'assistante administrative', 'assistant de direction',
+      'assistante de direction', 'secretaire', 'secretariat', 'ressources humaines',
+      'charge rh', 'responsable rh', 'recruteur', 'gestionnaire de paie',
+      'juriste', 'juridique', 'avocat', 'notaire', 'accueil', 'receptionniste',
+      'standardiste', 'archiviste', 'operateur de saisie', 'office manager'
+    ],
+    bodyKeywords: [
+      'assistant administratif', 'assistante administrative', 'assistant de direction',
+      'assistante de direction', 'secretaire', 'secretariat', 'ressources humaines',
+      'charge rh', 'responsable rh', 'recruteur', 'gestionnaire de paie', 'gestion de la paie',
+      'juriste', 'juridique', 'droit bancaire', 'droit des affaires', 'avocat', 'notaire',
+      'accueil physique', 'receptionniste', 'standardiste', 'archiviste',
+      'operateur de saisie', 'office manager', 'gestion administrative'
+    ]
+  },
+  {
+    id: 'tech-dev-ia',
+    label: 'Tech, Dev, Web & IA',
+    shortLabel: 'Tech, Web & IA',
     icon: 'code',
     color: '#3C65F5',
     titleKeywords: [
-      'developpeur', 'developer', 'full stack', 'fullstack', 'front-end', 'frontend',
-      'back-end', 'backend', 'software engineer', 'ingenieur logiciel', 'programmeur',
-      'flutter', 'react', 'angular', 'vue.js', 'node.js', 'laravel', 'php', 'python',
-      'java', '.net', 'application mobile', 'technicien it', 'responsable informatique',
-      'expert informatique'
+      'developpeur', 'developer', 'full stack', 'fullstack', 'frontend', 'front-end',
+      'backend', 'back-end', 'software engineer', 'ingenieur logiciel', 'wordpress',
+      'woocommerce', 'webmaster', 'web designer', 'webdesigner', 'integrateur web',
+      'informatique', 'technicien it', 'administrateur systeme', 'reseau', 'cloud',
+      'cybersecurite', 'intelligence artificielle', 'ia', 'ai', 'automatisation',
+      'n8n', 'zapier', 'python', 'javascript', 'react', 'flutter', 'php', 'laravel',
+      'java', 'devops', 'erp', 'elementor', 'shopify', 'prestashop'
     ],
     bodyKeywords: [
       'developpeur', 'developpement web', 'developpement d applications', 'application mobile',
-      'full stack', 'fullstack', 'javascript', 'typescript', 'react', 'vue.js', 'angular',
-      'flutter', 'node.js', 'laravel', 'symfony', 'django', 'spring boot', 'php',
-      'python', 'html', 'css', 'integration api', 'architecture logicielle'
+      'full stack', 'fullstack', 'frontend', 'backend', 'software engineer',
+      'wordpress', 'woocommerce', 'elementor', 'webmaster', 'web designer', 'integrateur web',
+      'informatique', 'technicien it', 'administrateur systeme', 'administrateur reseau',
+      'cloud', 'cybersecurite', 'intelligence artificielle', 'ia generative', 'generative ai',
+      'agent ia', 'solutions ia', 'machine learning', 'deep learning', 'llm', 'rag',
+      'automatisation', 'n8n', 'zapier', 'make.com', 'power automate', 'chatbot',
+      'python', 'javascript', 'typescript', 'react', 'flutter', 'php', 'laravel',
+      'java', 'devops', 'erp', 'integration api', 'creation de site', 'refonte de site'
     ]
   },
   {
-    id: 'data-bi',
-    label: 'Data, Excel & Power BI',
-    shortLabel: 'Data & BI',
-    icon: 'chart-bar',
-    color: '#3C65F5',
+    id: 'marketing-media',
+    label: 'Marketing, Social & Créa',
+    shortLabel: 'Marketing & Créa',
+    icon: 'megaphone',
+    color: '#7C3AED',
     titleKeywords: [
-      'power bi', 'powerbi', 'power platform', 'data scientist', 'data analyst',
-      'data engineer', 'data officer', 'head of data', 'base de donnees',
-      'business intelligence', 'analyste de donnees', 'controleur de gestion',
-      'controle de gestion', 'excel', 'sql', 'bi'
+      'community manager', 'community management', 'social media', 'reseaux sociaux',
+      'marketing', 'marketing digital', 'communication', 'charge de communication',
+      'createur de contenu', 'creatrice de contenu', 'content creator', 'tiktok',
+      'instagram', 'meta ads', 'publicite', 'seo', 'graphiste', 'infographiste',
+      'designer', 'montage video', 'monteur video', 'motion design', 'motion designer',
+      'after effects', 'premiere pro', 'audiovisuel', 'photographe', 'videaste',
+      'journaliste', 'redacteur'
     ],
     bodyKeywords: [
-      'power bi', 'powerbi', 'power platform', 'data scientist', 'data analyst',
-      'data engineer', 'business intelligence', 'tableaux de bord', 'tableau de bord',
-      'base de donnees', 'bases de donnees', 'excel avance', 'reporting financier',
-      'sql', 'pyspark', 'kpi', 'analyse de donnees'
+      'community manager', 'community management', 'social media', 'reseaux sociaux',
+      'calendrier editorial', 'marketing', 'marketing digital', 'charge de communication',
+      'createur de contenu', 'creatrice de contenu', 'content creator', 'tiktok',
+      'instagram', 'meta ads', 'facebook ads', 'publicite digitale', 'campagnes publicitaires',
+      'referencement naturel', 'optimisation seo', 'graphiste', 'infographiste', 'infographie',
+      'montage video', 'monteur video', 'motion design', 'after effects', 'premiere pro',
+      'capcut', 'canva', 'audiovisuel', 'photographe', 'videaste', 'journaliste', 'redacteur web'
     ]
   },
   {
-    id: 'polyvalent-digital',
-    label: 'Polyvalent, PME & Écoles',
-    shortLabel: 'Polyvalent',
-    icon: 'briefcase',
-    color: '#3C65F5',
+    id: 'education-formation',
+    label: 'Éducation, Écoles & Formation',
+    shortLabel: 'Éducation & Écoles',
+    icon: 'graduation-cap',
+    color: '#1D4ED8',
     titleKeywords: [
-      'polyvalent', 'polyvalente', 'assistant digital', 'assistant administratif',
-      'assistante', 'assistant', 'charge de communication', 'appui aux programmes',
-      'ecole', 'institut', 'support commercial', 'agent commercial', 'commerciale',
-      'teleconseiller', 'operateur de saisie', 'gestionnaire', 'coordinateur'
+      'enseignant', 'enseignante', 'professeur', 'formateur', 'formatrice',
+      'instituteur', 'institutrice', 'educateur', 'ecole', 'institut', 'universite',
+      'pedagogique', 'surveillant', 'directeur d ecole', 'tuteur',
+      'cours particuliers', 'responsable de formation', 'charge de formation'
     ],
     bodyKeywords: [
-      'polyvalent', 'polyvalente', 'appui administratif', 'appui aux programmes',
-      'ecole superieure', 'institut prive', 'support client', 'relation client',
-      'secretariat', 'back-office', 'gestion administrative', 'suivi commercial',
-      'couteau suisse', 'multitache'
+      'enseignant', 'enseignante', 'professeur', 'formateur', 'formatrice',
+      'instituteur', 'institutrice', 'educateur', 'ecole superieure', 'institut prive',
+      'universite', 'ingenierie pedagogique', 'suivi pedagogique', 'surveillant general',
+      'directeur d ecole', 'tuteur', 'cours particuliers', 'centre de formation',
+      'animation de formation', 'eleves', 'etudiants'
+    ]
+  },
+  {
+    id: 'hotellerie-tourisme',
+    label: 'Hôtellerie, Tourisme & Événements',
+    shortLabel: 'Hôtellerie & Tourisme',
+    icon: 'buildings',
+    color: '#BE185D',
+    titleKeywords: [
+      'hotel', 'hotellerie', 'receptionniste hotel', 'gouvernante', 'femme de chambre',
+      'valet de chambre', 'agent de voyage', 'billetterie', 'tourisme',
+      'guide touristique', 'evenementiel', 'hotesse', 'animation', 'hebergement'
+    ],
+    bodyKeywords: [
+      'hotel', 'hotellerie', 'receptionniste hotel', 'gouvernante', 'femme de chambre',
+      'valet de chambre', 'agent de voyage', 'billetterie', 'tourisme',
+      'guide touristique', 'evenementiel', 'hotesse d accueil', 'animation touristique',
+      'hebergement', 'reservation hoteliere'
+    ]
+  },
+  {
+    id: 'industrie-energie',
+    label: 'Industrie, Mines & Énergie',
+    shortLabel: 'Industrie & Énergie',
+    icon: 'cpu',
+    color: '#475569',
+    titleKeywords: [
+      'operateur de production', 'responsable production', 'ingenieur production',
+      'usine', 'industrie', 'industriel', 'qhse', 'hse', 'responsable qualite',
+      'controle qualite', 'securite industrielle', 'energie', 'solaire',
+      'photovoltaique', 'petrole', 'gaz', 'mine', 'minier', 'electro-mecanicien',
+      'electromecanicien', 'automaticien', 'ingenieur industriel', 'laboratoire industriel'
+    ],
+    bodyKeywords: [
+      'operateur de production', 'ligne de production', 'site de production',
+      'production industrielle', 'usine', 'industrie', 'industriel', 'qhse', 'hse',
+      'controle qualite', 'securite industrielle', 'energie renouvelable', 'solaire',
+      'photovoltaique', 'petrole', 'gaz', 'site minier', 'mine', 'minier',
+      'electro-mecanicien', 'electromecanicien', 'automaticien', 'ingenieur industriel',
+      'laboratoire industriel'
+    ]
+  },
+  {
+    id: 'agriculture-elevage',
+    label: 'Agriculture, Élevage & Pêche',
+    shortLabel: 'Agri, Élevage & Pêche',
+    icon: 'globe',
+    color: '#15803D',
+    titleKeywords: [
+      'agriculture', 'agricole', 'agronome', 'agronomie', 'ferme', 'elevage',
+      'aviculture', 'veterinaire', 'peche', 'halieutique', 'maraichage',
+      'horticulture', 'environnement', 'foresterie', 'agro-industrie'
+    ],
+    bodyKeywords: [
+      'agriculture', 'agricole', 'agronome', 'agronomie', 'ferme agricole', 'elevage',
+      'aviculture', 'veterinaire', 'peche', 'halieutique', 'maraichage',
+      'horticulture', 'gestion environnementale', 'protection de l environnement',
+      'foresterie', 'agro-industrie', 'cultures maraicheres'
+    ]
+  },
+  {
+    id: 'ong-projets',
+    label: 'ONG, Projets & Développement',
+    shortLabel: 'ONG & Projets',
+    icon: 'globe-hemisphere-west',
+    color: '#0369A1',
+    titleKeywords: [
+      'ong', 'humanitaire', 'chef de projet', 'coordinateur de projet',
+      'coordinateur programme', 'suivi evaluation', 'suivi-evaluation', 'bailleur',
+      'developpement communautaire', 'appui aux programmes', 'mobilisation',
+      'plaidoyer', 'association', 'fondation'
+    ],
+    bodyKeywords: [
+      'ong', 'humanitaire', 'chef de projet', 'coordinateur de projet',
+      'coordinateur programme', 'suivi evaluation', 'suivi-evaluation', 'bailleurs de fonds',
+      'bailleur', 'developpement communautaire', 'appui aux programmes',
+      'mobilisation communautaire', 'plaidoyer', 'association', 'fondation'
+    ]
+  },
+  {
+    id: 'services-polyvalent',
+    label: 'Services, Sécurité & Polyvalent',
+    shortLabel: 'Services & Polyvalent',
+    icon: 'sparkle',
+    color: '#6366F1',
+    titleKeywords: [
+      'polyvalent', 'polyvalente', 'multitache', 'agent de securite', 'vigile',
+      'gardien', 'agent d entretien', 'menage', 'femme de menage', 'nettoyage',
+      'nounou', 'garde d enfant', 'jardinier', 'concierge'
+    ],
+    bodyKeywords: [
+      'polyvalent', 'polyvalente', 'multitache', 'couteau suisse', 'agent de securite',
+      'vigile', 'gardien', 'gardiennage', 'agent d entretien', 'entretien des locaux',
+      'menage', 'femme de menage', 'nettoyage', 'nounou', 'garde d enfant',
+      'jardinier', 'concierge', 'appui administratif', 'appui operationnel', 'pme'
     ]
   }
 ];
 
 export const DEFAULT_USER_PROFILE = {
-  name: 'Profil Polyvalent Tech & Digital (Bac–Licence + Certifications)',
+  id: 'default',
+  name: 'Explorer tous les métiers',
+  isConfigured: false,
+  targetRole: '',           // Free-text job title/metier e.g. "Boucher", "Chauffeur", "Comptable"
+  preferredCity: '',        // e.g. "Dakar", "Thiès", "Saint-Louis", "Remote"
+  selectedDomains: [],      // Empty = neutral "all sectors" until user configures!
+  customSkills: [],
   fullName: '',
   phone: '',
   portfolioUrl: '',
-  selectedDomains: [
-    'community-social',
-    'wordpress-web',
-    'ia-automatisation',
-    'video-motion',
-    'dev-apps',
-    'data-bi',
-    'polyvalent-digital'
-  ],
-  customSkills: [
-    'IA', 'Automatisation', 'WordPress', 'After Effects', 'Montage vidéo',
-    'Community Manager', 'Power BI', 'Excel', 'Publicité', 'Applications'
-  ],
-  educationMode: 'bac-licence-certifs', // 'sans-diplome' | 'bac-licence-certifs' | 'master' | 'all'
+  educationMode: 'all',     // 'all' | 'sans-diplome' | 'bac-licence-certifs' | 'master'
   prioritizeCertifications: true,
-  prioritizePolyvalence: true,
-  preferredLocations: ['dakar', 'senegal', 'remote', 'international']
+  prioritizePolyvalence: false,
+  preferredLocations: ['senegal', 'remote']
 };
 
+const ROLE_SYNONYMS = {
+  boucher: ['boucher', 'boucherie', 'charcutier', 'charcuterie', 'decoupe', 'decoupe viande', 'viande', 'abattoir', 'traiteur'],
+  charcutier: ['charcutier', 'charcuterie', 'boucher', 'boucherie', 'viande', 'traiteur'],
+  boulanger: ['boulanger', 'boulangerie', 'patissier', 'patisserie', 'viennoiserie'],
+  patissier: ['patissier', 'patisserie', 'boulanger', 'boulangerie', 'viennoiserie', 'traiteur'],
+  cuisinier: ['cuisinier', 'cuisiniere', 'cuisine', 'chef', 'chef cuisinier', 'commis', 'commis de cuisine', 'restauration', 'traiteur'],
+  serveur: ['serveur', 'serveuse', 'barman', 'restaurant', 'restauration', 'service en salle'],
+  poissonnier: ['poissonnier', 'poissonnerie', 'marayeur', 'halieutique', 'peche', 'agroalimentaire'],
+  chauffeur: ['chauffeur', 'conducteur', 'livreur', 'coursier', 'permis', 'poids lourd', 'transport', 'flotte'],
+  conducteur: ['conducteur', 'chauffeur', 'livreur', 'poids lourd', 'permis', 'transport'],
+  livreur: ['livreur', 'coursier', 'chauffeur', 'livraison', 'transport', 'distribution'],
+  coursier: ['coursier', 'livreur', 'chauffeur', 'livraison'],
+  logisticien: ['logisticien', 'logistique', 'magasinier', 'cariste', 'gestionnaire de stock', 'supply chain', 'transitaire', 'transit'],
+  magasinier: ['magasinier', 'gestionnaire de stock', 'cariste', 'logistique', 'approvisionnement', 'entrepot'],
+  transitaire: ['transitaire', 'transit', 'declarant en douane', 'douane', 'logistique'],
+  plombier: ['plombier', 'plomberie', 'sanitaire', 'tuyauterie', 'maintenance'],
+  electricien: ['electricien', 'electricite', 'cablage', 'electromecanicien', 'electro-mecanicien', 'maintenance'],
+  macon: ['macon', 'maconnerie', 'carreleur', 'btp', 'chantier', 'genie civil'],
+  menuisier: ['menuisier', 'menuiserie', 'ebeniste', 'charpentier', 'btp'],
+  soudeur: ['soudeur', 'soudure', 'chaudronnier', 'metallier', 'maintenance'],
+  frigoriste: ['frigoriste', 'froid', 'climatisation', 'maintenance'],
+  mecanicien: ['mecanicien', 'mecanique', 'garage', 'maintenance', 'automobile', 'electromecanicien'],
+  coiffeur: ['coiffeur', 'coiffeuse', 'salon', 'esthetique', 'estheticienne'],
+  estheticienne: ['estheticienne', 'esthetique', 'coiffeur', 'coiffeuse', 'salon'],
+  couturier: ['couturier', 'couture', 'tailleur', 'confection', 'brodeur'],
+  tailleur: ['tailleur', 'couturier', 'couture', 'confection'],
+  infirmier: ['infirmier', 'infirmiere', 'soins', 'aide soignant', 'aide-soignant', 'clinique', 'hopital', 'sante'],
+  medecin: ['medecin', 'docteur', 'clinique', 'hopital', 'sante'],
+  pharmacien: ['pharmacien', 'pharmacienne', 'pharmacie', 'preparateur en pharmacie', 'delegue medical', 'sante'],
+  'sage femme': ['sage femme', 'sage-femme', 'clinique', 'hopital', 'sante', 'maternite'],
+  comptable: ['comptable', 'comptabilite', 'aide comptable', 'syscohada', 'sage', 'audit', 'finance', 'tresorier', 'fiscaliste'],
+  auditeur: ['auditeur', 'audit', 'comptable', 'controleur de gestion', 'finance'],
+  financier: ['financier', 'finance', 'comptable', 'tresorier', 'banque', 'controleur de gestion'],
+  vendeur: ['vendeur', 'vendeuse', 'commercial', 'commerciale', 'vente', 'boutique', 'caissier', 'caissiere', 'rayon'],
+  commercial: ['commercial', 'commerciale', 'vendeur', 'vendeuse', 'prospection', 'business developer', 'agent commercial', 'clientele'],
+  caissier: ['caissier', 'caissiere', 'caisse', 'encaissement', 'vendeur', 'boutique', 'supermarche'],
+  teleconseiller: ['teleconseiller', 'teleoperateur', 'conseiller client', 'service client', 'relation client'],
+  secretaire: ['secretaire', 'secretariat', 'assistant administratif', 'assistante administrative', 'assistant de direction', 'accueil', 'office manager'],
+  assistant: ['assistant', 'assistante', 'assistant administratif', 'assistant de direction', 'secretaire', 'office manager'],
+  rh: ['rh', 'ressources humaines', 'charge rh', 'responsable rh', 'recruteur', 'gestionnaire de paie'],
+  juriste: ['juriste', 'juridique', 'avocat', 'notaire', 'droit'],
+  gardien: ['gardien', 'vigile', 'securite', 'agent de securite', 'surveillance'],
+  vigile: ['vigile', 'gardien', 'agent de securite', 'securite', 'surveillance'],
+  menage: ['menage', 'femme de menage', 'agent d entretien', 'nettoyage', 'femme de chambre'],
+  nounou: ['nounou', 'garde d enfant', 'menage'],
+  enseignant: ['enseignant', 'enseignante', 'professeur', 'formateur', 'formatrice', 'instituteur', 'institutrice', 'educateur', 'ecole'],
+  professeur: ['professeur', 'enseignant', 'enseignante', 'formateur', 'ecole', 'universite'],
+  formateur: ['formateur', 'formatrice', 'enseignant', 'professeur', 'pedagogique', 'formation'],
+  instituteur: ['instituteur', 'institutrice', 'enseignant', 'ecole', 'educateur'],
+  developpeur: ['developpeur', 'developer', 'full stack', 'fullstack', 'frontend', 'backend', 'software engineer', 'web', 'wordpress', 'informatique'],
+  webmaster: ['webmaster', 'wordpress', 'woocommerce', 'web designer', 'integrateur web', 'seo'],
+  'community manager': ['community manager', 'community management', 'social media', 'reseaux sociaux', 'content creator', 'marketing digital'],
+  graphiste: ['graphiste', 'infographiste', 'designer', 'motion design', 'monteur video', 'audiovisuel'],
+  monteur: ['monteur', 'monteur video', 'montage video', 'videaste', 'motion design', 'after effects', 'premiere pro'],
+  data: ['data', 'data analyst', 'data scientist', 'data engineer', 'power bi', 'excel', 'sql', 'business intelligence'],
+  receptionniste: ['receptionniste', 'accueil', 'standardiste', 'hotel', 'hotellerie', 'hotesse'],
+  gouvernante: ['gouvernante', 'femme de chambre', 'hotel', 'hotellerie', 'hebergement'],
+  qhse: ['qhse', 'hse', 'qualite', 'securite industrielle', 'industrie', 'usine'],
+  agronome: ['agronome', 'agronomie', 'agriculture', 'agricole', 'ferme', 'elevage', 'maraichage'],
+  'chef de projet': ['chef de projet', 'coordinateur de projet', 'coordinateur programme', 'suivi evaluation', 'ong']
+};
+
+const ROLE_STOP_WORDS = new Set([
+  'de', 'du', 'des', 'la', 'le', 'les', 'en', 'et', 'ou', 'pour', 'sur', 'a', 'au', 'aux',
+  'd', 'l', 'un', 'une', 'par', 'avec', 'dans', 'chez',
+  'qualifie', 'qualifiee', 'senior', 'junior', 'confirme', 'confirmee',
+  'experimente', 'experimentee', 'debutant', 'debutante', 'polyvalent', 'polyvalente',
+  'hf', 'fh', 'h/f', 'f/h', 'stagiaire', 'stage', 'cdi', 'cdd'
+]);
+
+const ROLE_SHORT_ACRONYMS = new Set(['ia', 'ai', 'rh', 'it', 'bi']);
+
+const FEMININE_TO_MASCULINE_SUFFIXES = [
+  [/iere$/, 'ier'],       // infirmiere -> infirmier, cuisiniere -> cuisinier, caissiere -> caissier, couturiere -> couturier
+  [/euse$/, 'eur'],       // vendeuse -> vendeur, coiffeuse -> coiffeur, serveuse -> serveur
+  [/trice$/, 'teur'],     // formatrice -> formateur, institutrice -> instituteur, directrice -> directeur
+  [/ienne$/, 'ien'],      // pharmacienne -> pharmacien, electricienne -> electricien, mecanicienne -> mecanicien
+  [/ere$/, 'er'],         // boulangere -> boulanger, bouchere -> boucher
+  [/ante$/, 'ant'],       // enseignante -> enseignant, assistante -> assistant
+  [/ale$/, 'al']          // commerciale -> commercial
+];
+
 const SKILL_ALIAS_MAP = {
-  'ChatGPT / LLM': ['chatgpt', 'llm', 'claude', 'openai', 'rag', 'prompt', 'ia'],
-  'IA Générative': ['ia generative', 'intelligence artificielle', 'generative ai', 'outils ia', 'contenu ia', 'ia', 'ai'],
+  // Tech, Dev, Web, Data & Marketing
+  'ChatGPT / LLM': ['chatgpt', 'llm', 'claude', 'openai', 'rag', 'prompt'],
+  'IA Générative': ['ia generative', 'intelligence artificielle', 'generative ai', 'outils ia', 'contenu ia', 'agent ia'],
   'Community Management': ['community manager', 'community management', 'animation des reseaux', 'moderation'],
   'Social Media': ['social media', 'reseaux sociaux', 'calendrier editorial'],
-  'Montage Vidéo': ['montage video', 'monteur video', 'reels', 'shorts', 'video'],
-  'Publicité digitale': ['publicite', 'publicite digitale', 'meta ads', 'facebook ads', 'google ads', 'campagnes sponsorisees', 'ads'],
-  'Excel avancé': ['excel', 'excel avance', 'tableur', 'bureautique'],
-  'Développement Web': ['developpeur web', 'webmaster', 'site web', 'html', 'css'],
-  'Applications Mobiles': ['application mobile', 'app mobile', 'applications', 'flutter', 'react native'],
+  'Montage Vidéo': ['montage video', 'monteur video', 'reels', 'shorts'],
+  'Publicité digitale': ['publicite', 'publicite digitale', 'meta ads', 'facebook ads', 'google ads', 'campagnes sponsorisees'],
+  'Excel avancé': ['excel', 'excel avance', 'tableur'],
+  'Développement Web': ['developpeur web', 'webmaster', 'creation de site', 'refonte de site', 'html', 'css'],
+  'Applications Mobiles': ['application mobile', 'app mobile', 'flutter', 'react native'],
   'PHP / Laravel': ['php', 'laravel'],
   'Polyvalence': ['polyvalent', 'polyvalente', 'multitache', 'appui aux programmes'],
   'Reporting KPI': ['kpi', 'reporting', 'tableau de bord', 'tableaux de bord'],
   'Power BI': ['power bi', 'powerbi', 'dax'],
-  'Automatisation': ['automatisation', 'automation', 'workflow', 'workflows', 'no-code', 'nocode']
+  'Automatisation': ['automatisation', 'automation', 'workflow', 'workflows', 'no-code', 'nocode'],
+
+  // Restauration, Boucherie & Alimentation
+  'Boucherie & Découpe': ['boucher', 'boucherie', 'charcutier', 'charcuterie', 'decoupe viande', 'decoupe de viande', 'viande', 'abattoir'],
+  'Hygiène HACCP': ['haccp', 'hygiene alimentaire', 'normes d hygiene', 'chaine du froid', 'securite alimentaire'],
+  'Cuisine / Restauration': ['cuisinier', 'cuisiniere', 'chef cuisinier', 'commis de cuisine', 'restauration', 'traiteur'],
+  'Boulangerie / Pâtisserie': ['boulanger', 'boulangerie', 'patissier', 'patisserie', 'viennoiserie'],
+
+  // Commerce & Vente
+  'Vente & Conseil': ['vendeur', 'vendeuse', 'commercial', 'commerciale', 'prospection', 'conseiller client', 'service client', 'relation client', 'merchandising'],
+  'Caisse / Encaissement': ['caissier', 'caissiere', 'tenue de caisse', 'encaissement'],
+
+  // Transport & Logistique
+  'Permis B/C/D': ['permis b', 'permis c', 'permis d', 'permis poids lourd', 'permis de conduire', 'poids lourd'],
+  'Livraison / Logistique': ['livreur', 'coursier', 'livraison', 'logistique', 'logisticien', 'supply chain', 'flotte', 'chauffeur'],
+  'Gestion de stock': ['gestionnaire de stock', 'gestion de stock', 'gestion des stocks', 'magasinier', 'cariste', 'inventaire', 'approvisionnement'],
+  'Transit & Douane': ['transitaire', 'transit', 'declarant en douane', 'douane', 'dedouanement'],
+
+  // BTP, Artisanat & Maintenance
+  'Plomberie': ['plombier', 'plomberie', 'sanitaire', 'tuyauterie'],
+  'Électricité': ['electricien', 'electricite', 'cablage', 'electromecanicien', 'electro-mecanicien'],
+  'Soudure': ['soudeur', 'soudure', 'chaudronnier', 'metallier'],
+  'Menuiserie': ['menuisier', 'menuiserie', 'ebeniste', 'charpentier'],
+  'Mécanique': ['mecanicien', 'mecanique', 'garage', 'maintenance automobile', 'maintenance industrielle'],
+  'Froid & Climatisation': ['frigoriste', 'climatisation', 'froid industriel', 'froid commercial'],
+  'Maçonnerie / BTP': ['macon', 'maconnerie', 'btp', 'genie civil', 'conducteur de travaux', 'chantier', 'carreleur', 'topographe'],
+
+  // Finance, Compta, Admin & RH
+  'Comptabilité SYSCOHADA': ['syscohada', 'comptable', 'comptabilite', 'aide comptable', 'tenue comptable', 'fiscaliste', 'declarations fiscales', 'rapprochements bancaires'],
+  'Sage / Saari': ['sage', 'saari', 'sage 100', 'sage compta', 'sage paie'],
+  'Audit & Contrôle': ['auditeur', 'audit', 'controleur de gestion', 'controle de gestion', 'tresorier', 'tresorerie'],
+  'Ressources Humaines & Paie': ['ressources humaines', 'charge rh', 'responsable rh', 'gestionnaire de paie', 'recruteur', 'paie'],
+  'Secrétariat / Bureautique': ['secretaire', 'secretariat', 'assistant administratif', 'assistante administrative', 'assistant de direction', 'bureautique', 'pack office', 'operateur de saisie'],
+
+  // Santé, Industrie, Éducation, Hôtellerie, Sécurité, Agri, ONG
+  'Soins infirmiers': ['infirmier', 'infirmiere', 'aide soignant', 'aide-soignant', 'soins infirmiers', 'sage femme', 'sage-femme'],
+  'Pharmacie': ['pharmacien', 'pharmacienne', 'preparateur en pharmacie', 'delegue medical', 'officine', 'pharmacie'],
+  'QHSE': ['qhse', 'hse', 'securite industrielle', 'controle qualite'],
+  'Pédagogie / Formation': ['enseignant', 'enseignante', 'professeur', 'formateur', 'formatrice', 'instituteur', 'institutrice', 'pedagogique', 'educateur'],
+  'Hôtellerie / Accueil': ['hotellerie', 'hotel', 'receptionniste', 'gouvernante', 'femme de chambre', 'hotesse', 'billetterie', 'tourisme'],
+  'Sécurité / Gardiennage': ['agent de securite', 'vigile', 'gardien', 'gardiennage', 'surveillance'],
+  'Agronomie / Élevage': ['agronome', 'agronomie', 'agriculture', 'elevage', 'aviculture', 'maraichage', 'veterinaire', 'halieutique', 'peche'],
+  'Gestion de projet / ONG': ['chef de projet', 'coordinateur de projet', 'suivi evaluation', 'suivi-evaluation', 'humanitaire', 'bailleur', 'ong']
 };
 
 const SKILL_BANK = [
+  // Tous secteurs terrain & métiers essentiels
+  'Boucherie & Découpe', 'Hygiène HACCP', 'Cuisine / Restauration', 'Boulangerie / Pâtisserie',
+  'Vente & Conseil', 'Caisse / Encaissement',
+  'Permis B/C/D', 'Livraison / Logistique', 'Gestion de stock', 'Transit & Douane',
+  'Plomberie', 'Électricité', 'Soudure', 'Menuiserie', 'Mécanique', 'Froid & Climatisation', 'Maçonnerie / BTP',
+  'Comptabilité SYSCOHADA', 'Sage / Saari', 'Audit & Contrôle',
+  'Ressources Humaines & Paie', 'Secrétariat / Bureautique',
+  'Soins infirmiers', 'Pharmacie', 'QHSE',
+  'Pédagogie / Formation', 'Hôtellerie / Accueil', 'Sécurité / Gardiennage',
+  'Agronomie / Élevage', 'Gestion de projet / ONG',
+  // Tech, Digital, Data & Créa
   'WordPress', 'WooCommerce', 'Elementor', 'SEO',
   'Community Management', 'Social Media', 'TikTok', 'Instagram', 'Meta Ads', 'Publicité digitale',
   'Montage Vidéo', 'After Effects', 'Motion Design', 'Premiere Pro', 'CapCut', 'Canva',
@@ -189,7 +510,34 @@ const SKILL_BANK = [
 
 const EXTRA_CV_SKILLS = [
   'Figma', 'Photoshop', 'Illustrator', 'Google Analytics', 'TypeScript',
-  'Node.js', 'Flutter', 'Git', 'Notion', 'Shopify', 'PrestaShop', 'CRM'
+  'Node.js', 'Flutter', 'Git', 'Notion', 'Shopify', 'PrestaShop', 'CRM',
+  'AutoCAD', 'SAP', 'Coiffure', 'Couture', 'Conduite poids lourd'
+];
+
+const DIGITAL_DOMAINS = new Set(['tech-dev-ia', 'marketing-media', 'data-finance']);
+
+const SECTOR_PITCH_ANGLES = {
+  'restauration-alimentation': 'le respect strict des règles d’hygiène, la maîtrise des découpes et préparations, la rigueur au poste et le sens de l’accueil client',
+  'commerce-vente': 'l’accueil chaleureux, le conseil client, la tenue rigoureuse de caisse ou de rayon et l’atteinte des objectifs de vente',
+  'btp-artisanat': 'la maîtrise technique sur chantier ou en atelier, le respect des consignes de sécurité, les finitions soignées et la tenue des délais',
+  'transport-logistique': 'une conduite prudente et ponctuelle, la connaissance des itinéraires, le suivi rigoureux des livraisons et la bonne gestion des stocks',
+  'sante-social': 'la rigueur professionnelle, l’écoute bienveillante, le respect strict des protocoles d’hygiène et la confidentialité',
+  'data-finance': 'la fiabilité des chiffres, la rigueur analytique, le respect des échéances comptables ou financières et la clarté des reportings',
+  'admin-rh-juridique': 'le sens de l’organisation, la discrétion professionnelle, la gestion fluide des dossiers et une communication écrite soignée',
+  'tech-dev-ia': 'la conception de solutions fiables, la résolution méthodique des problèmes techniques et une livraison orientée résultats',
+  'marketing-media': 'la créativité orientée résultats, la maîtrise des formats éditoriaux ou visuels et le suivi précis de l’engagement',
+  'education-formation': 'le sens pédagogique, la capacité d’écoute, la clarté des explications et l’accompagnement bienveillant des apprenants',
+  'hotellerie-tourisme': 'le sens du service, une présentation soignée, la gestion fluide de l’accueil et la satisfaction client',
+  'industrie-energie': 'la rigueur opérationnelle, le respect absolu des normes QHSE, la fiabilité sur les équipements et l’esprit d’équipe',
+  'agriculture-elevage': 'la connaissance concrète du terrain, le suivi rigoureux des cultures ou élevages, l’endurance et le sens des responsabilités',
+  'ong-projets': 'la coordination rigoureuse sur le terrain, le suivi-évaluation structuré, le dialogue communautaire et le respect des livrables',
+  'services-polyvalent': 'la ponctualité, la polyvalence au quotidien, la discrétion et une grande fiabilité sur le terrain'
+};
+
+const SENEGAL_CITIES = [
+  'Dakar', 'Thiès', 'Thies', 'Saint-Louis', 'Mbour', 'Saly', 'Touba', 'Kaolack',
+  'Ziguinchor', 'Rufisque', 'Diamniadio', 'Pikine', 'Guédiawaye', 'Diourbel',
+  'Louga', 'Kolda', 'Tambacounda', 'Richard-Toll', 'Fatick', 'Matam', 'Kédougou', 'Sédhiou', 'Kaffrine'
 ];
 
 const MONTH_MAP = {
@@ -261,15 +609,139 @@ export function isDirectOfferUrl(url) {
   }
 }
 
-function matchesKeyword(normText, rawKw) {
+/**
+ * Indique si le profil utilisateur a été personnalisé (métier, secteurs ou compétences).
+ * Retourne false pour le profil neutre par défaut (exploration universelle de tous les métiers).
+ */
+export function isProfilePersonalized(profile) {
+  if (!profile || typeof profile !== 'object') return false;
+  return Boolean(
+    profile.isConfigured
+    || (typeof profile.targetRole === 'string' && profile.targetRole.trim().length > 0)
+    || (Array.isArray(profile.selectedDomains) && profile.selectedDomains.length > 0)
+    || (Array.isArray(profile.customSkills) && profile.customSkills.length > 0)
+  );
+}
+
+/**
+ * Étend un intitulé de métier libre (ex. "Boucher", "Chauffeur", "Infirmière", "Opticien")
+ * vers ses racines françaises et synonymes métier pour maximiser le rappel sans faux positifs.
+ */
+export function expandRoleTerms(roleText = '') {
+  const { direct, synonyms } = getRoleTermGroups(roleText);
+  return [...new Set([...direct, ...synonyms])];
+}
+
+function getRoleTermGroups(roleText = '') {
+  const norm = normalizeText(roleText);
+  if (!norm) return { direct: [], synonyms: [] };
+
+  const direct = [];
+  const synonyms = [];
+  const directSet = new Set();
+  const synSet = new Set();
+
+  const addDirect = (term) => {
+    const t = normalizeText(term);
+    if (!t || directSet.has(t)) return;
+    directSet.add(t);
+    direct.push(t);
+  };
+  const addSynonym = (term) => {
+    const t = normalizeText(term);
+    if (!t || directSet.has(t) || synSet.has(t)) return;
+    synSet.add(t);
+    synonyms.push(t);
+  };
+
+  // Segments séparés par / , & ou -
+  const segments = norm.split(/\s*(?:\/|,|&|\||;|\+)\s*/).map((s) => s.trim()).filter(Boolean);
+  for (const seg of segments) {
+    if (seg.length >= 2 && !ROLE_STOP_WORDS.has(seg)) {
+      addDirect(seg);
+    }
+  }
+  if (norm.length >= 2 && !ROLE_STOP_WORDS.has(norm)) {
+    addDirect(norm);
+  }
+
+  // Tokens significatifs + formes masculines/singulières
+  const rawTokens = norm.split(/[^a-z0-9-]+/).filter(Boolean);
+  const candidateKeys = new Set([norm, ...segments]);
+
+  for (const tok of rawTokens) {
+    if (ROLE_STOP_WORDS.has(tok)) continue;
+    if (tok.length >= 3 || ROLE_SHORT_ACRONYMS.has(tok)) {
+      addDirect(tok);
+      candidateKeys.add(tok);
+
+      // Singulier simple
+      if (tok.length > 4 && tok.endsWith('s') && !tok.endsWith('is') && !tok.endsWith('us')) {
+        const singular = tok.slice(0, -1);
+        addDirect(singular);
+        candidateKeys.add(singular);
+      }
+
+      // Formes féminines -> racine masculine
+      const stem = stemFrenchRoleToken(tok);
+      if (stem && stem !== tok) {
+        addDirect(stem);
+        candidateKeys.add(stem);
+      }
+    }
+  }
+
+  // Correspondance avec le dictionnaire de synonymes métiers
+  for (const key of candidateKeys) {
+    if (ROLE_SYNONYMS[key]) {
+      for (const s of ROLE_SYNONYMS[key]) addSynonym(s);
+    }
+  }
+  // Vérifier aussi les clés composées présentes dans la phrase (ex: "community manager", "chef de projet", "sage femme")
+  for (const [dictKey, dictSyns] of Object.entries(ROLE_SYNONYMS)) {
+    if (dictKey.includes(' ') && matchesKeyword(norm, dictKey)) {
+      addDirect(dictKey);
+      for (const s of dictSyns) addSynonym(s);
+    }
+  }
+
+  return { direct, synonyms };
+}
+
+function stemFrenchRoleToken(token) {
+  let base = token;
+  if (base.length > 4 && base.endsWith('s')) {
+    base = base.slice(0, -1);
+  }
+  for (const [rx, replacement] of FEMININE_TO_MASCULINE_SUFFIXES) {
+    if (base.length >= 5 && rx.test(base)) {
+      return base.replace(rx, replacement);
+    }
+  }
+  return base;
+}
+
+function matchesKeyword(normText, rawKw, domainId = '') {
   const nkw = normalizeText(rawKw);
   if (!nkw) return false;
+
+  // Gardes anti faux-positifs sur 2 mots ambigus en français
+  if (domainId === 'transport-logistique' && nkw === 'conducteur') {
+    return /(?:^|[^a-z0-9])conducteur(?!\s+de\s+travaux)(?:[^a-z0-9]|$)/i.test(normText);
+  }
+  if (domainId === 'restauration-alimentation' && nkw === 'serveur') {
+    if (/(?:administrateur|administration|maintenance|gestion|hebergement)\s+(?:de\s+|des\s+)?serveurs?/.test(normText)) {
+      return false;
+    }
+    return /(?:^|[^a-z0-9])serveur(?!\s+(?:linux|windows|web|sql|informatique|dedie|cloud|applicatif|d\s+application))(?:[^a-z0-9]|$)/i.test(normText);
+  }
+
   const boundaryPattern = `(^|[^a-z0-9])${escapeRegExp(nkw)}([^a-z0-9]|$)`;
   return new RegExp(boundaryPattern, 'i').test(normText);
 }
 
 /**
- * Détecte avec haute précision les domaines spécifiques d'une offre.
+ * Détecte avec haute précision les domaines spécifiques d'une offre parmi les 15 secteurs.
  */
 export function detectDomains(title = '', description = '') {
   const normTitle = normalizeText(title);
@@ -277,30 +749,39 @@ export function detectDomains(title = '', description = '') {
   const scored = [];
 
   for (const domain of DOMAIN_CATALOG) {
-    let score = 0;
-    const matchedTitle = (domain.titleKeywords || []).some((kw) => matchesKeyword(normTitle, kw));
-    if (matchedTitle) score += 4;
+    let titleHits = 0;
+    for (const kw of (domain.titleKeywords || [])) {
+      if (matchesKeyword(normTitle, kw, domain.id)) {
+        titleHits += 1;
+        if (titleHits >= 3) break;
+      }
+    }
 
     let bodyHits = 0;
     for (const kw of (domain.bodyKeywords || [])) {
-      if (matchesKeyword(normDesc, kw)) {
+      if (matchesKeyword(normDesc, kw, domain.id)) {
         bodyHits += 1;
         if (bodyHits >= 3) break;
       }
     }
-    score += bodyHits * 2;
+
+    const score = (titleHits > 0 ? 4 + (titleHits - 1) * 2 : 0) + bodyHits * 2;
 
     if (score >= 4) {
-      scored.push({ id: domain.id, score, titleHit: matchedTitle });
+      scored.push({ id: domain.id, score, titleHit: titleHits > 0, titleHits });
     }
   }
 
-  scored.sort((a, b) => (Number(b.titleHit) - Number(a.titleHit)) || (b.score - a.score));
+  scored.sort(
+    (a, b) => (Number(b.titleHit) - Number(a.titleHit))
+      || (b.titleHits - a.titleHits)
+      || (b.score - a.score)
+  );
   return scored.slice(0, 3).map((s) => s.id);
 }
 
 /**
- * Détecte les compétences clés mentionnées dans l'offre.
+ * Détecte les compétences clés mentionnées dans l'offre (couvre les 15 secteurs).
  */
 export function extractSkills(text = '', options = {}) {
   const maxSkills = Number.isInteger(options.maxSkills) ? options.maxSkills : 8;
@@ -312,7 +793,6 @@ export function extractSkills(text = '', options = {}) {
 
   for (const skill of bank) {
     const rawAliases = SKILL_ALIAS_MAP[skill] || [normalizeText(skill)];
-    // Exclure les alias trop courts ("ia", "ai") du matching générique pour éviter faux positifs
     const aliases = rawAliases.filter((a) => {
       const na = normalizeText(a);
       if (skill === 'ChatGPT / LLM' && na === 'ia') return false;
@@ -322,7 +802,8 @@ export function extractSkills(text = '', options = {}) {
     });
     const matched = aliases.some((a) => {
       const na = normalizeText(a);
-      if (na.length <= 3) {
+      if (!na) return false;
+      if (na.length <= 5) {
         return new RegExp(`(^|[^a-z0-9])${escapeRegExp(na)}([^a-z0-9]|$)`).test(norm);
       }
       return norm.includes(na);
@@ -344,7 +825,7 @@ export function detectEducationRequirements(text = '') {
     /portfolio|certif|experience pratique|realisation|projets concrets|autodidacte|competences prime|preuve|behance|github|reel|demo|prestation|freelance|stage/.test(norm);
 
   const explicitOpen =
-    /sans diplome|aucun diplome|diplome non exige|diplome non requis|pas de diplome|ouvert a tous|tous niveaux|autodidacte|competences prime|seules les competences|formation pratique/.test(norm);
+    /sans diplome|aucun diplome|diplome non exige|diplome non requis|pas de diplome|ouvert a tous|tous niveaux|autodidacte|competences prime|seules les competences|formation pratique|cap|bep|btp pratique/.test(norm);
 
   if (/(?:^|[^a-z])(?:bac\s*\+\s*5|master\s*[12]|master\s+(?:en|de|d'|specialise|professionnel)|ingenieur\s+diplome|diplome\s+d'ingenieur|doctorat|phd)(?:[^a-z]|$)/.test(norm)) {
     return {
@@ -373,7 +854,7 @@ export function detectEducationRequirements(text = '') {
   if (explicitOpen || portfolioOrCertifs) {
     return {
       level: 'sans-diplome',
-      label: 'Compétences & Portfolio prioritaires',
+      label: 'Compétences & Pratique prioritaires',
       certificationsAccepted: true,
       diplomaStrict: false
     };
@@ -397,13 +878,11 @@ export function parseFrenchDeadlineToIso(text, refDate = new Date()) {
 
   const ref = refDate instanceof Date && !Number.isNaN(refDate.getTime()) ? refDate : new Date();
 
-  // 1. Format ISO YYYY-MM-DD (éventuellement suivi d'une heure)
   const isoMatch = trimmed.match(/\b(\d{4})-(\d{1,2})-(\d{1,2})\b/);
   if (isoMatch) {
     return buildValidatedIsoDate(Number(isoMatch[1]), Number(isoMatch[2]), Number(isoMatch[3]));
   }
 
-  // 2. Format numérique JJ/MM/AAAA ou JJ-MM-AAAA ou JJ.MM.AAAA (ou année sur 2 chiffres)
   const slashMatch = trimmed.match(/\b(\d{1,2})[\/\-.](\d{1,2})[\/\-.](\d{2,4})\b/);
   if (slashMatch) {
     let year = Number(slashMatch[3]);
@@ -411,7 +890,6 @@ export function parseFrenchDeadlineToIso(text, refDate = new Date()) {
     return buildValidatedIsoDate(year, Number(slashMatch[2]), Number(slashMatch[1]));
   }
 
-  // 3. Format textuel français/anglais : "15 décembre 2026", "1er janv. 2027", "15 decembre"
   const norm = normalizeText(trimmed).replace(/\./g, ' ');
   const textDateMatch = norm.match(/\b(\d{1,2})(?:er|eme|e)?\s+([a-z]{3,12})(?:\s+(\d{4}))?\b/);
   if (textDateMatch) {
@@ -425,7 +903,6 @@ export function parseFrenchDeadlineToIso(text, refDate = new Date()) {
       if (!textDateMatch[3]) {
         const candMs = Date.UTC(year, month - 1, day);
         const refMs = Date.UTC(ref.getUTCFullYear(), ref.getUTCMonth(), ref.getUTCDate());
-        // Si la date sans année est passée depuis plus de 60 jours, projeter sur l'année suivante
         if ((refMs - candMs) > 60 * 86400000) {
           year += 1;
           return buildValidatedIsoDate(year, month, day);
@@ -435,7 +912,6 @@ export function parseFrenchDeadlineToIso(text, refDate = new Date()) {
     }
   }
 
-  // 4. Format anglais "December 15, 2026"
   const enMatch = norm.match(/\b([a-z]{3,12})\s+(\d{1,2})(?:st|nd|rd|th)?,?\s+(\d{4})\b/);
   if (enMatch) {
     const month = MONTH_MAP[enMatch[1]];
@@ -471,7 +947,6 @@ export function extractSalaryInfo(text = '') {
   const source = String(text || '');
   if (!source.trim()) return { raw: null, display: null, hasSalary: false };
 
-  // 1. Montants FCFA / XOF / CFA (fourchette ou montant unique)
   const fcfaRange = source.match(
     /(\d{1,3}(?:[\s.,]\d{3})+|\d{2,4}\s*k)\s*(?:[-–àa]|au)\s*(\d{1,3}(?:[\s.,]\d{3})+|\d{2,4}\s*k)\s*(?:f\.?\s*cfa|fcfa|xof|cfa)\b/i
   );
@@ -496,7 +971,6 @@ export function extractSalaryInfo(text = '') {
     };
   }
 
-  // 2. Montants EUR / €
   const eurRange = source.match(
     /(?:€\s*)?(\d{1,3}(?:[\s.,]\d{3})+|\d{2,5}\s*k?)\s*€?\s*(?:[-–àa]|to)\s*€?\s*(\d{1,3}(?:[\s.,]\d{3})+|\d{2,5}\s*k?)\s*(?:€|eur(?:os?)?)\b/i
   );
@@ -522,7 +996,6 @@ export function extractSalaryInfo(text = '') {
     };
   }
 
-  // 3. Montants USD / $
   const usdRange = source.match(
     /(?:\$\s*)?(\d{1,3}(?:[,\s.]\d{3})+|\d{2,5}\s*k?)\s*(?:[-–àa]|to)\s*\$?\s*(\d{1,3}(?:[,\s.]\d{3})+|\d{2,5}\s*k?)\s*(?:usd|\$)/i
   ) || source.match(
@@ -550,7 +1023,6 @@ export function extractSalaryInfo(text = '') {
     };
   }
 
-  // 4. Mentions qualitatives (rémunéré / indemnité) — exclure "non rémunéré"
   const norm = normalizeText(source);
   if (/\bnon\s+remuner/.test(norm) || /\bbenevole\b/.test(norm)) {
     return { raw: null, display: null, hasSalary: false };
@@ -585,12 +1057,10 @@ export function detectExperienceLevel(text = '') {
   const norm = normalizeText(text);
   if (!norm) return { id: 'non-precise', label: 'Expérience non précisée' };
 
-  // 1. Stage / Alternance (en évitant les formulations négatives "pas de stage")
   if (!/(?:pas de|hors|sans)\s+stage/.test(norm) && /\b(?:stage|stagiaire|alternance|apprenti|pre-?embauche|internship|intern)\b/.test(norm)) {
     return { id: 'stage', label: 'Stage / Alternance' };
   }
 
-  // 2. Nombre d'années d'expérience explicite (ex: "3 à 5 ans", "minimum 5 ans", "2 ans d'expérience")
   const yearsPatterns = [
     /(?:au moins|minimum|min\.?|plus de|\+)\s*(\d{1,2})\s*ans?\s*(?:d['’ ]?experience|d['’ ]?exp)/,
     /(\d{1,2})\s*(?:a|-|–)\s*(\d{1,2})\s*ans?\s*(?:d['’ ]?experience|d['’ ]?exp)/,
@@ -610,7 +1080,6 @@ export function detectExperienceLevel(text = '') {
     }
   }
 
-  // 3. Mots-clés d'ancienneté
   if (/\b(?:senior|lead|directeur|directrice|head of|principal|chef de departement)\b/.test(norm)) {
     return { id: 'senior', label: 'Senior (5+ ans)' };
   }
@@ -625,8 +1094,7 @@ export function detectExperienceLevel(text = '') {
 }
 
 /**
- * Radar Anti-Arnaques / Vigilance : détecte des signaux factuels fréquents sur les annonces douteuses
- * (frais de dossier, transfert Wave/Orange Money, promesses de gains rapides, annonce trop vague).
+ * Radar Anti-Arnaques / Vigilance : détecte des signaux factuels fréquents sur les annonces douteuses.
  * Ton neutre et factuel, jamais accusatoire.
  */
 export function detectRiskSignals(job = {}) {
@@ -637,30 +1105,25 @@ export function detectRiskSignals(job = {}) {
   const norm = normalizeText(fullText);
   const flags = [];
 
-  // 1. Frais d'inscription / dossier / paiement préalable
   if (/(?:frais de dossier|frais d'inscription|frais d inscription|frais d'adhesion|frais d adhesion|frais de candidature|frais de depot|frais d'enregistrement|paiement avant|payer avant|verser une somme|depot de garantie|caution a verser)/.test(norm)) {
     flags.push("Mention de frais de dossier ou de paiement préalable — un recrutement légitime ne demande pas de frais pour postuler.");
   }
 
-  // 2. Paiement via Wave / Orange Money / Free Money pour postuler ou valider un dossier
   if (/(?:wave|orange money|free money|mobile money|western union|ria)[^.!?\n]{0,55}(?:postuler|inscri|dossier|frais|envoyer|verser|valider|confirmer|depot)|(?:postuler|inscri|dossier|frais|verser|valider)[^.!?\n]{0,55}(?:wave|orange money|free money|mobile money)/.test(norm)) {
     flags.push("Référence à un transfert Wave / Orange Money dans le processus de candidature — vérifiez l'employeur avant tout envoi.");
   }
 
-  // 3. Promesses irréalistes de gains rapides sans expérience
   const hasQuickGainPhrase = /(?:gain|gagner|revenu)s?\s+(?:rapide|facile|garanti|immediat)/.test(norm)
-    || /(?:\d[\d\s.,]{4,}\s*(?:fcfa|cfa|xof|f)\s*(?:par jour|\/jour|par semaine|\/semaine))/.test(norm) && /(?:sans experience|sans diplome|depuis votre telephone|a domicile|travail facile)/.test(norm)
+    || (/(?:\d[\d\s.,]{4,}\s*(?:fcfa|cfa|xof|f)\s*(?:par jour|\/jour|par semaine|\/semaine))/.test(norm) && /(?:sans experience|sans diplome|depuis votre telephone|a domicile|travail facile)/.test(norm))
     || /(?:gagnez|gagner)\s+(?:jusqu'a\s*)?\d[\d\s.,]{4,}\s*(?:fcfa|cfa|xof|f)?\s*(?:par semaine|par jour)/.test(norm);
   if (hasQuickGainPhrase) {
     flags.push("Promesse de gains rapides ou élevés sans prérequis précis — prenez le temps de vérifier l'activité réelle.");
   }
 
-  // 4. Demande prématurée de pièce d'identité / RIB par messagerie
   if (/(?:photo|copie|scan)\s+(?:de\s+)?(?:votre\s+|la\s+)?(?:cni|carte d'identite|carte d identite|passeport|rib|carte bancaire)[^.!?\n]{0,40}(?:whatsapp|avant entretien|pour valider|par mail)/.test(norm)) {
     flags.push("Demande de pièce d'identité ou coordonnées bancaires dès le premier contact — privilégiez d'abord un entretien vérifié.");
   }
 
-  // 5. Description très courte (< 80 car.) + aucune entreprise identifiable + contact personnel (Gmail/WhatsApp)
   const cleanDescLen = desc.trim().length;
   const normCompany = normalizeText(company);
   const vagueCompany = !normCompany || /^(?:recruteur|confidentiel|inconnu|non precise|particulier|entreprise locale|societe de la place|recruteur \(post reseau social\)|recruteur local)$/.test(normCompany);
@@ -690,10 +1153,17 @@ export function getJobAgeDays(publishedAt, now = new Date()) {
 }
 
 /**
- * Calcule le score de priorité V2 (0 à 100), la ventilation, le salaire,
+ * Calcule le score V3 (0 à 99), la ventilation, matchesProfile, le salaire,
  * l'expérience, la date limite ISO et les signaux de vigilance.
+ * - Si le profil est personnalisé (targetRole, selectedDomains, customSkills ou isConfigured) :
+ *   score fortement personnalisé autour du métier recherché, secteurs, compétences et ville.
+ * - Sinon (visiteur neutre explorant tous les métiers) :
+ *   score qualité / opportunité universel et équitable (zéro biais Tech).
  */
 export function scoreJobForProfile(job, profile = DEFAULT_USER_PROFILE, now = new Date()) {
+  const safeProfile = profile && typeof profile === 'object' ? profile : DEFAULT_USER_PROFILE;
+  const personalized = isProfilePersonalized(safeProfile);
+
   const domains = detectDomains(job.title, job.description);
   const skills = job.skills && job.skills.length > 0
     ? job.skills
@@ -714,98 +1184,293 @@ export function scoreJobForProfile(job, profile = DEFAULT_USER_PROFILE, now = ne
   const deadlineIso = job.deadlineIso || parseFrenchDeadlineToIso(job.deadline, now);
   const daysUntilDeadline = computeDaysUntilDeadline(deadlineIso, now);
   const risk = detectRiskSignals(job);
-
-  // 1. Adéquation Domaines & Compétences (max 48 pts)
-  const selectedDomains = new Set(profile.selectedDomains || []);
-  const matchingDomains = domains.filter((d) => selectedDomains.has(d));
-  let domainScore = 0;
-  if (selectedDomains.size === 0) {
-    domainScore = 22;
-  } else if (matchingDomains.length >= 3) {
-    domainScore = 36;
-  } else if (matchingDomains.length === 2) {
-    domainScore = 34;
-  } else if (matchingDomains.length === 1) {
-    domainScore = 28;
-  } else {
-    domainScore = 2;
-  }
-
-  // Bonus mots-clés custom du profil (max 12 pts)
-  const customSkills = profile.customSkills || [];
-  const fullNorm = normalizeText(`${job.title} ${job.description} ${skills.join(' ')}`);
-  let customHits = 0;
-  for (const cs of customSkills) {
-    const ncs = normalizeText(cs);
-    if (!ncs) continue;
-    const matched = ncs.length <= 3
-      ? new RegExp(`(^|[^a-z0-9])${escapeRegExp(ncs)}([^a-z0-9]|$)`).test(fullNorm)
-      : fullNorm.includes(ncs);
-    if (matched) customHits += 1;
-  }
-  const skillBonus = Math.min(12, customHits * 4);
-  const domainAndSkills = Math.min(48, domainScore + skillBonus);
-
-  // 2. Accessibilité Diplôme / Certifications (max 22 pts)
-  let eduScore = 15;
-  const mode = profile.educationMode || 'bac-licence-certifs';
-  if (mode === 'bac-licence-certifs' || mode === 'sans-diplome') {
-    if (edu.level === 'sans-diplome' || edu.level === 'bac') {
-      eduScore = 20;
-    } else if (edu.level === 'licence') {
-      eduScore = edu.certificationsAccepted ? 19 : 14;
-    } else if (edu.level === 'non-precise') {
-      // Accessible mais non confirmé : score neutre (ne prend pas le bonus max sans-diplôme)
-      eduScore = 15;
-    } else if (edu.level === 'master') {
-      eduScore = edu.certificationsAccepted ? 10 : 3;
-    }
-  } else if (mode === 'master' || mode === 'all') {
-    eduScore = edu.level === 'non-precise' ? 16 : 20;
-  }
-
-  if (profile.prioritizeCertifications && edu.certificationsAccepted && edu.level !== 'non-precise') {
-    eduScore = Math.min(22, eduScore + 2);
-  }
-
-  // 3. Fraîcheur de l'offre (max 16 pts)
   const ageDays = getJobAgeDays(job.publishedAt, now);
-  let freshnessScore = 2;
-  if (ageDays <= 1) freshnessScore = 16;
-  else if (ageDays <= 3) freshnessScore = 14;
-  else if (ageDays <= 7) freshnessScore = 11;
-  else if (ageDays <= 14) freshnessScore = 8;
-  else if (ageDays <= 30) freshnessScore = 5;
 
-  if (daysUntilDeadline !== null && daysUntilDeadline < 0) {
-    freshnessScore = 0;
-  }
-
-  // 4. Bonus Polyvalence, Mode & Transparence (max 10 pts)
-  let contextScore = 2;
-  if (profile.prioritizePolyvalence && (matchingDomains.length >= 2 || /polyvalent|crea|multi|couteau suisse|pme|agence/.test(fullNorm))) {
-    contextScore += 4;
-  }
-  if (job.workMode === 'remote' || job.workMode === 'hybrid') {
-    contextScore += 3;
-  } else if (/dakar|senegal/.test(normalizeText(job.location))) {
-    contextScore += 2;
-  }
-  if (salary.hasSalary) {
-    contextScore += 1;
-  }
-  contextScore = Math.min(10, contextScore);
-
-  // 5. Enrichissement sémantique IA Hugging Face (0-100) si présent
   const hasHfSemantic = typeof job.hfSemanticMatch === 'number' && Number.isFinite(job.hfSemanticMatch);
   const hfClamped = hasHfSemantic ? Math.max(0, Math.min(100, Math.round(job.hfSemanticMatch))) : null;
 
-  const baseScore = domainAndSkills + eduScore + freshnessScore + contextScore;
+  let domainAndSkills = 0;
+  let eduScore = 15;
+  let freshnessScore = 2;
+  let contextScore = 2;
+  let matchesProfile = true;
+  let riskPenalty = 0;
+  const reasons = [];
+
+  if (personalized) {
+    const normTitle = normalizeText(job.title || '');
+    const normDesc = normalizeText(job.description || '');
+    const fullNorm = normalizeText(`${job.title || ''} ${job.description || ''} ${skills.join(' ')}`);
+
+    // 1A. Matching métier libre (targetRole)
+    const rawTargetRole = String(safeProfile.targetRole || '').trim();
+    const { direct: directRoleTerms, synonyms: synonymRoleTerms } = getRoleTermGroups(rawTargetRole);
+    let roleScore = 0;
+    let roleMatchKind = null;
+
+    if (rawTargetRole) {
+      const hasDirectTitle = directRoleTerms.some((t) => matchesKeyword(normTitle, t));
+      const hasSynonymTitle = !hasDirectTitle && synonymRoleTerms.some((t) => matchesKeyword(normTitle, t));
+      const hasDescRole = !hasDirectTitle && !hasSynonymTitle && (
+        directRoleTerms.some((t) => matchesKeyword(normDesc, t))
+        || synonymRoleTerms.some((t) => matchesKeyword(normDesc, t))
+      );
+
+      if (hasDirectTitle) {
+        roleScore = 22;
+        roleMatchKind = 'direct-title';
+      } else if (hasSynonymTitle) {
+        roleScore = 14;
+        roleMatchKind = 'synonym-title';
+      } else if (hasDescRole) {
+        roleScore = 10;
+        roleMatchKind = 'description';
+      }
+    }
+
+    // 1B. Matching secteurs ciblés
+    const selectedDomains = new Set(safeProfile.selectedDomains || []);
+    const selectedDomainMatches = domains.filter((d) => selectedDomains.has(d));
+
+    // Si seul targetRole est saisi, déduire le secteur implicite pour calibrer le score
+    const inferredDomains = (rawTargetRole && selectedDomains.size === 0)
+      ? new Set(detectDomains(rawTargetRole, expandRoleTerms(rawTargetRole).join(' ')))
+      : new Set();
+    const inferredMatches = domains.filter((d) => inferredDomains.has(d));
+
+    // 1C. Matching compétences custom
+    const customSkills = safeProfile.customSkills || [];
+    let customHits = 0;
+    for (const cs of customSkills) {
+      const ncs = normalizeText(cs);
+      if (!ncs) continue;
+      const matched = ncs.length <= 4
+        ? new RegExp(`(^|[^a-z0-9])${escapeRegExp(ncs)}([^a-z0-9]|$)`).test(fullNorm)
+        : fullNorm.includes(ncs);
+      if (matched) customHits += 1;
+    }
+    const skillBonus = Math.min(12, customHits * 4);
+
+    let domainScore = 0;
+    if (rawTargetRole) {
+      if (roleScore > 0) {
+        const anyDomainHit = selectedDomainMatches.length > 0 || inferredMatches.length > 0;
+        domainScore = anyDomainHit ? 20 : 12;
+      } else if (selectedDomainMatches.length >= 2) {
+        domainScore = 28;
+      } else if (selectedDomainMatches.length === 1) {
+        domainScore = 22;
+      } else if (inferredMatches.length >= 1) {
+        domainScore = 10;
+      } else {
+        domainScore = 2;
+      }
+      domainAndSkills = Math.min(48, roleScore + domainScore + skillBonus);
+    } else {
+      if (selectedDomains.size === 0) {
+        domainScore = customHits > 0 ? 24 : 20;
+      } else if (selectedDomainMatches.length >= 3) {
+        domainScore = 36;
+      } else if (selectedDomainMatches.length === 2) {
+        domainScore = 34;
+      } else if (selectedDomainMatches.length === 1) {
+        domainScore = 28;
+      } else {
+        domainScore = 2;
+      }
+      domainAndSkills = Math.min(48, domainScore + skillBonus);
+    }
+
+    // matchesProfile strict : true si targetRole matche OU un secteur sélectionné matche OU >=1 customSkill matche
+    const hasCriteria = Boolean(rawTargetRole || selectedDomains.size > 0 || customSkills.length > 0);
+    matchesProfile = !hasCriteria || roleScore > 0 || selectedDomainMatches.length > 0 || customHits >= 1;
+
+    // 2. Accessibilité Diplôme / Certifications (max 22 pts)
+    const mode = safeProfile.educationMode || 'all';
+    if (mode === 'bac-licence-certifs' || mode === 'sans-diplome') {
+      if (edu.level === 'sans-diplome' || edu.level === 'bac') {
+        eduScore = 20;
+      } else if (edu.level === 'licence') {
+        eduScore = edu.certificationsAccepted ? 19 : 14;
+      } else if (edu.level === 'non-precise') {
+        eduScore = 15;
+      } else if (edu.level === 'master') {
+        eduScore = edu.certificationsAccepted ? 10 : 3;
+      }
+    } else {
+      eduScore = edu.level === 'non-precise' ? 16 : 20;
+    }
+
+    if (safeProfile.prioritizeCertifications && edu.certificationsAccepted && edu.level !== 'non-precise') {
+      eduScore = Math.min(22, eduScore + 2);
+    }
+
+    // 3. Fraîcheur de l'offre (max 16 pts)
+    if (ageDays <= 1) freshnessScore = 16;
+    else if (ageDays <= 3) freshnessScore = 14;
+    else if (ageDays <= 7) freshnessScore = 11;
+    else if (ageDays <= 14) freshnessScore = 8;
+    else if (ageDays <= 30) freshnessScore = 5;
+    else freshnessScore = 2;
+
+    if (daysUntilDeadline !== null && daysUntilDeadline < 0) {
+      freshnessScore = 0;
+    }
+
+    // 4. Contexte : ville préférée, polyvalence, mode de travail, salaire (max 10 pts)
+    contextScore = 2;
+    const rawCity = String(safeProfile.preferredCity || safeProfile.city || '').trim();
+    const normCity = normalizeText(rawCity);
+    const normLoc = normalizeText(job.location || '');
+    let cityMatched = false;
+
+    if (normCity) {
+      const cityParts = normCity.split(/[/,-]+/).map((s) => s.trim()).filter(Boolean);
+      if ((normCity.includes('remote') || normCity.includes('teletravail')) && job.workMode === 'remote') {
+        contextScore += 4;
+        cityMatched = true;
+      } else if (cityParts.some((c) => normLoc.includes(c))) {
+        contextScore += 3;
+        cityMatched = true;
+      } else if (job.workMode === 'remote' || job.workMode === 'hybrid') {
+        contextScore += 2;
+      }
+    } else if (job.workMode === 'remote' || job.workMode === 'hybrid') {
+      contextScore += 3;
+    } else if (/dakar|senegal/.test(normLoc)) {
+      contextScore += 2;
+    }
+
+    if (safeProfile.prioritizePolyvalence && (selectedDomainMatches.length >= 2 || /polyvalent|crea|multi|couteau suisse|pme|agence/.test(fullNorm))) {
+      contextScore += 4;
+    }
+    if (salary.hasSalary) {
+      contextScore += 1;
+    }
+    contextScore = Math.min(10, contextScore);
+
+    // Raisons personnalisées
+    if (roleMatchKind) {
+      reasons.push(`Correspond à votre métier recherché (« ${rawTargetRole} »)`);
+    } else if (selectedDomainMatches.length >= 2 && safeProfile.prioritizePolyvalence) {
+      reasons.push(`Valorise votre polyvalence (${selectedDomainMatches.length} secteurs combinés)`);
+    } else if (selectedDomainMatches.length >= 1) {
+      const dObj = DOMAIN_CATALOG.find((d) => d.id === selectedDomainMatches[0]);
+      if (dObj) reasons.push(`Secteur ciblé : ${dObj.label}`);
+    }
+
+    if (cityMatched && rawCity) {
+      reasons.push(`Localisation alignée : ${rawCity}`);
+    }
+    if (hasHfSemantic && hfClamped >= 75) {
+      reasons.push(`Forte proximité sémantique IA (${hfClamped}%)`);
+    }
+    if (mode === 'bac-licence-certifs' || mode === 'sans-diplome') {
+      if (edu.level === 'sans-diplome' || edu.level === 'bac' || edu.level === 'licence') {
+        reasons.push(`Accessible sans Bac+5 (${edu.label})`);
+      } else if (edu.level === 'master' && edu.certificationsAccepted) {
+        reasons.push('Demande Bac+5 mais ouvert aux profils pratiques & certifiés');
+      }
+    }
+    if (daysUntilDeadline !== null && daysUntilDeadline < 0) {
+      reasons.push('Date limite dépassée — vérifiez si le poste reste ouvert');
+    } else if (daysUntilDeadline !== null && daysUntilDeadline <= 4) {
+      reasons.push(`Clôture imminente (J-${daysUntilDeadline}) — candidatez rapidement`);
+    } else if (ageDays <= 3) {
+      reasons.push('Offre très récente — postulez vite pour être parmi les premiers');
+    } else if (ageDays <= 7) {
+      reasons.push('Publiée cette semaine — toujours active');
+    }
+    if (job.workMode === 'remote') {
+      reasons.push('100% Télétravail accessible depuis le Sénégal');
+    } else if (job.workMode === 'hybrid') {
+      reasons.push('Format hybride flexible');
+    }
+  } else {
+    // MODE NEUTRE UNIVERSEL (visiteur public explorant tous les métiers sans biais Tech)
+    matchesProfile = true;
+
+    // 1. Complétude & qualité de l'offre (max 42 pts)
+    const descLen = String(job.description || '').trim().length;
+    const normComp = normalizeText(job.company || '');
+    const hasRealCompany = Boolean(normComp) && !/^(?:recruteur|confidentiel|inconnu|non precise|entreprise locale|societe de la place|recruteur \(post reseau social\))$/.test(normComp);
+    const hasDirectContactOrUrl = Boolean(job.applyEmail || job.applyPhone || isDirectOfferUrl(job.url));
+
+    domainAndSkills = 22;
+    if (descLen >= 110) domainAndSkills += 8;
+    else if (descLen >= 45) domainAndSkills += 4;
+    if (hasRealCompany) domainAndSkills += 4;
+    if (hasDirectContactOrUrl) domainAndSkills += 4;
+    if (domains.length >= 1) domainAndSkills += 4;
+    domainAndSkills = Math.min(42, domainAndSkills);
+
+    // 2. Accessibilité (max 22 pts)
+    if (edu.level === 'sans-diplome' || edu.level === 'bac') eduScore = 20;
+    else if (edu.level === 'licence') eduScore = 18;
+    else if (edu.level === 'non-precise') eduScore = 16;
+    else if (edu.level === 'master') eduScore = edu.certificationsAccepted ? 14 : 11;
+
+    if (edu.certificationsAccepted && edu.level !== 'non-precise') {
+      eduScore = Math.min(22, eduScore + 2);
+    }
+
+    // 3. Fraîcheur (max 22 pts)
+    if (ageDays <= 1) freshnessScore = 22;
+    else if (ageDays <= 3) freshnessScore = 19;
+    else if (ageDays <= 7) freshnessScore = 15;
+    else if (ageDays <= 14) freshnessScore = 10;
+    else if (ageDays <= 30) freshnessScore = 6;
+    else freshnessScore = 3;
+
+    if (daysUntilDeadline !== null && daysUntilDeadline < 0) {
+      freshnessScore = 0;
+    }
+
+    // 4. Transparence, contact direct & localisation (max 12 pts)
+    contextScore = 3;
+    if (salary.hasSalary) contextScore += 4;
+    if (job.applyEmail || job.applyPhone) contextScore += 2;
+    if (job.workMode === 'remote' || job.workMode === 'hybrid') {
+      contextScore += 2;
+    } else if (/senegal|dakar|thies|saint-louis|kaolack|ziguinchor|mbour|touba|diourbel|louga|kolda|tambacounda/.test(normalizeText(job.location || ''))) {
+      contextScore += 2;
+    }
+    contextScore = Math.min(12, contextScore);
+
+    if (risk.level === 'caution') {
+      riskPenalty = 10;
+    }
+
+    // Raisons neutres universelles
+    if (domains.length >= 1) {
+      const dObj = DOMAIN_CATALOG.find((d) => d.id === domains[0]);
+      if (dObj) reasons.push(`Secteur : ${dObj.label}`);
+    }
+    if (daysUntilDeadline !== null && daysUntilDeadline < 0) {
+      reasons.push('Date limite dépassée — vérifiez si le poste reste ouvert');
+    } else if (daysUntilDeadline !== null && daysUntilDeadline <= 4) {
+      reasons.push(`Clôture imminente (J-${daysUntilDeadline}) — candidatez rapidement`);
+    } else if (ageDays <= 3) {
+      reasons.push('Offre très récente — postulez rapidement');
+    } else if (ageDays <= 7) {
+      reasons.push('Publiée cette semaine');
+    }
+    if (salary.hasSalary) {
+      reasons.push(`Rémunération annoncée : ${salary.display}`);
+    } else if (job.workMode === 'remote') {
+      reasons.push('100% Télétravail accessible depuis le Sénégal');
+    } else if (edu.level === 'sans-diplome' || edu.level === 'bac') {
+      reasons.push(`Poste accessible (${edu.label})`);
+    } else if (job.applyEmail || job.applyPhone) {
+      reasons.push('Contact direct disponible pour postuler');
+    }
+  }
+
+  const baseScore = domainAndSkills + eduScore + freshnessScore + contextScore - riskPenalty;
   const blendedScore = hasHfSemantic
     ? Math.round(baseScore * 0.8 + hfClamped * 0.2)
     : baseScore;
 
-  // Score total borné 10-99
   const totalScore = Math.max(10, Math.min(99, Math.round(blendedScore)));
 
   let tier = { id: 'explore', label: 'À explorer', badgeClass: 'tier-explore', icon: 'bookmark-simple' };
@@ -815,41 +1480,6 @@ export function scoreJobForProfile(job, profile = DEFAULT_USER_PROFILE, now = ne
     tier = { id: 'high', label: 'Très recommandé', badgeClass: 'tier-high', icon: 'star' };
   } else if (totalScore >= 58) {
     tier = { id: 'good', label: 'Bon match', badgeClass: 'tier-good', icon: 'check-circle' };
-  }
-
-  // Raisons explicites affichées à l'utilisateur
-  const reasons = [];
-  if (matchingDomains.length >= 2) {
-    reasons.push(`Valorise ta polyvalence (${matchingDomains.length} domaines combinés)`);
-  } else if (matchingDomains.length === 1) {
-    const dObj = DOMAIN_CATALOG.find((d) => d.id === matchingDomains[0]);
-    if (dObj) reasons.push(`Cœur de cible : ${dObj.label}`);
-  }
-  if (hasHfSemantic && hfClamped >= 75) {
-    reasons.push(`Forte proximité sémantique IA (${hfClamped}%)`);
-  }
-  if (edu.level === 'sans-diplome' || edu.level === 'bac' || edu.level === 'licence') {
-    reasons.push(`Accessible avec Bac/Licence & certifications (${edu.label})`);
-  } else if (edu.level === 'non-precise') {
-    reasons.push('Diplôme non précisé — mise sur ton portfolio et tes résultats concrets');
-  } else if (edu.certificationsAccepted) {
-    reasons.push('Demande Bac+5 mais ouvert aux profils pratiques & portfolio solide');
-  } else {
-    reasons.push('Diplôme Bac+5 exigé — à tenter avec un portfolio percutant');
-  }
-  if (daysUntilDeadline !== null && daysUntilDeadline < 0) {
-    reasons.push('Date limite dépassée — vérifie si le poste reste ouvert');
-  } else if (daysUntilDeadline !== null && daysUntilDeadline <= 4) {
-    reasons.push(`Clôture imminente (J-${daysUntilDeadline}) — candidate sans attendre`);
-  } else if (ageDays <= 3) {
-    reasons.push('Offre très récente — postule vite pour passer dans les premiers CV');
-  } else if (ageDays <= 7) {
-    reasons.push('Publiée cette semaine — toujours chaude');
-  }
-  if (job.workMode === 'remote') {
-    reasons.push('100% Télétravail accessible depuis le Sénégal');
-  } else if (job.workMode === 'hybrid') {
-    reasons.push('Format hybride flexible');
   }
 
   return {
@@ -864,6 +1494,8 @@ export function scoreJobForProfile(job, profile = DEFAULT_USER_PROFILE, now = ne
     daysUntilDeadline,
     risk,
     ageDays,
+    matchesProfile,
+    isPersonalized: personalized,
     reasons: reasons.slice(0, 3),
     breakdown: {
       domainAndSkills,
@@ -908,16 +1540,18 @@ export function buildSmartSummary(job, analysis) {
   }
 
   const topSkills = (analysis.skills || []).slice(0, 5).join(', ');
+  const primaryDomain = DOMAIN_CATALOG.find((d) => d.id === analysis.domains?.[0]);
   const modeLabel = job.workMode === 'remote'
     ? 'en 100% télétravail'
     : job.workMode === 'hybrid'
       ? 'en format hybride'
       : `basé à ${job.location || 'Dakar, Sénégal'}`;
   const eduHint = analysis.education?.certificationsAccepted
-    ? 'Profil orienté compétences pratiques et certifications bienvenu.'
+    ? 'Profil orienté compétences pratiques et expérience terrain bienvenu.'
     : `Niveau annoncé : ${analysis.education?.label || 'à vérifier sur la fiche'}.`;
 
-  return `${job.company || 'Cette structure'} recrute un(e) ${job.title} (${modeLabel}, ${job.contractType || 'CDI / CDD'}). Compétences clés repérées : ${topSkills || 'polyvalence digitale et outils numériques'}. ${eduHint}`;
+  const fallbackFocus = primaryDomain ? primaryDomain.label : 'compétences terrain et polyvalence';
+  return `${job.company || 'Cette structure'} recrute un(e) ${job.title} (${modeLabel}, ${job.contractType || 'CDI / CDD'}). Compétences clés repérées : ${topSkills || fallbackFocus}. ${eduHint}`;
 }
 
 /**
@@ -1005,21 +1639,52 @@ export function computeSkillGap(jobSkills = [], userSkills = []) {
 }
 
 /**
- * Génère un message de candidature personnalisé multi-format ('email' | 'whatsapp' | 'linkedin').
- * Rétro-compatible : format par défaut = 'email'.
+ * Génère un message de candidature 100% dynamique selon le métier du candidat,
+ * ses compétences, les compétences de l'offre et le secteur du poste.
+ * Formats supportés : 'email' | 'whatsapp' | 'linkedin'.
  */
 export function generateApplicationPitch(job, analysis = {}, candidateContext = {}, format = 'email') {
   const fmt = ['email', 'whatsapp', 'linkedin'].includes(format) ? format : 'email';
   const fullName = String(candidateContext.fullName || '').trim() || '[Votre Prénom & Nom]';
   const phone = String(candidateContext.phone || '').trim() || '[Votre Téléphone / WhatsApp]';
-  const portfolioUrl = String(candidateContext.portfolioUrl || '').trim() || '[Lien Portfolio / LinkedIn]';
+  const hasPortfolio = Boolean(String(candidateContext.portfolioUrl || '').trim());
+  const portfolioUrl = String(candidateContext.portfolioUrl || '').trim();
 
-  const jobSkills = analysis.skills || [];
-  const gap = computeSkillGap(jobSkills, candidateContext.customSkills || []);
-  const highlightedSkills = (gap.matched.length > 0 ? gap.matched : jobSkills).slice(0, 4);
-  const matchedSkillsText = highlightedSkills.join(', ') || 'polyvalence digitale';
-  const candidateSkills = (candidateContext.customSkills || []).slice(0, 5).join(', ')
-    || 'IA & Automatisation, WordPress, Montage Vidéo / Motion Design, Social Media et Power BI / Excel';
+  const domains = (analysis.domains && analysis.domains.length > 0)
+    ? analysis.domains
+    : detectDomains(job.title || '', job.description || '');
+  const primaryDomainId = domains[0] || '';
+  const primaryDomainObj = DOMAIN_CATALOG.find((d) => d.id === primaryDomainId) || null;
+  const isDigitalSector = DIGITAL_DOMAINS.has(primaryDomainId);
+
+  const jobSkills = (analysis.skills && analysis.skills.length > 0)
+    ? analysis.skills
+    : extractSkills(`${job.title || ''} ${job.description || ''}`);
+  const userSkills = Array.isArray(candidateContext.customSkills)
+    ? candidateContext.customSkills.map((s) => String(s || '').trim()).filter(Boolean)
+    : [];
+
+  const gap = computeSkillGap(jobSkills, userSkills);
+  const highlightedSkills = (
+    gap.matched.length > 0
+      ? gap.matched
+      : (jobSkills.length > 0 ? jobSkills : userSkills)
+  ).slice(0, 4);
+
+  const matchedSkillsText = highlightedSkills.join(', ')
+    || (primaryDomainObj ? primaryDomainObj.shortLabel : 'les missions clés du poste');
+
+  const candidateRole = String(candidateContext.targetRole || '').trim();
+  const roleIntro = candidateRole
+    ? `En tant que ${candidateRole} opérationnel(le) et rigoureux(se)`
+    : (primaryDomainObj
+      ? `Professionnel(le) motivé(e) dans le domaine ${primaryDomainObj.label}`
+      : 'Candidat(e) rigoureux(se) et immédiatement opérationnel(le)');
+
+  const sectorAngle = SECTOR_PITCH_ANGLES[primaryDomainId]
+    || 'le sérieux, la rigueur au quotidien, le sens du service et l’engagement sur le terrain';
+
+  const strengthsList = (userSkills.length > 0 ? userSkills : highlightedSkills).slice(0, 5).join(', ');
 
   const hasNamedCompany = Boolean(job.company) && !/confidentiel|entreprise locale|société de la place|recruteur\s*\(/i.test(job.company);
   const greeting = hasNamedCompany
@@ -1027,16 +1692,21 @@ export function generateApplicationPitch(job, analysis = {}, candidateContext = 
     : 'Bonjour Madame, Monsieur,';
 
   if (fmt === 'whatsapp') {
-    const portfolioLine = candidateContext.portfolioUrl
-      ? `Portfolio / réalisations : ${portfolioUrl}`
-      : 'Je peux vous transmettre mon CV et des exemples concrets de mes réalisations dès maintenant.';
+    const proofLine = hasPortfolio
+      ? `Portfolio / références : ${portfolioUrl}`
+      : (isDigitalSector
+        ? 'Je peux vous transmettre mon CV et des exemples concrets de mes réalisations dès maintenant.'
+        : 'Je peux vous transmettre mon CV et mes références professionnelles dès maintenant.');
     const signOff = candidateContext.fullName
       ? `${fullName}${candidateContext.phone ? ` (${phone})` : ''}`
       : `${fullName} — ${phone}`;
+    const waPersona = candidateRole
+      ? `En tant que ${candidateRole} opérationnel(le) (${matchedSkillsText}), je suis disponible immédiatement.`
+      : `Profil opérationnel sur ${matchedSkillsText}, je suis disponible immédiatement pour ce poste.`;
 
     return `${greeting}
-Je vous contacte suite à votre offre de "${job.title}". Profil polyvalent et opérationnel sur ${matchedSkillsText}, j'ai déjà livré des projets concrets dans ces domaines.
-${portfolioLine}
+Je vous contacte suite à votre offre de "${job.title}". ${waPersona}
+${proofLine}
 Seriez-vous disponible pour un bref échange ? Merci, ${signOff}.`;
   }
 
@@ -1045,12 +1715,16 @@ Seriez-vous disponible pour un bref échange ? Merci, ${signOff}.`;
       ? `${String(job.title).slice(0, 45).trim()}...`
       : String(job.title || 'ce poste');
     const companyPart = hasNamedCompany ? ` chez ${job.company}` : '';
-    const topTwoSkills = highlightedSkills.slice(0, 2).join(' & ') || 'digital polyvalent';
+    const topTwoSkills = highlightedSkills.slice(0, 2).join(' & ')
+      || (primaryDomainObj ? primaryDomainObj.shortLabel : 'expérimenté');
+    const liPersona = candidateRole
+      ? `${candidateRole} (${topTwoSkills})`
+      : `Profil opérationnel (${topTwoSkills})`;
     const signer = candidateContext.fullName ? ` — ${fullName}` : '';
 
-    let note = `Bonjour, votre offre "${titleShort}"${companyPart} m'intéresse vivement. Profil opérationnel (${topTwoSkills}) avec réalisations concrètes, je serais ravi d'échanger avec vous.${signer}`;
+    let note = `Bonjour, votre offre "${titleShort}"${companyPart} m'intéresse vivement. ${liPersona}, disponible immédiatement, je serais ravi d'échanger avec vous.${signer}`;
     if (note.length > 289) {
-      note = `Bonjour, intéressé par le poste "${titleShort}"${companyPart}. Profil pratique (${topTwoSkills}), disponible pour échanger.${signer}`;
+      note = `Bonjour, intéressé par "${titleShort}"${companyPart}. ${liPersona}, disponible pour échanger.${signer}`;
     }
     if (note.length > 289) {
       note = `${note.slice(0, 286).trim()}...`;
@@ -1058,65 +1732,122 @@ Seriez-vous disponible pour un bref échange ? Merci, ${signOff}.`;
     return note;
   }
 
-  // Format par défaut : Email professionnel structuré
+  // Format Email professionnel structuré (100% adapté au métier et au secteur)
+  const sectorNameClause = primaryDomainObj ? ` dans le secteur ${primaryDomainObj.label}` : '';
+  const closingProof = strengthsList
+    ? `Vous trouverez ci-joint mon CV mettant en avant mes atouts clés (${strengthsList}). `
+    : 'Vous trouverez ci-joint mon CV détaillant mon parcours. ';
+  const trialText = isDigitalSector
+    ? 'Je suis disponible dès maintenant pour un échange rapide ou un test pratique.'
+    : 'Je suis disponible dès maintenant pour un entretien ou un essai pratique.';
+  const contactLine = hasPortfolio
+    ? `${phone} — ${portfolioUrl}`
+    : (isDigitalSector ? `${phone} — [Lien Portfolio / LinkedIn]` : phone);
+
   return `Objet : Candidature — ${job.title}
 
 ${greeting}
 
-Votre offre pour le poste de "${job.title}" a retenu toute mon attention. Profil résolument polyvalent et orienté résultats, je maîtrise directement les leviers recherchés : ${matchedSkillsText}.
+Votre offre pour le poste de "${job.title}" a retenu toute mon attention. ${roleIntro}, je maîtrise directement les compétences attendues : ${matchedSkillsText}.
 
-Au-delà de mes certifications, j'ai déjà conçu des solutions concrètes (applications dopées à l'IA, sites WordPress complets, campagnes digitales, montages vidéo et automatisations) qui me permettent d'être opérationnel immédiatement et d'apporter une vraie valeur ajoutée à votre équipe.
+Mon expérience pratique${sectorNameClause} repose sur des bases concrètes : ${sectorAngle}. Cela me permet d'être opérationnel(le) rapidement et d'apporter une vraie valeur ajoutée à votre équipe.
 
-Vous trouverez ci-joint mon CV ainsi que des exemples concrets de mes réalisations (${candidateSkills}). Je suis disponible dès maintenant pour un échange rapide ou un test pratique.
+${closingProof}${trialText}
 
 Bien cordialement,
 ${fullName}
-${phone} — ${portfolioUrl}`;
+${contactLine}`;
 }
 
 /**
- * Génère 3 questions d'entretien probables + conseil rapide selon les domaines & compétences du poste.
+ * Génère 3 questions d'entretien probables + conseil rapide adaptés aux 15 secteurs & compétences du poste.
  */
 export function generateInterviewQuestions(job = {}, analysis = {}) {
-  const domains = analysis.domains || detectDomains(job.title, job.description);
-  const skills = analysis.skills || extractSkills(`${job.title || ''} ${job.description || ''}`);
+  const domains = (analysis.domains && analysis.domains.length > 0)
+    ? analysis.domains
+    : detectDomains(job.title, job.description);
+  const skills = (analysis.skills && analysis.skills.length > 0)
+    ? analysis.skills
+    : extractSkills(`${job.title || ''} ${job.description || ''}`);
   const title = job.title || 'ce poste';
+  const primaryDomainId = domains[0] || '';
+  const isDigitalSector = DIGITAL_DOMAINS.has(primaryDomainId);
 
   const domainQuestionBank = {
-    'community-social': {
-      focus: 'Social Media & Acquisition',
-      question: `Comment structureriez-vous le calendrier éditorial et les campagnes social media des 30 premiers jours pour ${job.company || 'notre structure'} ?`,
-      tip: 'Préparez un mini-plan concret : 3 piliers de contenu, rythme de publication (TikTok/Instagram/LinkedIn) et 2 KPI suivis (portée, conversions).'
+    'restauration-alimentation': {
+      focus: 'Hygiène HACCP & Maîtrise Métier',
+      question: 'Comment assurez-vous le respect strict de la chaîne du froid, de l’hygiène (HACCP) et de la qualité des préparations ou découpes lors des pics d’affluence ?',
+      tip: 'Citez des réflexes concrets : contrôle des températures, nettoyage du plan de travail, gestion FIFO des stocks, réduction des pertes et accueil client.'
     },
-    'wordpress-web': {
-      focus: 'WordPress & Performance',
-      question: 'Comment sécurisez-vous, optimisez-vous la vitesse et gérez-vous le SEO technique d’un site WordPress en production ?',
-      tip: 'Citez une méthode claire : sauvegardes, cache/compression d’images, extensions minimales, balises Hn/métadonnées et suivi Search Console.'
+    'commerce-vente': {
+      focus: 'Vente, Conseil & Fidélisation',
+      question: `Un client hésite sur le prix ou la qualité d’un produit chez ${job.company || 'notre enseigne'} : comment menez-vous l’échange pour conclure la vente ?`,
+      tip: 'Montrez votre méthode : écoute des besoins, reformulation, mise en avant de la valeur du produit et suivi après-vente pour fidéliser.'
     },
-    'ia-automatisation': {
-      focus: 'IA & Automatisation',
-      question: 'Pouvez-vous présenter une automatisation ou un outil IA que vous avez construit et le temps concret qu’il a fait gagner ?',
-      tip: 'Utilisez le format Problème → Workflow (n8n/Make/API/LLM) → Résultat chiffré (heures gagnées, erreurs évitées).'
+    'btp-artisanat': {
+      focus: 'Technique, Sécurité & Délais',
+      question: 'Décrivez une intervention ou un chantier complexe que vous avez réalisé : comment avez-vous garanti la qualité des finitions et la sécurité ?',
+      tip: 'Détaillez le diagnostic initial, le choix des matériaux/outils, le respect des consignes de sécurité et la livraison dans les délais.'
     },
-    'video-motion': {
-      focus: 'Vidéo & Motion Design',
-      question: 'Quel est votre processus de montage pour livrer rapidement des vidéos courtes (Reels/TikTok) tout en gardant un rendu professionnel ?',
-      tip: 'Montrez 2 liens courts de votre portfolio et expliquez votre rythme (hook dans les 3 premières secondes, sous-titres dynamiques, exports adaptés).'
+    'transport-logistique': {
+      focus: 'Ponctualité, Sécurité & Stocks',
+      question: 'Comment organisez-vous vos tournées, livraisons ou mouvements de stock pour éviter les retards, erreurs ou avaries ?',
+      tip: 'Parlez de vérification avant départ (véhicule/documents/bons), d’anticipation du trafic à Dakar/régions et de suivi rigoureux des inventaires.'
     },
-    'dev-apps': {
-      focus: 'Développement & Architecture',
-      question: 'Parlez-nous d’un bug complexe ou d’une fonctionnalité critique que vous avez développée récemment : comment l’avez-vous testée et livrée ?',
-      tip: 'Expliquez votre démarche de débogage, la propreté du code, la gestion des erreurs et les tests réalisés avant la mise en ligne.'
+    'sante-social': {
+      focus: 'Protocoles & Prise en charge',
+      question: 'Comment gérez-vous une situation d’urgence ou un patient/bénéficiaire inquiet tout en respectant rigoureusement les protocoles médicaux et de confidentialité ?',
+      tip: 'Valorisez votre calme, le respect des procédures d’hygiène et de traçabilité, la communication claire et le travail en coordination avec l’équipe.'
     },
-    'data-bi': {
-      focus: 'Data, Excel & Power BI',
-      question: 'Comment transformez-vous un fichier brut et incohérent en un tableau de bord Power BI / Excel exploitable par la direction ?',
-      tip: 'Insistez sur le nettoyage de données (Power Query), le choix de 4 à 6 KPI décisionnels et la simplicité de lecture pour les non-techniciens.'
+    'data-finance': {
+      focus: 'Fiabilité Chiffrée & Reporting',
+      question: 'Comment garantissez-vous la fiabilité de vos écritures comptables, rapprochements ou tableaux de bord avant leur présentation à la direction ?',
+      tip: 'Expliquez vos contrôles croisés (SYSCOHADA, lettrage, nettoyage Power Query/Excel) et votre capacité à résumer 4 à 5 indicateurs clés.'
     },
-    'polyvalent-digital': {
-      focus: 'Organisation & Polyvalence',
-      question: 'Dans un poste polyvalent avec plusieurs urgences en parallèle, comment priorisez-vous vos tâches au quotidien ?',
-      tip: 'Décrivez un système simple (matrice urgence/impact, points rapides quotidiens, suivi écrit) illustré par une expérience concrète.'
+    'admin-rh-juridique': {
+      focus: 'Organisation & Confidentialité',
+      question: 'Comment organisez-vous le suivi de plusieurs dossiers administratifs, RH ou juridiques prioritaires avec des échéances serrées ?',
+      tip: 'Présentez votre méthode de classement, vos tableaux de suivi des échéances, votre rigueur rédactionnelle et votre sens de la confidentialité.'
+    },
+    'tech-dev-ia': {
+      focus: 'Technique, Fiabilité & Livraison',
+      question: 'Parlez-nous d’un projet technique, site web, outil ou automatisation que vous avez livré : comment avez-vous géré les bugs, la sécurité et les tests ?',
+      tip: 'Utilisez le format Problème → Solution technique → Résultat mesurable (temps gagné, performance, fiabilité en production).'
+    },
+    'marketing-media': {
+      focus: 'Création & Impact Mesurable',
+      question: `Comment structureriez-vous la stratégie éditoriale, visuelle ou vidéo des 30 premiers jours pour ${job.company || 'notre marque'} ?`,
+      tip: 'Proposez 3 piliers de contenu concrets, un rythme de publication réaliste et 2 indicateurs suivis (portée, demandes clients, conversions).'
+    },
+    'education-formation': {
+      focus: 'Pédagogie & Gestion de Groupe',
+      question: 'Comment adaptez-vous votre pédagogie face à des élèves ou apprenants ayant des niveaux et des rythmes d’apprentissage différents ?',
+      tip: 'Donnez un exemple concret d’exercice différencié, de suivi individuel et d’évaluation permettant de mesurer la progression.'
+    },
+    'hotellerie-tourisme': {
+      focus: 'Standards d’Accueil & Service',
+      question: 'Un client est mécontent de sa chambre, de sa réservation ou de son accueil : quelle est votre attitude étape par étape ?',
+      tip: 'Insistez sur le sourire, l’écoute sans interrompre, la proposition immédiate d’une solution concrète et le suivi pour vérifier sa satisfaction.'
+    },
+    'industrie-energie': {
+      focus: 'Production & Normes QHSE',
+      question: 'Que faites-vous si vous constatez une anomalie sur une machine, un équipement ou une consigne de sécurité pendant la production ?',
+      tip: 'Mettez en avant la sécurité prioritaire, l’arrêt/signalement selon la procédure QHSE, la traçabilité de l’incident et la proposition d’action corrective.'
+    },
+    'agriculture-elevage': {
+      focus: 'Suivi Terrain & Rendement',
+      question: 'Comment suivez-vous la santé des cultures ou du cheptel et comment anticipez-vous les aléas climatiques ou sanitaires ?',
+      tip: 'Appuyez-vous sur des exemples terrain : calendrier cultural/sanitaire, contrôle quotidien, gestion de l’eau/intrants et suivi des rendements.'
+    },
+    'ong-projets': {
+      focus: 'Coordination & Suivi-Évaluation',
+      question: 'Comment assurez-vous la coordination entre le terrain, les partenaires locaux et les exigences de reporting des bailleurs ?',
+      tip: 'Illustrez avec un projet concret : indicateurs de suivi-évaluation, écoute des bénéficiaires, gestion des imprévus et respect des délais.'
+    },
+    'services-polyvalent': {
+      focus: 'Fiabilité, Discrétion & Polyvalence',
+      question: 'Dans un poste de terrain avec plusieurs demandes simultanées, comment organisez-vous votre journée pour que rien ne soit oublié ?',
+      tip: 'Montrez votre sens des priorités, votre ponctualité, votre vigilance et votre capacité à rendre compte clairement à votre responsable.'
     }
   };
 
@@ -1128,32 +1859,32 @@ export function generateInterviewQuestions(job = {}, analysis = {}) {
     }
   }
 
-  // Question ciblée compétences / démonstration pratique
   if (skills.length > 0 && questions.length < 3) {
     const keySkills = skills.slice(0, 3).join(', ');
     questions.push({
-      focus: 'Cas pratique & Outils',
-      question: `Si nous vous confions un test pratique sur ${keySkills}, quelle réalisation de votre portfolio reflète le mieux votre niveau actuel ?`,
-      tip: `Gardez 2 ou 3 démonstrations prêtes à partager sur téléphone ou écran (captures, liens live ou vidéo de 60s) prouvant votre maîtrise de ${keySkills}.`
+      focus: 'Mise en situation pratique',
+      question: `Si nous vous proposons un essai pratique sur ${keySkills}, quelle réalisation ou expérience passée illustre le mieux votre savoir-faire ?`,
+      tip: isDigitalSector
+        ? `Gardez 2 ou 3 démonstrations prêtes à partager sur téléphone ou écran (captures, liens live ou fichiers) prouvant votre maîtrise de ${keySkills}.`
+        : `Préparez 2 exemples concrets tirés de vos expériences précédentes démontrant votre maîtrise pratique de ${keySkills}.`
     });
   }
 
-  // Compléter à exactement 3 questions avec des questions d'impact & adéquation au poste
   const fallbacks = [
     {
       focus: 'Prise de poste (30 jours)',
-      question: `Quelles seraient vos priorités lors de votre premier mois en tant que ${title} ?`,
-      tip: 'Montrez une approche structurée : 1) audit rapide des besoins, 2) quick win visible dès la 2e semaine, 3) reporting clair à la hiérarchie.'
+      question: `Quelles seraient vos priorités lors de vos premières semaines en tant que ${title} ?`,
+      tip: 'Montrez une approche structurée : 1) bien comprendre les habitudes et attentes de l’équipe, 2) être fiable dès les premiers jours, 3) proposer des améliorations simples.'
     },
     {
-      focus: 'Parcours & Autonomie',
-      question: 'Comment maintenez-vous vos compétences techniques à jour face à l’évolution rapide des outils digitaux et de l’IA ?',
-      tip: 'Mentionnez vos certifications, votre veille hebdomadaire et surtout comment vous appliquez immédiatement ce que vous apprenez sur de vrais projets.'
+      focus: 'Méthode & Fiabilité',
+      question: 'Comment réagissez-vous lorsque la charge de travail augmente soudainement ou qu’un imprévu survient ?',
+      tip: 'Donnez un exemple réel où vous êtes resté(e) calme, organisé(e) et efficace sous pression tout en prévenant votre équipe.'
     },
     {
-      focus: 'Valeur ajoutée',
-      question: 'Pourquoi devrions-nous choisir votre profil plutôt qu’un candidat au parcours plus académique ?',
-      tip: 'Valorisez votre polyvalence immédiate, votre vitesse d’exécution et vos preuves concrètes de résultats.'
+      focus: 'Motivation & Valeur ajoutée',
+      question: `Qu’est-ce qui vous motive à rejoindre ${job.company || 'notre équipe'} et qu’allez-vous nous apporter dès le premier mois ?`,
+      tip: 'Valorisez votre sérieux, votre disponibilité immédiate, votre savoir-faire terrain et votre envie de vous investir durablement.'
     }
   ];
 
@@ -1166,8 +1897,8 @@ export function generateInterviewQuestions(job = {}, analysis = {}) {
 }
 
 /**
- * Analyse 100% locale d'un texte de CV collé par le candidat.
- * Extrait compétences, domaines, niveau de diplôme et coordonnées (nom, tél, portfolio).
+ * Analyse 100% locale d'un texte de CV collé par le candidat (tous les 15 secteurs).
+ * Extrait compétences, domaines, suggestion de métier (targetRole), ville, diplôme et coordonnées.
  */
 export function analyzeCandidateCvText(cvText = '') {
   const raw = String(cvText || '').trim();
@@ -1175,26 +1906,27 @@ export function analyzeCandidateCvText(cvText = '') {
     return {
       skills: [],
       domains: [],
+      targetRole: '',
+      preferredCity: '',
       educationLevel: 'non-precise',
       educationLabel: 'Diplôme non précisé',
-      educationMode: 'bac-licence-certifs',
+      educationMode: 'all',
       contact: { fullName: '', email: '', phone: '', portfolioUrl: '' },
-      summary: 'Collez le texte de votre CV pour détecter automatiquement vos compétences et domaines.'
+      summary: 'Collez le texte de votre CV pour détecter automatiquement votre métier, vos compétences et vos secteurs.'
     };
   }
 
   const skills = extractSkills(raw, { maxSkills: 16, includeExtra: true });
   const norm = normalizeText(raw);
 
-  // Détection de domaines adaptée à un CV (1 mot-clé titre ou >= 2 bodyKeywords)
   const domainScores = [];
   for (const domain of DOMAIN_CATALOG) {
     let hits = 0;
     for (const kw of (domain.titleKeywords || [])) {
-      if (matchesKeyword(norm, kw)) hits += 2;
+      if (matchesKeyword(norm, kw, domain.id)) hits += 2;
     }
     for (const kw of (domain.bodyKeywords || [])) {
-      if (matchesKeyword(norm, kw)) hits += 1;
+      if (matchesKeyword(norm, kw, domain.id)) hits += 1;
     }
     if (hits >= 2) {
       domainScores.push({ id: domain.id, hits });
@@ -1203,13 +1935,12 @@ export function analyzeCandidateCvText(cvText = '') {
   domainScores.sort((a, b) => b.hits - a.hits);
   const domains = domainScores.slice(0, 5).map((d) => d.id);
 
-  // Niveau d'études
   const edu = detectEducationRequirements(raw);
   let educationMode = 'bac-licence-certifs';
   if (edu.level === 'master') educationMode = 'master';
   else if (edu.level === 'sans-diplome') educationMode = 'sans-diplome';
+  else if (edu.level === 'non-precise') educationMode = 'all';
 
-  // Extraction des coordonnées
   const emailMatch = raw.match(/[a-zA-Z0-9._%+-]+@[a-zA-Z0-9.-]+\.[a-zA-Z]{2,}/);
   const phoneMatch = raw.match(/(?:\+221|00221)[\s.-]*(?:7[05678][\s.-]*\d{3}[\s.-]*\d{2}[\s.-]*\d{2})|\b7[05678][\s.-]*\d{3}[\s.-]*\d{2}[\s.-]*\d{2}\b|\+\d{1,3}[\s.-]*\d{2,4}[\s.-]*\d{2,4}[\s.-]*\d{2,4}/);
 
@@ -1222,12 +1953,17 @@ export function analyzeCandidateCvText(cvText = '') {
   }
 
   const fullName = extractCandidateNameFromCv(raw);
+  const targetRole = extractCandidateRoleFromCv(raw, fullName, domains, skills);
+  const preferredCity = extractCityFromText(raw.split(/\r?\n/).slice(0, 8).join(' '));
 
-  const summary = `CV analysé : ${skills.length} compétence${skills.length > 1 ? 's' : ''} et ${domains.length} domaine${domains.length > 1 ? 's' : ''} détecté${domains.length > 1 ? 's' : ''} (${edu.label}).`;
+  const rolePart = targetRole ? `métier « ${targetRole} », ` : '';
+  const summary = `CV analysé : ${rolePart}${skills.length} compétence${skills.length > 1 ? 's' : ''} et ${domains.length} secteur${domains.length > 1 ? 's' : ''} détecté${domains.length > 1 ? 's' : ''} (${edu.label}).`;
 
   return {
     skills,
     domains,
+    targetRole,
+    preferredCity,
     educationLevel: edu.level,
     educationLabel: edu.label,
     educationMode,
@@ -1260,12 +1996,13 @@ export function analyzeRawJobPost(rawText, options = {}) {
   const isHybrid = /hybride|hybrid/i.test(text);
   const rawDeadline = deadlineMatch ? deadlineMatch[1].trim() : null;
   const deadlineIso = parseFrenchDeadlineToIso(rawDeadline);
+  const detectedCity = extractCityFromText(text);
 
   const job = {
     id: `custom-${Date.now()}`,
     title,
     company: options.company?.trim() || 'Recruteur (Post Réseau Social)',
-    location: options.location?.trim() || (isRemote ? 'Télétravail / Sénégal' : 'Dakar, Sénégal'),
+    location: options.location?.trim() || (isRemote ? 'Télétravail / Sénégal' : `${detectedCity || 'Dakar'}, Sénégal`),
     workMode: isRemote ? 'remote' : isHybrid ? 'hybrid' : 'onsite',
     contractType: detectContractType(text),
     source: options.source || 'Facebook / Réseau Social',
@@ -1308,10 +2045,12 @@ export function filterAndRankJobs(jobs, filters = {}, profile = DEFAULT_USER_PRO
     educationFilter = 'all', // 'all' | 'accessible' | 'no-master' | 'certifs-ok' | 'master'
     experienceFilter = 'all', // 'all' | 'stage' | 'junior' | 'confirme' | 'senior'
     onlyWithSalary = false,
+    onlyForProfile = false,
     sortBy = 'priority'     // 'priority' | 'recent' | 'deadline'
   } = filters;
 
   const normSearch = normalizeText(search);
+  const personalized = isProfilePersonalized(profile);
 
   const enriched = jobs.map((job) => {
     const analysis = scoreJobForProfile(job, profile, now);
@@ -1324,14 +2063,19 @@ export function filterAndRankJobs(jobs, filters = {}, profile = DEFAULT_USER_PRO
   });
 
   const filtered = enriched.filter((job) => {
-    const { ageDays, domains, education, experience, salary } = job._analysis;
+    const { ageDays, domains, education, experience, salary, matchesProfile } = job._analysis;
+
+    // 0. Filtre "Pour mon profil" (actif quand le profil est personnalisé)
+    if (onlyForProfile && personalized && !matchesProfile) {
+      return false;
+    }
 
     // 1. Période (jour / semaine / mois)
     if (timeframe === 'today' && ageDays > 1) return false;
     if (timeframe === 'week' && ageDays > 7) return false;
     if (timeframe === 'month' && ageDays > 31) return false;
 
-    // 2. Domaine
+    // 2. Domaine / Secteur
     if (domain !== 'all' && !domains.includes(domain)) return false;
 
     // 3. Modalité / Zone
@@ -1354,8 +2098,11 @@ export function filterAndRankJobs(jobs, filters = {}, profile = DEFAULT_USER_PRO
     if (educationFilter === 'certifs-ok' && !education.certificationsAccepted) {
       return false;
     }
+    if (educationFilter === 'master' && education.level !== 'master') {
+      return false;
+    }
 
-    // 6. Expérience & Salaire (filtres V2 optionnels)
+    // 6. Expérience & Salaire
     if (experienceFilter !== 'all' && experience.id !== experienceFilter) {
       return false;
     }
@@ -1365,8 +2112,11 @@ export function filterAndRankJobs(jobs, filters = {}, profile = DEFAULT_USER_PRO
 
     // 7. Recherche texte libre
     if (normSearch) {
+      const domainLabels = domains
+        .map((id) => DOMAIN_CATALOG.find((d) => d.id === id)?.label || '')
+        .join(' ');
       const haystack = normalizeText(
-        `${job.title} ${job.company} ${job.location} ${job.source} ${job.description} ${(job._analysis.skills || []).join(' ')}`
+        `${job.title} ${job.company} ${job.location} ${job.source} ${job.description} ${(job._analysis.skills || []).join(' ')} ${domainLabels}`
       );
       const terms = normSearch.split(' ').filter(Boolean);
       if (!terms.every((t) => haystack.includes(t))) return false;
@@ -1386,7 +2136,6 @@ export function filterAndRankJobs(jobs, filters = {}, profile = DEFAULT_USER_PRO
       if (rankA.time !== rankB.time) return rankA.time - rankB.time;
       return b._analysis.score - a._analysis.score;
     }
-    // Par défaut : Score de priorité décroissant, puis fraîcheur
     return b._analysis.score - a._analysis.score || a._analysis.ageDays - b._analysis.ageDays;
   });
 
@@ -1401,7 +2150,6 @@ function getDeadlineSortKey(job, now) {
   const days = computeDaysUntilDeadline(iso, now);
   const ts = new Date(`${iso}T00:00:00Z`).getTime();
   if (days !== null && days < 0) {
-    // Expirées après les offres en cours et sans date limite
     return { bucket: 2, time: -ts };
   }
   return { bucket: 0, time: ts };
@@ -1428,6 +2176,10 @@ function cleanMoneyNumber(rawNum) {
 function isSkillMatchedByUser(jobSkill, normUserSkills) {
   const normJob = normalizeText(jobSkill);
   const jobAliases = (SKILL_ALIAS_MAP[jobSkill] || [normJob]).map((a) => normalizeText(a));
+  // Garder 'ia' / 'ai' pour la comparaison userSkill <-> jobSkill (ex: userSkill "IA" matche "IA Générative")
+  if (jobSkill === 'IA Générative' && !jobAliases.includes('ia')) {
+    jobAliases.push('ia', 'ai');
+  }
 
   return normUserSkills.some((us) => {
     if (!us) return false;
@@ -1455,6 +2207,45 @@ function extractCandidateNameFromCv(raw) {
   return '';
 }
 
+function extractCandidateRoleFromCv(raw, fullName, domains, skills) {
+  const lines = raw.split(/\r?\n/).map((l) => l.trim()).filter(Boolean).slice(0, 6);
+  const normName = normalizeText(fullName || '');
+
+  for (const line of lines) {
+    const normLine = normalizeText(line);
+    if (!normLine || normLine === normName) continue;
+    if (/@|https?:\/\/|www\.|\+?\d{5,}|^(?:email|tel|telephone|portfolio|adresse|profil|competences|experience|formation)\s*:/i.test(line)) {
+      continue;
+    }
+    // Enlever la localisation éventuelle en fin de ligne ("— Dakar, Sénégal", "| Dakar")
+    const stripped = line
+      .split(/\s*[—–|]\s*/)[0]
+      .replace(/^[•\-–*#\s]+|[•\-–*#\s.,;]+$/g, '')
+      .trim();
+    if (stripped.length >= 3 && stripped.length <= 72) {
+      const matchedDoms = detectDomains(stripped, '');
+      if (matchedDoms.length > 0 || extractSkills(stripped, { includeExtra: true }).length > 0) {
+        return stripped;
+      }
+    }
+  }
+
+  if (skills.length > 0) return skills[0];
+  const domObj = DOMAIN_CATALOG.find((d) => d.id === domains[0]);
+  return domObj ? domObj.shortLabel : '';
+}
+
+function extractCityFromText(text = '') {
+  const norm = normalizeText(text);
+  if (!norm) return '';
+  for (const city of SENEGAL_CITIES) {
+    if (matchesKeyword(norm, city)) {
+      return city === 'Thies' ? 'Thiès' : city;
+    }
+  }
+  return '';
+}
+
 function detectContractType(text) {
   const norm = normalizeText(text);
   if (/\bcdi\b/.test(norm)) return 'CDI';
@@ -1468,7 +2259,7 @@ function detectContractType(text) {
 
 function mapEduLabel(level) {
   const map = {
-    'sans-diplome': 'Compétences & Portfolio prioritaires',
+    'sans-diplome': 'Compétences & Pratique prioritaires',
     'non-precise': 'Diplôme non précisé',
     bac: 'Bac / Bac+2',
     licence: 'Licence / Bac+3',

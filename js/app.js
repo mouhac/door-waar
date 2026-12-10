@@ -1,6 +1,8 @@
 import {
   DOMAIN_CATALOG,
   DEFAULT_USER_PROFILE,
+  isProfilePersonalized,
+  normalizeText,
   filterAndRankJobs,
   generateApplicationPitch,
   generateInterviewQuestions,
@@ -12,6 +14,21 @@ import {
   detectDomains,
   formatStructuredDescription
 } from './scoring.js';
+import {
+  PROFILES_STORAGE_KEY,
+  LEGACY_PROFILE_STORAGE_KEY,
+  PROFILE_PRESETS,
+  SENEGAL_CITIES,
+  createEmptyProfile,
+  createProfileFromPreset,
+  loadProfilesStore,
+  saveProfilesStore,
+  getActiveProfile,
+  setActiveProfile,
+  upsertProfile,
+  addNewProfile,
+  deleteProfile
+} from './profiles.js';
 import {
   buildOfferPermalink,
   buildFilterPermalink,
@@ -37,7 +54,8 @@ import { buildSocialRadarChannels } from './social-radar.js';
 import { iconSvg } from './icons.js';
 
 const STORAGE_KEYS = {
-  PROFILE: 'doorwaar_profile_v2',
+  PROFILES: PROFILES_STORAGE_KEY,
+  LEGACY_PROFILE: LEGACY_PROFILE_STORAGE_KEY,
   TRACKER: 'doorwaar_tracker_v2',
   IMPORTED: 'doorwaar_imported_v2',
   THEME: 'doorwaar_theme_v1',
@@ -46,18 +64,35 @@ const STORAGE_KEYS = {
 
 const PAGE_SIZE = 12;
 
+const PRESET_ICON_MAP = {
+  briefcase: 'briefcase',
+  utensils: 'storefront',
+  'shopping-bag': 'briefcase',
+  wrench: 'cube',
+  truck: 'map-pin',
+  'heart-pulse': 'seal-check',
+  calculator: 'chart-bar',
+  cpu: 'code'
+};
+
 const AVATAR_PALETTES = [
   '#3C65F5', '#0F8A5F', '#05264E', '#2563EB', '#0E7490', '#4338CA', '#B45309'
 ];
 
+const initialStore = loadProfilesStore(STORAGE_KEYS.PROFILES, STORAGE_KEYS.LEGACY_PROFILE);
+
 const state = {
   jobs: [],
   meta: null,
-  profile: mergeProfile(loadJson(STORAGE_KEYS.PROFILE, null)),
+  profilesStore: initialStore,
+  profile: syncProfileFields(getActiveProfile(initialStore)),
   tracker: normalizeTrackerMap(loadJson(STORAGE_KEYS.TRACKER, {})),
   importedJobs: loadJson(STORAGE_KEYS.IMPORTED, []),
   page: 1,
   viewMode: loadString(STORAGE_KEYS.VIEW_MODE, 'grid'),
+  categoriesExpanded: false,
+  sectorFilterQuery: '',
+  activeProfileTab: 'metier',
   openOfferId: null,
   activeModalId: null,
   lastFocusedElement: null,
@@ -69,6 +104,7 @@ const state = {
     source: 'all',
     educationFilter: 'all',
     sortBy: 'priority',
+    onlyForProfile: false,
     onlySaved: false,
     onlyFollowUp: false,
     showHidden: false
@@ -111,18 +147,53 @@ function saveString(key, value) {
   }
 }
 
-function mergeProfile(saved) {
+function syncProfileFields(raw) {
   const base = structuredClone(DEFAULT_USER_PROFILE);
-  if (!saved || typeof saved !== 'object') return base;
-  return {
+  if (!raw || typeof raw !== 'object') return base;
+  const preferredCity = typeof raw.preferredCity === 'string'
+    ? raw.preferredCity
+    : (typeof raw.city === 'string' ? raw.city : '');
+  const merged = {
     ...base,
-    ...saved,
-    fullName: typeof saved.fullName === 'string' ? saved.fullName : '',
-    phone: typeof saved.phone === 'string' ? saved.phone : '',
-    portfolioUrl: typeof saved.portfolioUrl === 'string' ? saved.portfolioUrl : '',
-    selectedDomains: Array.isArray(saved.selectedDomains) ? saved.selectedDomains : base.selectedDomains,
-    customSkills: Array.isArray(saved.customSkills) ? saved.customSkills : base.customSkills
+    ...raw,
+    targetRole: typeof raw.targetRole === 'string' ? raw.targetRole : '',
+    preferredCity,
+    city: preferredCity,
+    fullName: typeof raw.fullName === 'string' ? raw.fullName : '',
+    phone: typeof raw.phone === 'string' ? raw.phone : '',
+    portfolioUrl: typeof raw.portfolioUrl === 'string' ? raw.portfolioUrl : '',
+    selectedDomains: Array.isArray(raw.selectedDomains) ? raw.selectedDomains : [],
+    customSkills: Array.isArray(raw.customSkills) ? raw.customSkills : []
   };
+  merged.isConfigured = Boolean(
+    merged.isConfigured
+    || merged.targetRole.trim()
+    || merged.selectedDomains.length > 0
+    || merged.customSkills.length > 0
+    || merged.preferredCity.trim()
+  );
+  return merged;
+}
+
+function persistActiveProfile(patch = {}) {
+  const nextProfile = syncProfileFields({
+    ...state.profile,
+    ...patch
+  });
+  // Update friendly display name when targetRole changes and name is generic
+  if (typeof patch.targetRole === 'string') {
+    const cleanRole = patch.targetRole.trim();
+    if (cleanRole && (!nextProfile.name || nextProfile.name === 'Explorer tous les métiers' || nextProfile.name.startsWith('Profil '))) {
+      nextProfile.name = cleanRole;
+    } else if (!cleanRole && nextProfile.selectedDomains.length === 0 && nextProfile.customSkills.length === 0) {
+      nextProfile.name = 'Explorer tous les métiers';
+      nextProfile.isConfigured = false;
+    }
+  }
+  state.profilesStore = upsertProfile(state.profilesStore, nextProfile);
+  saveProfilesStore(STORAGE_KEYS.PROFILES, state.profilesStore);
+  state.profile = syncProfileFields(getActiveProfile(state.profilesStore));
+  return state.profile;
 }
 
 function normalizeTrackerMap(rawMap) {
@@ -234,10 +305,15 @@ function hasActiveFilters() {
     || f.workMode !== 'all'
     || f.source !== 'all'
     || f.educationFilter !== 'all'
+    || f.onlyForProfile
     || f.onlySaved
     || f.onlyFollowUp
     || f.showHidden
   );
+}
+
+function getPresetIconName(rawIcon) {
+  return PRESET_ICON_MAP[rawIcon] || rawIcon || 'briefcase';
 }
 
 /* ----------------------------- Theme & View Mode ----------------------------- */
@@ -313,13 +389,25 @@ function hydrateStateFromUrl() {
   return parsed.offerId;
 }
 
-/* ----------------------------- Rendering ----------------------------- */
+/* ----------------------------- Dropdowns & Static Options ----------------------------- */
 
 function populateHeroDomainDropdown() {
   const select = document.getElementById('hero-domain-select');
-  select.innerHTML = '<option value="all">Tous domaines</option>'
+  select.innerHTML = '<option value="all">Tous secteurs</option>'
     + DOMAIN_CATALOG.map((d) => `<option value="${escapeHtml(d.id)}">${escapeHtml(d.label)}</option>`).join('');
   select.value = state.filters.domain;
+}
+
+function populateCitySelects() {
+  const optionsHtml = SENEGAL_CITIES.map((c) => {
+    const label = c === '' ? 'Toutes villes / zones' : c;
+    return `<option value="${escapeHtml(c)}">${escapeHtml(label)}</option>`;
+  }).join('');
+
+  const expressCity = document.getElementById('express-city-select');
+  const modalCity = document.getElementById('profile-preferred-city');
+  if (expressCity) expressCity.innerHTML = optionsHtml;
+  if (modalCity) modalCity.innerHTML = optionsHtml;
 }
 
 function populateSourceDropdown() {
@@ -337,34 +425,45 @@ function populateSourceDropdown() {
   }
 }
 
+/* ----------------------------- Categories (Expandable 8 -> 16) ----------------------------- */
+
 function renderCategories() {
   const container = document.getElementById('category-grid');
+  const expandBtn = document.getElementById('btn-expand-categories');
   const visibleJobs = getAllJobs().filter((j) => !getTrackerEntry(j.id).hidden);
   const allRanked = filterAndRankJobs(visibleJobs, {}, state.profile);
 
-  const cards = DOMAIN_CATALOG.map((domain) => {
+  const domainCards = DOMAIN_CATALOG.map((domain) => {
     const count = allRanked.filter((j) => j._analysis.domains.includes(domain.id)).length;
     const active = state.filters.domain === domain.id;
-    return `
-      <button
-        type="button"
-        class="category-card ${active ? 'active' : ''}"
-        data-category-type="domain"
-        data-category-value="${escapeHtml(domain.id)}"
-        aria-pressed="${active}"
-      >
-        <span class="category-icon">${iconSvg(domain.icon, 'icon', 24)}</span>
-        <span class="category-info">
-          <span class="category-title">${escapeHtml(domain.label)}</span>
-          <span class="category-count">${count} offre${count > 1 ? 's' : ''} disponible${count > 1 ? 's' : ''}</span>
-        </span>
-      </button>
-    `;
+    return {
+      id: domain.id,
+      count,
+      active,
+      html: `
+        <button
+          type="button"
+          class="category-card ${active ? 'active' : ''}"
+          data-category-type="domain"
+          data-category-value="${escapeHtml(domain.id)}"
+          aria-pressed="${active}"
+        >
+          <span class="category-icon">${iconSvg(domain.icon, 'icon', 24)}</span>
+          <span class="category-info">
+            <span class="category-title">${escapeHtml(domain.shortLabel)}</span>
+            <span class="category-count">${count} offre${count > 1 ? 's' : ''}</span>
+          </span>
+        </button>
+      `
+    };
   });
+
+  // Sort by count descending for initial collapsed view while keeping active sector visible
+  const ordered = [...domainCards].sort((a, b) => (Number(b.active) - Number(a.active)) || (b.count - a.count));
 
   const remoteCount = allRanked.filter((j) => j.workMode === 'remote').length;
   const remoteActive = state.filters.workMode === 'remote' && state.filters.domain === 'all';
-  cards.push(`
+  const remoteCardHtml = `
     <button
       type="button"
       class="category-card ${remoteActive ? 'active' : ''}"
@@ -378,74 +477,308 @@ function renderCategories() {
         <span class="category-count">${remoteCount} offre${remoteCount > 1 ? 's' : ''} à distance</span>
       </span>
     </button>
-  `);
+  `;
 
-  container.innerHTML = cards.join('');
+  const totalCount = ordered.length + 1;
+  const displayed = state.categoriesExpanded
+    ? [...ordered.map((c) => c.html), remoteCardHtml]
+    : [...ordered.slice(0, 7).map((c) => c.html), remoteCardHtml];
+
+  container.innerHTML = displayed.join('');
+
+  if (expandBtn) {
+    expandBtn.setAttribute('aria-expanded', String(state.categoriesExpanded));
+    expandBtn.classList.toggle('is-expanded', state.categoriesExpanded);
+    const span = expandBtn.querySelector('span');
+    if (span) {
+      span.textContent = state.categoriesExpanded
+        ? 'Réduire la liste des secteurs'
+        : `Voir tous les secteurs (${totalCount})`;
+    }
+  }
 }
 
-function renderProfileSummaryAndModal() {
-  const modeLabels = {
-    'bac-licence-certifs': 'Bac / Licence + Certifications',
-    'sans-diplome': 'Compétences & Portfolio prioritaires',
-    master: 'Tous diplômes (Master inclus)'
-  };
-  const modeText = modeLabels[state.profile.educationMode] || modeLabels['bac-licence-certifs'];
-  const domCount = (state.profile.selectedDomains || []).length;
-  const skillCount = (state.profile.customSkills || []).length;
+/* ----------------------------- Express Role Strip & Redesigned 3-Tab Profile Modal ----------------------------- */
 
-  const summaryEl = document.getElementById('profile-summary-line');
-  if (summaryEl) {
-    summaryEl.textContent = `Mode actif : ${modeText} • ${domCount} domaine${domCount > 1 ? 's' : ''} suivi${domCount > 1 ? 's' : ''} • ${skillCount} compétence${skillCount > 1 ? 's' : ''} clé${skillCount > 1 ? 's' : ''}`;
+function setActiveProfileTab(tabName) {
+  state.activeProfileTab = ['metier', 'cv', 'sauvegarde'].includes(tabName) ? tabName : 'metier';
+  document.querySelectorAll('.profile-tab[data-profile-tab]').forEach((btn) => {
+    const active = btn.dataset.profileTab === state.activeProfileTab;
+    btn.classList.toggle('active', active);
+    btn.setAttribute('aria-selected', String(active));
+  });
+  ['metier', 'cv', 'sauvegarde'].forEach((id) => {
+    const panel = document.getElementById(`profile-panel-${id}`);
+    if (panel) panel.hidden = id !== state.activeProfileTab;
+  });
+}
+
+function renderSectorTilesInModal() {
+  const container = document.getElementById('domain-chips');
+  const countEl = document.getElementById('profile-sector-count');
+  if (!container) return;
+
+  const selected = new Set(state.profile.selectedDomains || []);
+  const q = normalizeText(state.sectorFilterQuery || '');
+
+  const visibleDomains = DOMAIN_CATALOG.filter((d) => {
+    if (!q) return true;
+    const hay = normalizeText(`${d.label} ${d.shortLabel} ${(d.titleKeywords || []).slice(0, 14).join(' ')}`);
+    return hay.includes(q);
+  });
+
+  if (countEl) {
+    countEl.textContent = `${selected.size} sélectionné${selected.size > 1 ? 's' : ''}`;
   }
 
-  document.getElementById('profile-fullname').value = state.profile.fullName || '';
-  document.getElementById('profile-phone').value = state.profile.phone || '';
-  document.getElementById('profile-portfolio').value = state.profile.portfolioUrl || '';
+  if (visibleDomains.length === 0) {
+    container.innerHTML = '<div style="grid-column:1/-1;font-size:0.84rem;color:var(--text-muted);padding:8px 2px;">Aucun secteur ne correspond à ce filtre. Utilisez le champ « Métier principal recherché » ci-dessus pour n’importe quel métier.</div>';
+    return;
+  }
 
-  const chipsContainer = document.getElementById('domain-chips');
-  const selected = new Set(state.profile.selectedDomains || []);
-  chipsContainer.innerHTML = DOMAIN_CATALOG.map((d) => {
+  container.innerHTML = visibleDomains.map((d) => {
     const isActive = selected.has(d.id);
     return `
       <button
         type="button"
-        class="domain-chip ${isActive ? 'active' : ''}"
+        class="sector-tile ${isActive ? 'active' : ''}"
         data-profile-domain="${escapeHtml(d.id)}"
         aria-pressed="${isActive}"
+        title="${escapeHtml(d.label)}"
       >
-        ${iconSvg(d.icon, 'icon', 16)}
-        <span>${escapeHtml(d.shortLabel)}</span>
+        <span class="sector-tile-icon">${iconSvg(d.icon, 'icon', 16)}</span>
+        <span class="sector-tile-label">${escapeHtml(d.shortLabel)}</span>
       </button>
     `;
   }).join('');
+}
 
-  document.getElementById('profile-edu-mode').value = state.profile.educationMode || 'bac-licence-certifs';
+function renderProfileSummaryAndModal() {
+  const personalized = isProfilePersonalized(state.profile);
+  const role = (state.profile.targetRole || '').trim();
+  const city = (state.profile.preferredCity || state.profile.city || '').trim();
+  const domCount = (state.profile.selectedDomains || []).length;
+  const skillCount = (state.profile.customSkills || []).length;
+
+  // Express Strip active pill & description
+  const pillEl = document.getElementById('active-profile-pill');
+  const pillText = document.getElementById('active-profile-pill-text');
+  const summaryEl = document.getElementById('profile-summary-line');
+
+  if (pillEl && pillText) {
+    pillEl.classList.toggle('is-neutral', !personalized);
+    if (!personalized) {
+      pillText.textContent = 'Mode : Tous les métiers';
+    } else {
+      const parts = [role || state.profile.name || 'Profil personnalisé', city].filter(Boolean);
+      pillText.textContent = `Profil actif : ${parts.join(' • ')}`;
+    }
+  }
+
+  if (summaryEl) {
+    if (!personalized) {
+      summaryEl.textContent = "Tapez n'importe quel métier (boucher, chauffeur, infirmier, comptable, développeur…) pour trier les offres, vos messages et le Radar selon votre profil.";
+    } else {
+      const pieces = [];
+      if (role) pieces.push(`Métier : ${role}`);
+      if (domCount > 0) pieces.push(`${domCount} secteur${domCount > 1 ? 's' : ''}`);
+      if (skillCount > 0) pieces.push(`${skillCount} compétence${skillCount > 1 ? 's' : ''}`);
+      if (city) pieces.push(`Zone : ${city}`);
+      summaryEl.textContent = `Calibrage actif — ${pieces.join(' • ')}. Les offres, messages de candidature et liens Radar s'adaptent automatiquement.`;
+    }
+  }
+
+  // Sync Express inputs
+  const expressRoleInput = document.getElementById('express-role-input');
+  const expressCitySelect = document.getElementById('express-city-select');
+  if (expressRoleInput && document.activeElement !== expressRoleInput) {
+    expressRoleInput.value = role;
+  }
+  if (expressCitySelect) {
+    expressCitySelect.value = SENEGAL_CITIES.includes(city) ? city : '';
+  }
+
+  // Express Presets Row
+  const expressPresets = document.getElementById('express-presets-row');
+  if (expressPresets) {
+    const activePresetId = state.profile.presetId || (!personalized ? 'all' : '');
+    expressPresets.innerHTML = '<span class="role-presets-label">Accès rapide :</span>'
+      + PROFILE_PRESETS.map((preset) => {
+        const isActive = activePresetId === preset.id;
+        return `
+          <button
+            type="button"
+            class="role-preset-pill ${isActive ? 'active' : ''}"
+            data-apply-preset="${escapeHtml(preset.id)}"
+            aria-pressed="${isActive}"
+          >
+            ${iconSvg(getPresetIconName(preset.icon), 'icon', 14)}
+            <span>${escapeHtml(preset.shortLabel)}</span>
+          </button>
+        `;
+      }).join('');
+  }
+
+  // Modal Profile Switcher Select
+  const switcherSelect = document.getElementById('profile-switcher-select');
+  const deleteProfileBtn = document.getElementById('btn-delete-profile');
+  if (switcherSelect) {
+    const list = state.profilesStore.profiles || [];
+    switcherSelect.innerHTML = list.map((p) => {
+      const label = p.targetRole?.trim()
+        ? `${p.name || p.targetRole}${p.name && p.name !== p.targetRole ? ` (${p.targetRole})` : ''}`
+        : (p.name || 'Mon profil');
+      return `<option value="${escapeHtml(p.id)}" ${p.id === state.profilesStore.activeProfileId ? 'selected' : ''}>${escapeHtml(label)}</option>`;
+    }).join('');
+    if (deleteProfileBtn) {
+      deleteProfileBtn.hidden = list.length <= 1;
+    }
+  }
+
+  // Modal Presets Grid (4-col uniform)
+  const modalPresetsGrid = document.getElementById('modal-presets-grid');
+  if (modalPresetsGrid) {
+    const activePresetId = state.profile.presetId || (!personalized ? 'all' : '');
+    modalPresetsGrid.innerHTML = PROFILE_PRESETS.map((preset) => {
+      const isActive = activePresetId === preset.id;
+      return `
+        <button
+          type="button"
+          class="preset-tile ${isActive ? 'active' : ''}"
+          data-apply-preset="${escapeHtml(preset.id)}"
+          aria-pressed="${isActive}"
+          title="${escapeHtml(preset.description)}"
+        >
+          ${iconSvg(getPresetIconName(preset.icon), 'icon', 15)}
+          <span>${escapeHtml(preset.shortLabel)}</span>
+        </button>
+      `;
+    }).join('');
+  }
+
+  // Modal Tab 1 fields
+  const modalRoleInput = document.getElementById('profile-target-role');
+  const modalCitySelect = document.getElementById('profile-preferred-city');
+  if (modalRoleInput && document.activeElement !== modalRoleInput) {
+    modalRoleInput.value = role;
+  }
+  if (modalCitySelect) {
+    modalCitySelect.value = SENEGAL_CITIES.includes(city) ? city : '';
+  }
+
+  renderSectorTilesInModal();
+
+  document.getElementById('profile-edu-mode').value = state.profile.educationMode || 'all';
   document.getElementById('toggle-certifs').checked = Boolean(state.profile.prioritizeCertifications);
   document.getElementById('toggle-polyvalence').checked = Boolean(state.profile.prioritizePolyvalence);
 
+  // Modal Tab 2 skills
   const skillsEl = document.getElementById('custom-skills-list');
-  skillsEl.innerHTML = (state.profile.customSkills || []).map((s) => `
-    <span class="skill-chip-rm">
-      <span>${escapeHtml(s)}</span>
-      <button type="button" data-remove-skill="${escapeHtml(s)}" aria-label="Retirer ${escapeHtml(s)}">
-        ${iconSvg('x', 'icon', 12)}
-      </button>
-    </span>
-  `).join('');
+  const skills = state.profile.customSkills || [];
+  skillsEl.innerHTML = skills.length > 0
+    ? skills.map((s) => `
+        <span class="skill-chip-rm">
+          <span>${escapeHtml(s)}</span>
+          <button type="button" data-remove-skill="${escapeHtml(s)}" aria-label="Retirer ${escapeHtml(s)}">
+            ${iconSvg('x', 'icon', 12)}
+          </button>
+        </span>
+      `).join('')
+    : '<span style="font-size:0.8rem;color:var(--text-muted);">Aucune compétence ajoutée pour le moment (ex. Boucherie, HACCP, Permis C, Excel, WordPress…).</span>';
+
+  // Modal Tab 3 identity
+  const fnEl = document.getElementById('profile-fullname');
+  const phEl = document.getElementById('profile-phone');
+  const pfEl = document.getElementById('profile-portfolio');
+  if (fnEl && document.activeElement !== fnEl) fnEl.value = state.profile.fullName || '';
+  if (phEl && document.activeElement !== phEl) phEl.value = state.profile.phone || '';
+  if (pfEl && document.activeElement !== pfEl) pfEl.value = state.profile.portfolioUrl || '';
+}
+
+/* ----------------------------- Social Radar & Targeted Fallback ----------------------------- */
+
+function getActiveRadarChannels() {
+  const timeframe = state.filters.timeframe === 'all' ? 'week' : state.filters.timeframe;
+  return buildSocialRadarChannels({
+    query: state.filters.search,
+    timeframe,
+    targetRole: state.profile.targetRole || '',
+    preferredCity: state.profile.preferredCity || state.profile.city || '',
+    selectedDomains: state.profile.selectedDomains || []
+  });
 }
 
 function renderSocialRadar() {
   const grid = document.getElementById('social-radar-grid');
+  const subtitle = document.getElementById('radar-subtitle');
   const timeframe = state.filters.timeframe === 'all' ? 'week' : state.filters.timeframe;
-  const channels = buildSocialRadarChannels({
-    query: state.filters.search,
-    timeframe
-  });
+  const channels = getActiveRadarChannels();
+  const activeTerm = (state.filters.search || '').trim() || (state.profile.targetRole || '').trim();
+
+  if (subtitle) {
+    subtitle.textContent = activeTerm
+      ? `Liens directs pré-filtrés pour « ${activeTerm} » sur Senjob, Expat-Dakar, EmploiSénégal, CoinAfrique, Google Jobs, Facebook, Instagram et LinkedIn.`
+      : 'Chaque lien s’adapte automatiquement à votre métier ou recherche active. Copiez ou ouvrez en un clic sur les 8 portails et réseaux clés.';
+  }
 
   grid.innerHTML = channels
-    .map((ch) => renderRadarLinkPreview(ch, { query: state.filters.search, timeframe }))
+    .map((ch) => renderRadarLinkPreview(ch, { query: activeTerm, timeframe }))
     .join('');
 }
+
+function renderRoleRadarFallback(rankedCount) {
+  const box = document.getElementById('role-radar-fallback');
+  if (!box) return;
+
+  const activeTerm = (state.filters.search || '').trim() || (state.filters.onlyForProfile ? (state.profile.targetRole || '').trim() : '');
+  const shouldShow = Boolean(activeTerm && rankedCount <= 2 && !state.filters.onlySaved && !state.filters.showHidden);
+
+  if (!shouldShow) {
+    box.hidden = true;
+    box.innerHTML = '';
+    return;
+  }
+
+  const city = (state.profile.preferredCity || state.profile.city || '').trim() || 'Sénégal';
+  const channels = getActiveRadarChannels().filter((c) =>
+    ['coinafrique', 'expat-dakar', 'senjob', 'facebook-posts', 'google-jobs'].includes(c.id)
+  );
+
+  box.hidden = false;
+  box.innerHTML = `
+    <div class="role-radar-head">
+      <div class="role-radar-icon" aria-hidden="true">
+        ${iconSvg('magnifying-glass', 'icon', 20)}
+      </div>
+      <div class="role-radar-copy">
+        <h3 class="role-radar-title">
+          Élargir la recherche en direct pour <span class="role-radar-role-chip">${escapeHtml(activeTerm)}</span> (${escapeHtml(city)})
+        </h3>
+        <p class="role-radar-desc">
+          ${rankedCount === 0
+            ? "Aucune offre locale pour ce métier n'est encore indexée aujourd'hui dans la base, mais vous pouvez lancer la recherche pré-remplie en 1 clic sur les grands sites et groupes sénégalais :"
+            : "Peu d'offres locales indexées pour ce métier aujourd'hui — accédez aussi aux résultats en direct sur les portails et réseaux sénégalais :"}
+        </p>
+      </div>
+    </div>
+    <div class="role-radar-links">
+      ${channels.map((ch) => `
+        <a
+          class="lp-btn lp-btn-outline role-radar-btn"
+          href="${escapeHtml(ch.url)}"
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          ${iconSvg(ch.icon || 'globe', 'icon', 14)}
+          <span>${escapeHtml(ch.name.replace(/\s*\(Priorité #\d+\)/, ''))}</span>
+          ${iconSvg('arrow-square-out', 'icon', 13)}
+        </a>
+      `).join('')}
+    </div>
+  `;
+}
+
+/* ----------------------------- Pagination & Follow-Up Banner ----------------------------- */
 
 function renderPagination(totalItems, totalPages) {
   const bar = document.getElementById('pagination-bar');
@@ -459,9 +792,18 @@ function renderPagination(totalItems, totalPages) {
 
   const start = (state.page - 1) * PAGE_SIZE + 1;
   const end = Math.min(totalItems, state.page * PAGE_SIZE);
-  const pages = [];
-  for (let p = 1; p <= totalPages; p += 1) {
-    pages.push(`
+
+  // Compact page window when many pages exist (up to 450 jobs = 38 pages)
+  const pageButtons = [];
+  const windowPages = new Set([1, totalPages, state.page - 1, state.page, state.page + 1]);
+  const sortedPages = Array.from(windowPages).filter((p) => p >= 1 && p <= totalPages).sort((a, b) => a - b);
+
+  let prev = 0;
+  for (const p of sortedPages) {
+    if (prev && p - prev > 1) {
+      pageButtons.push('<span class="pagination-info" style="padding:0 4px;">…</span>');
+    }
+    pageButtons.push(`
       <button
         type="button"
         class="pagination-btn ${p === state.page ? 'active' : ''}"
@@ -471,6 +813,7 @@ function renderPagination(totalItems, totalPages) {
         ${p}
       </button>
     `);
+    prev = p;
   }
 
   bar.hidden = false;
@@ -482,7 +825,7 @@ function renderPagination(totalItems, totalPages) {
       <button type="button" class="pagination-btn" data-page="${state.page - 1}" ${state.page <= 1 ? 'disabled' : ''}>
         Précédent
       </button>
-      ${pages.join('')}
+      ${pageButtons.join('')}
       <button type="button" class="pagination-btn" data-page="${state.page + 1}" ${state.page >= totalPages ? 'disabled' : ''}>
         Suivant
       </button>
@@ -505,13 +848,21 @@ function renderFollowUpBanner(allJobs) {
   textEl.textContent = `Relance recommandée (J+5) : ${due.length} candidature${due.length > 1 ? 's' : ''} envoyée${due.length > 1 ? 's' : ''} sans mise à jour depuis 5 jours ou plus.`;
 }
 
+/* ----------------------------- Main Jobs Rendering ----------------------------- */
+
 function renderJobs() {
   const allJobs = getAllJobs();
+  const personalized = isProfilePersonalized(state.profile);
   const hiddenIds = new Set(
     Object.entries(state.tracker)
       .filter(([, entry]) => normalizeTrackerEntry(entry).hidden)
       .map(([id]) => id)
   );
+
+  // If user is not personalized, don't trap them in onlyForProfile
+  if (!personalized && state.filters.onlyForProfile) {
+    state.filters.onlyForProfile = false;
+  }
 
   let ranked = filterAndRankJobs(allJobs, state.filters, state.profile);
 
@@ -530,10 +881,13 @@ function renderJobs() {
     });
   }
 
-  // Global stats (excluding hidden)
+  // Global stats & scope counts (excluding hidden)
   const visibleAll = allJobs.filter((j) => !hiddenIds.has(j.id));
   const allRanked = filterAndRankJobs(visibleAll, {}, state.profile);
-  const topCount = allRanked.filter((j) => j._analysis.score >= 84).length;
+  const profileMatches = personalized
+    ? allRanked.filter((j) => j._analysis.matchesProfile)
+    : allRanked;
+  const topCount = allRanked.filter((j) => j._analysis.score >= 82).length;
   const accessibleCount = allRanked.filter(
     (j) => j._analysis.education.level !== 'master' || j._analysis.education.certificationsAccepted
   ).length;
@@ -542,12 +896,35 @@ function renderJobs() {
   const appliedCount = trackedEntries.filter((t) => !t.hidden && t.applied).length;
 
   document.getElementById('stat-total').textContent = String(visibleAll.length);
-  document.getElementById('stat-top').textContent = String(topCount);
+  document.getElementById('stat-top').textContent = String(personalized ? profileMatches.length : topCount);
+  const topLabel = document.getElementById('stat-top-label');
+  if (topLabel) topLabel.textContent = personalized ? 'Pour mon profil' : 'Meilleures offres';
   document.getElementById('stat-accessible').textContent = String(accessibleCount);
   document.getElementById('stat-applied').textContent = String(appliedCount);
   document.getElementById('saved-count').textContent = String(trackedCount);
   document.getElementById('results-count-badge').textContent = `${ranked.length} offre${ranked.length > 1 ? 's' : ''}`;
   document.getElementById('btn-reset-filters-inline').hidden = !hasActiveFilters();
+
+  // Update Scope Switcher
+  const btnScopeAll = document.getElementById('btn-scope-all');
+  const btnScopeProfile = document.getElementById('btn-scope-profile');
+  const scopeAllCount = document.getElementById('scope-all-count');
+  const scopeProfileCount = document.getElementById('scope-profile-count');
+  const scopeProfileLabel = document.getElementById('scope-profile-label');
+  if (scopeAllCount) scopeAllCount.textContent = String(visibleAll.length);
+  if (scopeProfileCount) scopeProfileCount.textContent = String(personalized ? profileMatches.length : 0);
+  if (scopeProfileLabel) {
+    const roleTxt = (state.profile.targetRole || '').trim();
+    scopeProfileLabel.textContent = personalized && roleTxt
+      ? `Pour « ${roleTxt} »`
+      : 'Pour mon profil';
+  }
+  if (btnScopeAll && btnScopeProfile) {
+    btnScopeAll.classList.toggle('active', !state.filters.onlyForProfile);
+    btnScopeAll.setAttribute('aria-pressed', String(!state.filters.onlyForProfile));
+    btnScopeProfile.classList.toggle('active', state.filters.onlyForProfile);
+    btnScopeProfile.setAttribute('aria-pressed', String(state.filters.onlyForProfile));
+  }
 
   const hiddenBtn = document.getElementById('btn-only-hidden');
   const hiddenCountEl = document.getElementById('hidden-count');
@@ -569,17 +946,25 @@ function renderJobs() {
   } else if (state.filters.onlySaved) {
     resultsTitle.textContent = 'Suivi & Favoris (Mini-CRM)';
     resultsSubtitle.textContent = 'Retrouvez toutes vos offres enregistrées, vos statuts de candidature et vos notes.';
+  } else if (state.filters.onlyForProfile && personalized) {
+    const roleLabel = (state.profile.targetRole || '').trim() || state.profile.name || 'mon profil';
+    resultsTitle.textContent = `Offres pour « ${roleLabel} »`;
+    resultsSubtitle.textContent = 'Sélection personnalisée selon votre métier, vos secteurs et vos compétences. Basculez sur « Toutes les offres » à tout moment.';
   } else if (state.filters.domain !== 'all') {
     const activeDomain = DOMAIN_CATALOG.find((d) => d.id === state.filters.domain);
     resultsTitle.textContent = activeDomain ? `Offres — ${activeDomain.label}` : 'Offres du jour';
-    resultsSubtitle.textContent = `Affichage strict des offres spécifiques à la catégorie « ${activeDomain?.label || state.filters.domain} ».`;
+    resultsSubtitle.textContent = `Affichage strict des offres du secteur « ${activeDomain?.label || state.filters.domain} ».`;
   } else if (state.filters.workMode === 'remote') {
     resultsTitle.textContent = 'Offres — Télétravail & Remote';
     resultsSubtitle.textContent = 'Postes 100% à distance accessibles depuis le Sénégal et à l’international.';
   } else {
     resultsTitle.textContent = 'Offres du jour';
-    resultsSubtitle.textContent = "Classées par ordre de priorité selon l'adéquation avec votre profil, vos compétences et la fraîcheur.";
+    resultsSubtitle.textContent = personalized
+      ? 'Toutes les offres actives, classées avec vos meilleurs matchs métier en priorité.'
+      : 'Toutes les offres vérifiées tous secteurs au Sénégal et en télétravail — tapez votre métier ci-dessus pour les personnaliser.';
   }
+
+  renderRoleRadarFallback(ranked.length);
 
   const grid = document.getElementById('jobs-grid');
   const empty = document.getElementById('empty-state');
@@ -649,7 +1034,7 @@ function renderJobCard(job, index) {
     ? 'Master requis'
     : education.level === 'non-precise'
       ? 'Diplôme non précisé'
-      : 'Bac / Licence / Certifs OK';
+      : education.label || 'Accessible';
   const eduClass = isStrictMaster
     ? 'job-meta-warn'
     : education.level === 'non-precise'
@@ -686,7 +1071,7 @@ function renderJobCard(job, index) {
         </div>
 
         <div class="card-head-right">
-          <span class="match-badge ${matchClass}" title="Rang #${index + 1} — Score de compatibilité ${score}/100">
+          <span class="match-badge ${matchClass}" title="Rang #${index + 1} — Score ${score}/100">
             ${iconSvg(score >= 84 ? 'lightning' : 'star', 'icon', 13)}
             <span>${score}%</span>
           </span>
@@ -896,7 +1281,7 @@ function openJobDetailModal(jobId, { pushHistory = true } = {}) {
           ${skillGap.missing.map((s) => `<span class="skill-missing"><span>À préparer : ${escapeHtml(s)}</span></span>`).join('')}
         </div>
         <p class="skill-gap-legend">
-          En vert : compétences déjà présentes dans votre profil. En ambre : points à préparer ou illustrer dans votre candidature.
+          En vert : compétences déjà présentes dans votre profil. En ambre : points à mettre en avant dans votre candidature.
         </p>
       </div>
     `
@@ -927,10 +1312,10 @@ function openJobDetailModal(jobId, { pushHistory = true } = {}) {
     ${altSourcesHtml}
 
     <div class="breakdown-grid">
-      ${renderBar('Compétences et domaines', breakdown.domainAndSkills, 46)}
-      ${renderBar('Accessibilité diplôme / certifs', breakdown.diplomaFit, 22)}
+      ${renderBar('Adéquation métier & compétences', breakdown.domainAndSkills, 46)}
+      ${renderBar('Accessibilité diplôme / pratique', breakdown.diplomaFit, 22)}
       ${renderBar('Fraîcheur de l’offre', breakdown.freshness, 18)}
-      ${renderBar('Polyvalence et modalité', breakdown.versatilityAndMode, 14)}
+      ${renderBar('Zone & modalité', breakdown.versatilityAndMode, 14)}
     </div>
 
     ${skillGapHtml}
@@ -974,7 +1359,7 @@ function openJobDetailModal(jobId, { pushHistory = true } = {}) {
       <h3 class="detail-section-title">Résumé clair de l'opportunité</h3>
       <p class="detail-lead-p">${escapeHtml(job._summary)}</p>
       ${reasons.length ? `
-        <div class="detail-subhead">Pourquoi cette offre vous correspond</div>
+        <div class="detail-subhead">Points clés relevés</div>
         <ul class="detail-reasons">
           ${reasons.map((r) => `<li>${escapeHtml(r)}</li>`).join('')}
         </ul>
@@ -1000,7 +1385,7 @@ function openJobDetailModal(jobId, { pushHistory = true } = {}) {
         <strong>${escapeHtml(job.contractType || 'CDI / CDD')} • ${escapeHtml(modeLabel)}</strong>
       </div>
       <div class="detail-info-item">
-        <span class="detail-info-label">Accès diplôme / certifications</span>
+        <span class="detail-info-label">Accès diplôme / pratique</span>
         <strong>${escapeHtml(education.label)}</strong>
       </div>
       <div class="detail-info-item">
@@ -1025,7 +1410,7 @@ function openJobDetailModal(jobId, { pushHistory = true } = {}) {
       ` : ''}
     </div>
 
-    <!-- Pitch Multi-Formats -->
+    <!-- Pitch Multi-Formats adapté au métier -->
     <div class="detail-section">
       <div class="pitch-toolbar">
         <h3 class="detail-section-title" style="margin:0;">Message de candidature prêt à envoyer</h3>
@@ -1089,7 +1474,6 @@ function openJobDetailModal(jobId, { pushHistory = true } = {}) {
     </div>
   `;
 
-  // Bind Pitch Format Tabs
   body.querySelectorAll('[data-pitch-format]').forEach((tab) => {
     tab.addEventListener('click', () => {
       currentFormat = tab.dataset.pitchFormat;
@@ -1110,7 +1494,6 @@ function openJobDetailModal(jobId, { pushHistory = true } = {}) {
     });
   });
 
-  // Bind Copy Pitch
   document.getElementById('btn-copy-pitch')?.addEventListener('click', async (ev) => {
     const btn = ev.currentTarget;
     const ok = await copyTextToClipboard(currentPitch);
@@ -1121,13 +1504,11 @@ function openJobDetailModal(jobId, { pushHistory = true } = {}) {
     }
   });
 
-  // Bind CRM Status Selector
   document.getElementById('modal-crm-status')?.addEventListener('change', (ev) => {
     setTrackerPatch(job.id, { status: ev.target.value });
     renderJobs();
   });
 
-  // Bind CRM Notes Auto-save
   const persistNotesNow = (val) => {
     setTrackerPatch(job.id, { notes: val });
     const hint = document.getElementById('modal-crm-notes-hint');
@@ -1140,14 +1521,9 @@ function openJobDetailModal(jobId, { pushHistory = true } = {}) {
   const saveNotes = debounce(persistNotesNow, 150);
 
   const notesEl = document.getElementById('modal-crm-notes');
-  notesEl?.addEventListener('input', (ev) => {
-    saveNotes(ev.target.value);
-  });
-  notesEl?.addEventListener('blur', (ev) => {
-    persistNotesNow(ev.target.value);
-  });
+  notesEl?.addEventListener('input', (ev) => saveNotes(ev.target.value));
+  notesEl?.addEventListener('blur', (ev) => persistNotesNow(ev.target.value));
 
-  // Bind Hide / Restore button
   document.getElementById('btn-modal-hide')?.addEventListener('click', () => {
     const cur = getTrackerEntry(job.id);
     setTrackerPatch(job.id, { hidden: !cur.hidden });
@@ -1163,7 +1539,7 @@ function openJobDetailModal(jobId, { pushHistory = true } = {}) {
   });
 
   openModal('modal-detail');
-  renderJobs(); // Refresh "Consultée" badge on background card
+  renderJobs();
 }
 
 function renderBar(label, val, max) {
@@ -1200,6 +1576,10 @@ function openModal(id) {
   state.activeModalId = id;
   el.hidden = false;
   document.body.style.overflow = 'hidden';
+
+  if (id === 'modal-profile') {
+    renderProfileSummaryAndModal();
+  }
 
   requestAnimationFrame(() => {
     const dialog = el.querySelector('.modal-dialog');
@@ -1242,6 +1622,7 @@ function resetAllFilters() {
     source: 'all',
     educationFilter: 'all',
     sortBy: 'priority',
+    onlyForProfile: false,
     onlySaved: false,
     onlyFollowUp: false,
     showHidden: false
@@ -1251,6 +1632,53 @@ function resetAllFilters() {
   renderCategories();
   renderJobs();
   renderSocialRadar();
+}
+
+/* ----------------------------- Preset & Role Application Helpers ----------------------------- */
+
+function applyPresetToActiveProfile(presetId, { activateScope = true } = {}) {
+  const presetProfile = createProfileFromPreset(presetId);
+  if (presetId === 'all') {
+    persistActiveProfile({
+      name: 'Explorer tous les métiers',
+      presetId: 'all',
+      isConfigured: false,
+      targetRole: '',
+      preferredCity: '',
+      city: '',
+      selectedDomains: [],
+      customSkills: [],
+      educationMode: 'all',
+      prioritizePolyvalence: false
+    });
+    state.filters.onlyForProfile = false;
+  } else {
+    persistActiveProfile({
+      name: presetProfile.name,
+      presetId,
+      isConfigured: true,
+      targetRole: presetProfile.targetRole,
+      selectedDomains: presetProfile.selectedDomains,
+      customSkills: presetProfile.customSkills,
+      educationMode: presetProfile.educationMode
+    });
+    if (activateScope) state.filters.onlyForProfile = true;
+  }
+
+  state.page = 1;
+  state.filters.domain = 'all';
+  state.filters.onlySaved = false;
+  state.filters.showHidden = false;
+  applyFiltersToControls();
+  renderProfileSummaryAndModal();
+  renderCategories();
+  renderJobs();
+  renderSocialRadar();
+
+  const label = presetId === 'all'
+    ? 'Mode neutre activé : affichage de toutes les offres tous secteurs.'
+    : `Profil « ${presetProfile.name} » activé — offres, messages et Radar adaptés.`;
+  showNotice(label, 4200);
 }
 
 /* ----------------------------- Data Loading & Live Sync ----------------------------- */
@@ -1280,6 +1708,7 @@ async function loadInitialData() {
   }
 
   populateHeroDomainDropdown();
+  populateCitySelects();
   populateSourceDropdown();
   applyFiltersToControls();
   renderProfileSummaryAndModal();
@@ -1370,7 +1799,7 @@ async function syncLivePublicApis() {
   if (added > 0) {
     showNotice(`${added} nouvelles offres Remote récupérées en direct et classées par priorité.`, 5000);
   } else {
-    showNotice('Flux à jour. Les portails sénégalais sont actualisés automatiquement toutes les 6 heures via GitHub Actions.', 5500);
+    showNotice('Flux à jour. Les portails sénégalais tous métiers sont actualisés automatiquement toutes les 6 heures via GitHub Actions.', 5500);
   }
 }
 
@@ -1420,7 +1849,6 @@ function handleExportCsv() {
 /* ----------------------------- Event Bindings ----------------------------- */
 
 function bindEvents() {
-  // Delegated Copy-Permalink & Copy-URL across entire document
   bindLinkPreviewActions(document.body, (ok) => {
     if (ok) showNotice('Lien copié dans le presse-papiers.', 2600);
   });
@@ -1450,12 +1878,93 @@ function bindEvents() {
     });
   });
 
-  // Open profile & importer modals
+  // Open modals
   document.getElementById('nav-open-profile').addEventListener('click', () => openModal('modal-profile'));
   document.getElementById('btn-open-profile').addEventListener('click', () => openModal('modal-profile'));
   document.getElementById('btn-open-importer').addEventListener('click', () => openModal('modal-importer'));
   document.getElementById('btn-banner-importer').addEventListener('click', () => openModal('modal-importer'));
   document.getElementById('btn-live-sync').addEventListener('click', syncLivePublicApis);
+
+  // Expand / Collapse 16 sectors
+  document.getElementById('btn-expand-categories')?.addEventListener('click', () => {
+    state.categoriesExpanded = !state.categoriesExpanded;
+    renderCategories();
+  });
+
+  // Express Role Form (10-second onboarding)
+  document.getElementById('express-role-form')?.addEventListener('submit', (e) => {
+    e.preventDefault();
+    const roleVal = document.getElementById('express-role-input').value.trim();
+    const cityVal = document.getElementById('express-city-select').value;
+    const inferredDomains = roleVal ? detectDomains(roleVal, roleVal) : [];
+
+    persistActiveProfile({
+      name: roleVal || (cityVal ? `Emploi ${cityVal}` : 'Explorer tous les métiers'),
+      presetId: '',
+      targetRole: roleVal,
+      preferredCity: cityVal,
+      city: cityVal,
+      selectedDomains: inferredDomains.length > 0 ? inferredDomains : state.profile.selectedDomains,
+      isConfigured: Boolean(roleVal || cityVal || state.profile.selectedDomains.length > 0)
+    });
+
+    state.page = 1;
+    state.filters.onlyForProfile = isProfilePersonalized(state.profile);
+    state.filters.domain = 'all';
+    state.filters.onlySaved = false;
+    state.filters.showHidden = false;
+    applyFiltersToControls();
+    renderProfileSummaryAndModal();
+    renderCategories();
+    renderJobs();
+    renderSocialRadar();
+
+    showNotice(
+      roleVal
+        ? `Door Waar adapté pour « ${roleVal} »${cityVal ? ` (${cityVal})` : ''} — offres, messages et Radar mis à jour.`
+        : 'Affichage mis à jour.',
+      4500
+    );
+    document.getElementById('offres').scrollIntoView({ behavior: 'smooth' });
+  });
+
+  // Express & Modal Quick Presets (delegated)
+  document.addEventListener('click', (e) => {
+    const presetBtn = e.target.closest('[data-apply-preset]');
+    if (!presetBtn) return;
+    const presetId = presetBtn.dataset.applyPreset;
+    const fromModal = Boolean(presetBtn.closest('#modal-profile'));
+    applyPresetToActiveProfile(presetId, { activateScope: !fromModal || presetId !== 'all' });
+    if (!fromModal) {
+      document.getElementById('offres').scrollIntoView({ behavior: 'smooth' });
+    }
+  });
+
+  // Scope Switcher (Toutes les offres vs Pour mon profil)
+  document.getElementById('btn-scope-all')?.addEventListener('click', () => {
+    state.page = 1;
+    state.filters.onlyForProfile = false;
+    state.filters.onlySaved = false;
+    state.filters.onlyFollowUp = false;
+    state.filters.showHidden = false;
+    applyFiltersToControls();
+    renderJobs();
+  });
+
+  document.getElementById('btn-scope-profile')?.addEventListener('click', () => {
+    if (!isProfilePersonalized(state.profile)) {
+      openModal('modal-profile');
+      showNotice('Choisissez votre métier ou un secteur pour activer la vue « Pour mon profil ».', 4000);
+      return;
+    }
+    state.page = 1;
+    state.filters.onlyForProfile = true;
+    state.filters.onlySaved = false;
+    state.filters.onlyFollowUp = false;
+    state.filters.showHidden = false;
+    applyFiltersToControls();
+    renderJobs();
+  });
 
   // Follow-up J+5 filter shortcut
   document.getElementById('btn-filter-followups')?.addEventListener('click', () => {
@@ -1467,14 +1976,13 @@ function bindEvents() {
     renderJobs();
   });
 
-  // Share Search Permalink
+  // Share Search Permalink & Export CSV
   document.getElementById('btn-share-search')?.addEventListener('click', async () => {
     const url = buildFilterPermalink(state.filters);
     const ok = await copyTextToClipboard(url);
     showNotice(ok ? 'Permalien de cette recherche copié !' : 'Impossible de copier automatiquement le lien.', 3500);
   });
 
-  // Export CSV (toolbar & profile)
   document.getElementById('btn-export-csv')?.addEventListener('click', handleExportCsv);
   document.getElementById('btn-profile-export-csv')?.addEventListener('click', handleExportCsv);
 
@@ -1482,6 +1990,7 @@ function bindEvents() {
   document.getElementById('hero-domain-select').addEventListener('change', (e) => {
     state.page = 1;
     state.filters.domain = e.target.value;
+    state.filters.onlyForProfile = false;
     syncUrlFromState(true);
     renderCategories();
     renderJobs();
@@ -1514,6 +2023,7 @@ function bindEvents() {
     state.filters.search = document.getElementById('search-input').value;
     state.filters.domain = document.getElementById('hero-domain-select').value;
     state.filters.workMode = document.getElementById('hero-zone-select').value;
+    state.filters.onlyForProfile = false;
     document.getElementById('filter-workmode').value = state.filters.workMode;
     syncUrlFromState(true);
     renderCategories();
@@ -1529,6 +2039,7 @@ function bindEvents() {
       state.page = 1;
       state.filters.search = term;
       state.filters.domain = 'all';
+      state.filters.onlyForProfile = false;
       state.filters.onlySaved = false;
       state.filters.onlyFollowUp = false;
       state.filters.showHidden = false;
@@ -1548,6 +2059,7 @@ function bindEvents() {
     const { categoryType, categoryValue } = card.dataset;
 
     state.page = 1;
+    state.filters.onlyForProfile = false;
     state.filters.onlySaved = false;
     state.filters.onlyFollowUp = false;
     state.filters.showHidden = false;
@@ -1586,7 +2098,7 @@ function bindEvents() {
     renderSocialRadar();
   });
 
-  // Saved / Favorites Filter Toggle
+  // Saved / Hidden Filter Toggles
   document.getElementById('btn-only-saved').addEventListener('click', () => {
     state.page = 1;
     state.filters.onlySaved = !state.filters.onlySaved;
@@ -1597,7 +2109,6 @@ function bindEvents() {
     renderJobs();
   });
 
-  // Hidden Offers Filter Toggle
   document.getElementById('btn-only-hidden').addEventListener('click', () => {
     state.page = 1;
     state.filters.showHidden = !state.filters.showHidden;
@@ -1689,45 +2200,250 @@ function bindEvents() {
     }
   });
 
-  // Profile Identity Fields
-  const saveIdentity = debounce(() => {
-    state.profile.fullName = document.getElementById('profile-fullname').value.trim();
-    state.profile.phone = document.getElementById('profile-phone').value.trim();
-    state.profile.portfolioUrl = sanitizeUrl(document.getElementById('profile-portfolio').value.trim());
-    saveJson(STORAGE_KEYS.PROFILE, state.profile);
-  }, 250);
+  /* ------------------- Redesigned 3-Tab Profile Modal Events ------------------- */
 
-  ['profile-fullname', 'profile-phone', 'profile-portfolio'].forEach((id) => {
-    document.getElementById(id)?.addEventListener('input', saveIdentity);
+  // Profile Tabs switching
+  document.querySelectorAll('.profile-tab[data-profile-tab]').forEach((btn) => {
+    btn.addEventListener('click', () => setActiveProfileTab(btn.dataset.profileTab));
   });
 
-  // Local CV Analyzer
+  // Multi-Profile Switcher
+  document.getElementById('profile-switcher-select')?.addEventListener('change', (e) => {
+    state.profilesStore = setActiveProfile(state.profilesStore, e.target.value);
+    saveProfilesStore(STORAGE_KEYS.PROFILES, state.profilesStore);
+    state.profile = syncProfileFields(getActiveProfile(state.profilesStore));
+    state.page = 1;
+    state.filters.onlyForProfile = isProfilePersonalized(state.profile);
+    renderProfileSummaryAndModal();
+    renderCategories();
+    renderJobs();
+    renderSocialRadar();
+  });
+
+  document.getElementById('btn-new-profile')?.addEventListener('click', () => {
+    const idx = (state.profilesStore.profiles?.length || 1) + 1;
+    const fresh = createEmptyProfile(`Profil ${idx}`, { isConfigured: false, educationMode: 'all' });
+    state.profilesStore = addNewProfile(state.profilesStore, fresh);
+    saveProfilesStore(STORAGE_KEYS.PROFILES, state.profilesStore);
+    state.profile = syncProfileFields(getActiveProfile(state.profilesStore));
+    setActiveProfileTab('metier');
+    renderProfileSummaryAndModal();
+    renderCategories();
+    renderJobs();
+    renderSocialRadar();
+    document.getElementById('profile-target-role')?.focus();
+    showNotice(`Nouveau profil « ${fresh.name} » créé. Saisissez le métier souhaité.`, 3500);
+  });
+
+  document.getElementById('btn-delete-profile')?.addEventListener('click', () => {
+    if ((state.profilesStore.profiles?.length || 0) <= 1) return;
+    const removedName = state.profile.name || 'ce profil';
+    state.profilesStore = deleteProfile(state.profilesStore, state.profilesStore.activeProfileId);
+    saveProfilesStore(STORAGE_KEYS.PROFILES, state.profilesStore);
+    state.profile = syncProfileFields(getActiveProfile(state.profilesStore));
+    state.filters.onlyForProfile = isProfilePersonalized(state.profile);
+    renderProfileSummaryAndModal();
+    renderCategories();
+    renderJobs();
+    renderSocialRadar();
+    showNotice(`Profil « ${removedName} » supprimé.`, 3500);
+  });
+
+  // Modal Role & City live sync
+  const syncModalRole = debounce((val) => {
+    const clean = val.trim();
+    const inferred = clean ? detectDomains(clean, clean) : [];
+    const nextDomains = inferred.length > 0 && state.profile.selectedDomains.length === 0
+      ? inferred
+      : state.profile.selectedDomains;
+    persistActiveProfile({
+      targetRole: clean,
+      presetId: '',
+      selectedDomains: nextDomains,
+      isConfigured: Boolean(clean || nextDomains.length > 0 || state.profile.customSkills.length > 0)
+    });
+    renderProfileSummaryAndModal();
+    renderJobs();
+    renderSocialRadar();
+  }, 200);
+
+  document.getElementById('profile-target-role')?.addEventListener('input', (e) => {
+    syncModalRole(e.target.value);
+  });
+
+  document.getElementById('profile-preferred-city')?.addEventListener('change', (e) => {
+    persistActiveProfile({ preferredCity: e.target.value, city: e.target.value });
+    renderProfileSummaryAndModal();
+    renderJobs();
+    renderSocialRadar();
+  });
+
+  // Sector filter search inside Profile Modal
+  document.getElementById('profile-sector-filter')?.addEventListener('input', (e) => {
+    state.sectorFilterQuery = e.target.value;
+    renderSectorTilesInModal();
+  });
+
+  document.getElementById('btn-clear-sectors')?.addEventListener('click', () => {
+    persistActiveProfile({ selectedDomains: [], presetId: '' });
+    renderProfileSummaryAndModal();
+    renderJobs();
+    renderSocialRadar();
+  });
+
+  document.getElementById('domain-chips').addEventListener('click', (e) => {
+    const btn = e.target.closest('[data-profile-domain]');
+    if (!btn) return;
+    const id = btn.dataset.profileDomain;
+    const set = new Set(state.profile.selectedDomains || []);
+    if (set.has(id)) set.delete(id);
+    else set.add(id);
+    const nextDomains = Array.from(set);
+    persistActiveProfile({
+      selectedDomains: nextDomains,
+      presetId: '',
+      isConfigured: Boolean(nextDomains.length > 0 || state.profile.targetRole.trim() || state.profile.customSkills.length > 0)
+    });
+    renderProfileSummaryAndModal();
+    renderJobs();
+    renderSocialRadar();
+  });
+
+  document.getElementById('profile-edu-mode').addEventListener('change', (e) => {
+    persistActiveProfile({ educationMode: e.target.value });
+    renderProfileSummaryAndModal();
+    renderJobs();
+  });
+
+  document.getElementById('toggle-certifs').addEventListener('change', (e) => {
+    persistActiveProfile({ prioritizeCertifications: e.target.checked });
+    renderProfileSummaryAndModal();
+    renderJobs();
+  });
+
+  document.getElementById('toggle-polyvalence').addEventListener('change', (e) => {
+    persistActiveProfile({ prioritizePolyvalence: e.target.checked });
+    renderProfileSummaryAndModal();
+    renderJobs();
+  });
+
+  // Apply button in Profile modal: flush role/identity & activate "Pour mon profil" if configured
+  document.getElementById('btn-apply-profile')?.addEventListener('click', () => {
+    const roleVal = document.getElementById('profile-target-role')?.value.trim() || '';
+    const fullName = document.getElementById('profile-fullname')?.value.trim() || '';
+    const phone = document.getElementById('profile-phone')?.value.trim() || '';
+    const portfolioUrl = sanitizeUrl(document.getElementById('profile-portfolio')?.value.trim() || '');
+
+    const inferred = roleVal ? detectDomains(roleVal, roleVal) : [];
+    const nextDomains = inferred.length > 0 && (state.profile.selectedDomains || []).length === 0
+      ? inferred
+      : (state.profile.selectedDomains || []);
+
+    const hasChanges = roleVal !== state.profile.targetRole
+      || fullName !== state.profile.fullName
+      || phone !== state.profile.phone
+      || portfolioUrl !== state.profile.portfolioUrl
+      || nextDomains.length !== (state.profile.selectedDomains || []).length;
+
+    if (hasChanges) {
+      persistActiveProfile({
+        targetRole: roleVal,
+        selectedDomains: nextDomains,
+        fullName,
+        phone,
+        portfolioUrl,
+        isConfigured: Boolean(
+          roleVal
+          || nextDomains.length > 0
+          || (state.profile.customSkills || []).length > 0
+          || (state.profile.preferredCity || state.profile.city || '').trim()
+        )
+      });
+    }
+    if (isProfilePersonalized(state.profile)) {
+      state.filters.onlyForProfile = true;
+    }
+    state.page = 1;
+    renderProfileSummaryAndModal();
+    renderCategories();
+    renderJobs();
+    renderSocialRadar();
+  });
+
+  // Tab 2: Skills & Local CV Analyzer
+  const addSkill = () => {
+    const input = document.getElementById('skill-input');
+    const val = input.value.trim();
+    if (!val) return;
+    const current = state.profile.customSkills || [];
+    if (!current.some((s) => s.toLowerCase() === val.toLowerCase())) {
+      persistActiveProfile({ customSkills: [...current, val], isConfigured: true });
+      renderProfileSummaryAndModal();
+      renderJobs();
+    }
+    input.value = '';
+  };
+
+  document.getElementById('btn-add-skill').addEventListener('click', addSkill);
+  document.getElementById('skill-input').addEventListener('keydown', (e) => {
+    if (e.key === 'Enter') {
+      e.preventDefault();
+      addSkill();
+    }
+  });
+
+  document.getElementById('btn-clear-skills')?.addEventListener('click', () => {
+    persistActiveProfile({ customSkills: [] });
+    renderProfileSummaryAndModal();
+    renderJobs();
+  });
+
+  document.getElementById('custom-skills-list').addEventListener('click', (e) => {
+    const btn = e.target.closest('[data-remove-skill]');
+    if (!btn) return;
+    const skill = btn.dataset.removeSkill;
+    persistActiveProfile({
+      customSkills: (state.profile.customSkills || []).filter((s) => s !== skill)
+    });
+    renderProfileSummaryAndModal();
+    renderJobs();
+  });
+
   document.getElementById('btn-analyze-cv')?.addEventListener('click', () => {
     const cvText = document.getElementById('cv-paste-input').value.trim();
     const resBox = document.getElementById('cv-analysis-result');
     if (cvText.length < 20) {
       resBox.hidden = false;
-      resBox.textContent = 'Collez au moins quelques lignes de votre CV (expériences, outils ou formations).';
+      resBox.textContent = 'Collez au moins quelques lignes de votre CV (métier, expériences, permis, outils ou formations).';
       return;
     }
 
     const analysis = analyzeCandidateCvText(cvText);
     const mergedSkills = Array.from(new Set([...(state.profile.customSkills || []), ...analysis.skills]));
-    state.profile.customSkills = mergedSkills;
-    if (analysis.domains.length > 0) {
-      state.profile.selectedDomains = Array.from(new Set([...(state.profile.selectedDomains || []), ...analysis.domains]));
-    }
-    if (analysis.educationMode) {
-      state.profile.educationMode = analysis.educationMode;
-    }
-    if (analysis.contact.fullName && !state.profile.fullName) state.profile.fullName = analysis.contact.fullName;
-    if (analysis.contact.phone && !state.profile.phone) state.profile.phone = analysis.contact.phone;
-    if (analysis.contact.portfolioUrl && !state.profile.portfolioUrl) state.profile.portfolioUrl = analysis.contact.portfolioUrl;
+    const mergedDomains = analysis.domains.length > 0
+      ? Array.from(new Set([...(state.profile.selectedDomains || []), ...analysis.domains]))
+      : state.profile.selectedDomains;
 
-    saveJson(STORAGE_KEYS.PROFILE, state.profile);
+    const patch = {
+      customSkills: mergedSkills,
+      selectedDomains: mergedDomains,
+      isConfigured: true
+    };
+    if (analysis.targetRole && !state.profile.targetRole) patch.targetRole = analysis.targetRole;
+    if (analysis.preferredCity && !state.profile.preferredCity) {
+      patch.preferredCity = analysis.preferredCity;
+      patch.city = analysis.preferredCity;
+    }
+    if (analysis.educationMode) patch.educationMode = analysis.educationMode;
+    if (analysis.contact.fullName && !state.profile.fullName) patch.fullName = analysis.contact.fullName;
+    if (analysis.contact.phone && !state.profile.phone) patch.phone = analysis.contact.phone;
+    if (analysis.contact.portfolioUrl && !state.profile.portfolioUrl) patch.portfolioUrl = analysis.contact.portfolioUrl;
+
+    persistActiveProfile(patch);
     renderProfileSummaryAndModal();
     renderCategories();
     renderJobs();
+    renderSocialRadar();
 
     resBox.hidden = false;
     resBox.innerHTML = `
@@ -1750,7 +2466,19 @@ function bindEvents() {
     }
   });
 
-  // Workspace Backup Export / Import
+  // Tab 3: Identity & Backup
+  const saveIdentity = debounce(() => {
+    persistActiveProfile({
+      fullName: document.getElementById('profile-fullname').value.trim(),
+      phone: document.getElementById('profile-phone').value.trim(),
+      portfolioUrl: sanitizeUrl(document.getElementById('profile-portfolio').value.trim())
+    });
+  }, 250);
+
+  ['profile-fullname', 'profile-phone', 'profile-portfolio'].forEach((id) => {
+    document.getElementById(id)?.addEventListener('input', saveIdentity);
+  });
+
   document.getElementById('btn-export-backup')?.addEventListener('click', () => {
     const json = exportWorkspaceBackup({
       profile: state.profile,
@@ -1773,95 +2501,35 @@ function bindEvents() {
     try {
       const text = await file.text();
       const restored = parseWorkspaceBackup(text);
-      state.profile = mergeProfile(restored.profile);
+      const restoredCity = typeof restored.profile?.preferredCity === 'string'
+        ? restored.profile.preferredCity
+        : (typeof restored.profile?.city === 'string' ? restored.profile.city : '');
+      persistActiveProfile({
+        ...restored.profile,
+        preferredCity: restoredCity,
+        city: restoredCity
+      });
       state.tracker = normalizeTrackerMap(restored.tracker);
       state.importedJobs = restored.importedJobs;
-      saveJson(STORAGE_KEYS.PROFILE, state.profile);
       saveJson(STORAGE_KEYS.TRACKER, state.tracker);
       saveJson(STORAGE_KEYS.IMPORTED, state.importedJobs);
       populateSourceDropdown();
       renderProfileSummaryAndModal();
       renderCategories();
       renderJobs();
+      renderSocialRadar();
       showNotice('Sauvegarde restaurée avec succès !', 4500);
     } catch (err) {
       showNotice(err.message || 'Impossible d’importer ce fichier de sauvegarde.', 5000);
     }
   });
 
-  // Profile Modal Interactions
-  document.getElementById('domain-chips').addEventListener('click', (e) => {
-    const btn = e.target.closest('[data-profile-domain]');
-    if (!btn) return;
-    const id = btn.dataset.profileDomain;
-    const set = new Set(state.profile.selectedDomains || []);
-    if (set.has(id)) set.delete(id);
-    else set.add(id);
-    state.profile.selectedDomains = Array.from(set);
-    saveJson(STORAGE_KEYS.PROFILE, state.profile);
-    renderProfileSummaryAndModal();
-    renderJobs();
-  });
-
-  document.getElementById('profile-edu-mode').addEventListener('change', (e) => {
-    state.profile.educationMode = e.target.value;
-    saveJson(STORAGE_KEYS.PROFILE, state.profile);
-    renderProfileSummaryAndModal();
-    renderJobs();
-  });
-
-  document.getElementById('toggle-certifs').addEventListener('change', (e) => {
-    state.profile.prioritizeCertifications = e.target.checked;
-    saveJson(STORAGE_KEYS.PROFILE, state.profile);
-    renderProfileSummaryAndModal();
-    renderJobs();
-  });
-
-  document.getElementById('toggle-polyvalence').addEventListener('change', (e) => {
-    state.profile.prioritizePolyvalence = e.target.checked;
-    saveJson(STORAGE_KEYS.PROFILE, state.profile);
-    renderProfileSummaryAndModal();
-    renderJobs();
-  });
-
-  const addSkill = () => {
-    const input = document.getElementById('skill-input');
-    const val = input.value.trim();
-    if (!val) return;
-    const current = state.profile.customSkills || [];
-    if (!current.some((s) => s.toLowerCase() === val.toLowerCase())) {
-      state.profile.customSkills = [...current, val];
-      saveJson(STORAGE_KEYS.PROFILE, state.profile);
-      renderProfileSummaryAndModal();
-      renderJobs();
-    }
-    input.value = '';
-  };
-
-  document.getElementById('btn-add-skill').addEventListener('click', addSkill);
-  document.getElementById('skill-input').addEventListener('keydown', (e) => {
-    if (e.key === 'Enter') {
-      e.preventDefault();
-      addSkill();
-    }
-  });
-
-  document.getElementById('custom-skills-list').addEventListener('click', (e) => {
-    const btn = e.target.closest('[data-remove-skill]');
-    if (!btn) return;
-    const skill = btn.dataset.removeSkill;
-    state.profile.customSkills = (state.profile.customSkills || []).filter((s) => s !== skill);
-    saveJson(STORAGE_KEYS.PROFILE, state.profile);
-    renderProfileSummaryAndModal();
-    renderJobs();
-  });
-
   document.getElementById('btn-reset-profile').addEventListener('click', () => {
-    state.profile = structuredClone(DEFAULT_USER_PROFILE);
-    saveJson(STORAGE_KEYS.PROFILE, state.profile);
+    applyPresetToActiveProfile('all', { activateScope: false });
+    state.sectorFilterQuery = '';
+    const filterEl = document.getElementById('profile-sector-filter');
+    if (filterEl) filterEl.value = '';
     renderProfileSummaryAndModal();
-    renderJobs();
-    showNotice('Profil polyvalent par défaut restauré.');
   });
 
   // Importer Form & Live Link Preview

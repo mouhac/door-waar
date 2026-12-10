@@ -1,0 +1,1734 @@
+/* ==========================================================================
+   Door Waar — V3 Universal Multi-Role UI, Scope Switcher & 3-Tab Profile Modal
+   Système éditorial clair cohérent avec styles.css, lot1-branding-links.css
+   et lot3-intelligence-crm.css.
+   Tokens : --bg-page, --bg-card, --bg-surface, --bg-chip, --navy (#05264e),
+            --primary (#3c65f5), --success (#0f8a5f), --warning (#b45309),
+            --border (#e0e6f7), Plus Jakarta Sans + DM Sans.
+   Règles strictes : zéro soulignement parasite sur les boutons, hauteurs
+   uniformes, zéro débordement horizontal, support complet mobile & dark mode.
+   ========================================================================== */
+
+/* ==========================================================================
+   1. Express Role / Métier Personalization Strip (.role-express-bar)
+   ========================================================================== */
+.role-express-bar {
+  width: 100%;
+  min-width: 0;
+  max-width: 100%;
+}
+
+.role-express-card {
+  position: relative;
+  background: var(--bg-surface, #ffffff);
+  border: 1px solid var(--border, #e0e6f7);
+  border-radius: var(--radius-lg, 16px);
+  padding: 22px 24px 20px;
+  box-shadow: var(--shadow-sm, 0 2px 8px rgba(5, 38, 78, 0.04));
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  min-width: 0;
+  max-width: 100%;
+}
+
+.role-express-card::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 3px;
+  background: linear-gradient(90deg, #00c896 0%, #3c65f5 52%, #05264e 100%);
+  pointer-events: none;
+}
+
+/* Top row: Icon + Title + Active Profile Pill + Secondary Modal Action */
+.role-express-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  flex-wrap: wrap;
+  min-width: 0;
+}
+
+.role-express-head-left {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  flex: 1 1 320px;
+  min-width: 0;
+  max-width: 100%;
+}
+
+.role-express-icon {
+  width: 48px;
+  height: 48px;
+  border-radius: 12px;
+  background: var(--primary-soft, #eef2ff);
+  color: var(--primary, #3c65f5);
+  display: grid;
+  place-items: center;
+  flex-shrink: 0;
+}
+
+.role-express-copy {
+  min-width: 0;
+  max-width: 100%;
+  flex: 1 1 0%;
+}
+
+.role-express-eyebrow {
+  font-family: var(--font-body);
+  font-size: 0.71rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--primary, #3c65f5);
+  margin: 0 0 3px;
+  overflow-wrap: break-word;
+}
+
+.role-express-title-row {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 8px 10px;
+  margin-bottom: 2px;
+  min-width: 0;
+  max-width: 100%;
+}
+
+.role-express-title {
+  font-family: var(--font-display);
+  font-size: 1.08rem;
+  font-weight: 800;
+  letter-spacing: -0.015em;
+  color: var(--navy, #05264e);
+  margin: 0;
+  line-height: 1.25;
+  overflow-wrap: break-word;
+}
+
+.role-express-desc {
+  margin: 0;
+  font-size: 0.84rem;
+  color: var(--text-muted, #66789c);
+  line-height: 1.45;
+  overflow-wrap: break-word;
+}
+
+.active-profile-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 4px 10px;
+  border-radius: var(--radius-full, 999px);
+  background: var(--success-bg, #e6f7f0);
+  border: 1px solid #b7ebd6;
+  color: var(--success, #0f8a5f);
+  font-size: 0.74rem;
+  font-weight: 700;
+  line-height: 1.3;
+  max-width: 100%;
+  min-width: 0;
+}
+
+.active-profile-pill span:last-child {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  min-width: 0;
+}
+
+.active-profile-pill.is-neutral {
+  background: var(--bg-chip, #eff3fc);
+  border-color: var(--border, #e0e6f7);
+  color: var(--navy, #05264e);
+}
+
+.active-profile-dot {
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background: currentColor;
+  flex-shrink: 0;
+}
+
+.role-express-actions {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex-shrink: 0;
+  flex-wrap: wrap;
+}
+
+.role-express-actions .btn {
+  height: 38px;
+  padding: 0 14px;
+  font-size: 0.83rem;
+  text-decoration: none;
+}
+
+.role-express-actions .btn:hover,
+.role-express-actions .btn:focus-visible {
+  text-decoration: none;
+}
+
+/* Bottom row: Inline Role Input + City Select + Submit CTA */
+.role-express-form {
+  display: grid;
+  grid-template-columns: minmax(0, 1.8fr) minmax(170px, 0.85fr) auto;
+  gap: 10px;
+  align-items: center;
+  width: 100%;
+  min-width: 0;
+}
+
+.role-express-input-wrap,
+.role-express-city-wrap {
+  position: relative;
+  display: flex;
+  align-items: center;
+  min-width: 0;
+  width: 100%;
+}
+
+.role-express-field-icon {
+  position: absolute;
+  left: 12px;
+  color: var(--text-muted, #66789c);
+  pointer-events: none;
+  flex-shrink: 0;
+}
+
+.role-express-input {
+  width: 100%;
+  min-width: 0;
+  height: 40px;
+  padding: 0 12px;
+  font-family: var(--font-body);
+  font-size: 0.88rem;
+  color: var(--navy, #05264e);
+  background: var(--bg-card, #f8faff);
+  border: 1px solid var(--border-strong, #c8d3ee);
+  border-radius: var(--radius-sm, 8px);
+  outline: none;
+  transition: border-color 0.16s ease, background-color 0.16s ease, box-shadow 0.16s ease;
+}
+
+.role-express-input-wrap .role-express-input {
+  padding-left: 36px;
+}
+
+.role-express-input::placeholder {
+  color: var(--text-muted, #66789c);
+}
+
+.role-express-input:focus {
+  background: var(--bg-surface, #ffffff);
+  border-color: var(--primary, #3c65f5);
+  box-shadow: 0 0 0 3px rgba(60, 101, 245, 0.14);
+}
+
+.role-express-city {
+  width: 100%;
+  min-width: 0;
+  height: 40px;
+  padding: 8px 28px 8px 12px;
+  font-family: var(--font-body);
+  font-size: 0.86rem;
+  font-weight: 500;
+  line-height: 1.3;
+  color: var(--navy, #05264e);
+  background: var(--bg-card, #f8faff);
+  border: 1px solid var(--border-strong, #c8d3ee);
+  border-radius: var(--radius-sm, 8px);
+  outline: none;
+  cursor: pointer;
+  text-overflow: ellipsis;
+  overflow: hidden;
+  white-space: nowrap;
+  transition: border-color 0.16s ease, background-color 0.16s ease, box-shadow 0.16s ease;
+}
+
+.role-express-city-wrap .role-express-city {
+  padding: 8px 28px 8px 36px;
+}
+
+.role-express-city:focus {
+  background: var(--bg-surface, #ffffff);
+  border-color: var(--primary, #3c65f5);
+  box-shadow: 0 0 0 3px rgba(60, 101, 245, 0.14);
+}
+
+.role-express-submit,
+.role-express-form .btn {
+  height: 40px;
+  padding: 0 18px;
+  font-size: 0.86rem;
+  font-weight: 600;
+  text-decoration: none;
+  white-space: nowrap;
+}
+
+.role-express-submit:hover,
+.role-express-form .btn:hover {
+  text-decoration: none;
+}
+
+/* Quick One-Click Sector Preset Pills */
+.role-presets-row {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 7px;
+  padding-top: 12px;
+  border-top: 1px solid var(--border, #e0e6f7);
+  min-width: 0;
+}
+
+.role-presets-label {
+  font-size: 0.76rem;
+  font-weight: 700;
+  color: var(--text-muted, #66789c);
+  margin-right: 4px;
+  white-space: nowrap;
+}
+
+.role-preset-pill {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 5px;
+  height: 32px;
+  padding: 0 12px;
+  border-radius: var(--radius-full, 999px);
+  border: 1px solid var(--border, #e0e6f7);
+  background: var(--bg-card, #f8faff);
+  color: var(--navy, #05264e);
+  font-family: var(--font-body);
+  font-size: 0.78rem;
+  font-weight: 600;
+  line-height: 1;
+  text-decoration: none;
+  white-space: nowrap;
+  cursor: pointer;
+  transition: background-color 0.16s ease, border-color 0.16s ease, color 0.16s ease, transform 0.14s ease;
+}
+
+.role-preset-pill:hover {
+  border-color: var(--primary, #3c65f5);
+  color: var(--primary, #3c65f5);
+  background: var(--primary-soft, #eef2ff);
+  text-decoration: none;
+  transform: translateY(-1px);
+}
+
+.role-preset-pill:focus-visible {
+  outline: 2px solid var(--primary, #3c65f5);
+  outline-offset: 2px;
+  text-decoration: none;
+}
+
+.role-preset-pill.active,
+.role-preset-pill[aria-pressed="true"] {
+  background: var(--primary, #3c65f5);
+  border-color: var(--primary, #3c65f5);
+  color: #ffffff;
+  box-shadow: 0 4px 12px -4px rgba(60, 101, 245, 0.5);
+}
+
+.role-preset-pill.active:hover,
+.role-preset-pill[aria-pressed="true"]:hover {
+  background: var(--primary-hover, #2952e3);
+  border-color: var(--primary-hover, #2952e3);
+  color: #ffffff;
+}
+
+/* ==========================================================================
+   2. Scope Switcher ("Toutes les offres" vs "Pour mon profil") inside #offres
+   ========================================================================== */
+.scope-switcher-wrap {
+  display: flex;
+  justify-content: center;
+  margin-bottom: 16px;
+  width: 100%;
+  min-width: 0;
+}
+
+.scope-switcher {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 4px;
+  padding: 4px;
+  margin: 0 auto 16px;
+  background: var(--bg-chip, #eff3fc);
+  border: 1px solid var(--border, #e0e6f7);
+  border-radius: var(--radius-full, 999px);
+  max-width: 100%;
+  min-width: 0;
+}
+
+.scope-switcher-wrap .scope-switcher {
+  margin: 0;
+}
+
+/* Center cleanly even when placed as direct block child inside #offres .container */
+#offres .container > .scope-switcher {
+  display: flex;
+  width: fit-content;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.scope-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 7px;
+  height: 36px;
+  padding: 0 16px;
+  border: 1px solid transparent;
+  border-radius: var(--radius-full, 999px);
+  background: transparent;
+  color: var(--text-muted, #66789c);
+  font-family: var(--font-body);
+  font-size: 0.85rem;
+  font-weight: 600;
+  line-height: 1;
+  text-decoration: none;
+  white-space: nowrap;
+  cursor: pointer;
+  min-width: 0;
+  transition: background-color 0.16s ease, color 0.16s ease, border-color 0.16s ease, box-shadow 0.16s ease;
+}
+
+.scope-btn:hover {
+  color: var(--navy, #05264e);
+  text-decoration: none;
+}
+
+.scope-btn:focus-visible {
+  outline: 2px solid var(--primary, #3c65f5);
+  outline-offset: 2px;
+  text-decoration: none;
+}
+
+.scope-btn.active,
+.scope-btn[aria-pressed="true"],
+.scope-btn[aria-selected="true"] {
+  background: var(--bg-surface, #ffffff);
+  color: var(--primary, #3c65f5);
+  border-color: var(--border, #e0e6f7);
+  box-shadow: 0 2px 8px rgba(5, 38, 78, 0.08);
+}
+
+.scope-btn-label {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  max-width: 240px;
+}
+
+.scope-count {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 22px;
+  height: 20px;
+  padding: 0 7px;
+  border-radius: var(--radius-full, 999px);
+  background: rgba(5, 38, 78, 0.08);
+  color: var(--navy, #05264e);
+  font-size: 0.73rem;
+  font-weight: 700;
+  line-height: 1;
+  flex-shrink: 0;
+}
+
+.scope-btn.active .scope-count,
+.scope-btn[aria-pressed="true"] .scope-count,
+.scope-btn[aria-selected="true"] .scope-count {
+  background: var(--primary-soft, #eef2ff);
+  color: var(--primary, #3c65f5);
+}
+
+/* ==========================================================================
+   3. Expandable Categories Grid Toggle (.categories-footer-toggle)
+   ========================================================================== */
+.categories-footer-toggle {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-top: 20px;
+  width: 100%;
+}
+
+.btn-expand-categories {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  height: 38px;
+  padding: 0 18px;
+  border-radius: var(--radius-sm, 8px);
+  border: 1px solid var(--border-strong, #c8d3ee);
+  background: var(--bg-surface, #ffffff);
+  color: var(--navy, #05264e);
+  font-family: var(--font-body);
+  font-size: 0.85rem;
+  font-weight: 600;
+  line-height: 1;
+  text-decoration: none;
+  white-space: nowrap;
+  cursor: pointer;
+  transition: border-color 0.16s ease, color 0.16s ease, background-color 0.16s ease, transform 0.14s ease;
+}
+
+.btn-expand-categories:hover {
+  border-color: var(--primary, #3c65f5);
+  color: var(--primary, #3c65f5);
+  background: var(--primary-soft, #eef2ff);
+  text-decoration: none;
+  transform: translateY(-1px);
+}
+
+.btn-expand-categories:active {
+  transform: translateY(0);
+}
+
+.btn-expand-categories:focus-visible {
+  outline: 2px solid var(--primary, #3c65f5);
+  outline-offset: 2px;
+  text-decoration: none;
+}
+
+.btn-expand-categories .icon,
+.btn-expand-categories svg {
+  transition: transform 0.18s ease;
+}
+
+.btn-expand-categories.is-expanded .icon,
+.btn-expand-categories[aria-expanded="true"] .icon,
+.btn-expand-categories.is-expanded svg,
+.btn-expand-categories[aria-expanded="true"] svg {
+  transform: rotate(180deg);
+}
+
+/* ==========================================================================
+   4. Targeted Empty / Low-Results Radar Helper (.role-radar-fallback)
+   ========================================================================== */
+.role-radar-fallback {
+  background: linear-gradient(180deg, #f4f8ff 0%, #eef3ff 100%);
+  border: 1px solid #c7d6fe;
+  border-left: 4px solid var(--primary, #3c65f5);
+  border-radius: var(--radius-md, 12px);
+  padding: 18px 22px;
+  margin: 18px 0;
+  text-align: left;
+  min-width: 0;
+  max-width: 100%;
+}
+
+.role-radar-head {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+  margin-bottom: 12px;
+  min-width: 0;
+}
+
+.role-radar-icon {
+  width: 38px;
+  height: 38px;
+  border-radius: 10px;
+  background: var(--bg-surface, #ffffff);
+  border: 1px solid #c7d6fe;
+  color: var(--primary, #3c65f5);
+  display: grid;
+  place-items: center;
+  flex-shrink: 0;
+}
+
+.role-radar-copy {
+  min-width: 0;
+  flex: 1 1 auto;
+}
+
+.role-radar-title {
+  font-family: var(--font-display);
+  font-size: 0.98rem;
+  font-weight: 700;
+  color: var(--navy, #05264e);
+  margin: 0 0 4px;
+  line-height: 1.3;
+}
+
+.role-radar-desc {
+  margin: 0;
+  font-size: 0.85rem;
+  line-height: 1.5;
+  color: var(--text-body, #4f5e64);
+}
+
+.role-radar-role-chip {
+  display: inline-block;
+  padding: 1px 7px;
+  border-radius: 5px;
+  background: var(--bg-surface, #ffffff);
+  border: 1px solid #c7d6fe;
+  color: var(--primary, #3c65f5);
+  font-weight: 700;
+  font-size: 0.82rem;
+}
+
+.role-radar-links {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: 12px;
+  min-width: 0;
+}
+
+.role-radar-links .lp-btn,
+.role-radar-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  height: 36px;
+  padding: 0 13px;
+  border-radius: var(--radius-sm, 8px);
+  border: 1px solid var(--border-strong, #c8d3ee);
+  background: var(--bg-surface, #ffffff);
+  color: var(--navy, #05264e);
+  font-family: var(--font-body);
+  font-size: 0.81rem;
+  font-weight: 600;
+  line-height: 1;
+  text-decoration: none;
+  white-space: nowrap;
+  cursor: pointer;
+  transition: border-color 0.16s ease, background-color 0.16s ease, color 0.16s ease, transform 0.14s ease;
+}
+
+.role-radar-links .lp-btn:hover,
+.role-radar-btn:hover {
+  border-color: var(--primary, #3c65f5);
+  background: var(--primary, #3c65f5);
+  color: #ffffff;
+  text-decoration: none;
+  transform: translateY(-1px);
+}
+
+.role-radar-links .lp-btn:focus-visible,
+.role-radar-btn:focus-visible {
+  outline: 2px solid var(--primary, #3c65f5);
+  outline-offset: 2px;
+  text-decoration: none;
+}
+
+.role-radar-links .lp-btn-primary {
+  background: var(--primary, #3c65f5);
+  border-color: var(--primary, #3c65f5);
+  color: #ffffff;
+}
+
+.role-radar-links .lp-btn-primary:hover {
+  background: var(--primary-hover, #2952e3);
+  border-color: var(--primary-hover, #2952e3);
+  color: #ffffff;
+}
+
+/* Inside #empty-state: keep balanced alignment */
+.empty-state .role-radar-fallback {
+  max-width: 720px;
+  margin: 20px auto 0;
+}
+
+/* ==========================================================================
+   5. Redesigned 3-Tab #modal-profile & Multi-Profile Manager
+   ========================================================================== */
+
+/* 5a. Compact 1-Line Profile Switcher Bar (.profile-switcher-bar) */
+.profile-switcher-bar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  padding: 10px 12px;
+  background: var(--bg-card, #f8faff);
+  border: 1px solid var(--border, #e0e6f7);
+  border-radius: var(--radius-md, 12px);
+  margin-bottom: 14px;
+  min-width: 0;
+}
+
+.profile-switcher-left {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex: 1 1 auto;
+  min-width: 0;
+  flex-wrap: wrap;
+}
+
+.profile-switcher-label {
+  font-size: 0.76rem;
+  font-weight: 700;
+  color: var(--text-muted, #66789c);
+  white-space: nowrap;
+  flex-shrink: 0;
+}
+
+.profile-switcher-select {
+  flex: 1 1 200px;
+  min-width: 0;
+  width: 100%;
+  max-width: none;
+  height: 36px;
+  padding: 6px 28px 6px 12px;
+  font-family: var(--font-body);
+  font-size: 0.83rem;
+  font-weight: 600;
+  line-height: 1.3;
+  color: var(--navy, #05264e);
+  background: var(--bg-surface, #ffffff);
+  border: 1px solid var(--border-strong, #c8d3ee);
+  border-radius: var(--radius-sm, 8px);
+  outline: none;
+  cursor: pointer;
+  text-overflow: ellipsis;
+  overflow: hidden;
+  white-space: nowrap;
+}
+
+.profile-switcher-select:focus {
+  border-color: var(--primary, #3c65f5);
+  box-shadow: 0 0 0 3px rgba(60, 101, 245, 0.14);
+}
+
+.profile-switcher-controls {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  flex-shrink: 0;
+}
+
+.btn-new-profile,
+.profile-pill-add {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 5px;
+  height: 34px;
+  padding: 0 12px;
+  border-radius: var(--radius-sm, 8px);
+  border: 1px dashed var(--primary, #3c65f5);
+  background: var(--primary-soft, #eef2ff);
+  color: var(--primary, #3c65f5);
+  font-family: var(--font-body);
+  font-size: 0.8rem;
+  font-weight: 600;
+  line-height: 1;
+  text-decoration: none;
+  white-space: nowrap;
+  cursor: pointer;
+  transition: background-color 0.16s ease, color 0.16s ease, border-color 0.16s ease;
+}
+
+.btn-new-profile:hover,
+.profile-pill-add:hover {
+  background: var(--primary, #3c65f5);
+  border-style: solid;
+  color: #ffffff;
+  text-decoration: none;
+}
+
+.btn-new-profile:focus-visible,
+.profile-pill-add:focus-visible {
+  outline: 2px solid var(--primary, #3c65f5);
+  outline-offset: 2px;
+}
+
+.btn-delete-profile {
+  width: 34px;
+  height: 34px;
+  padding: 0;
+  border-radius: var(--radius-sm, 8px);
+  border: 1px solid var(--border-strong, #c8d3ee);
+  background: var(--bg-surface, #ffffff);
+  color: var(--text-muted, #66789c);
+  display: inline-grid;
+  place-items: center;
+  cursor: pointer;
+  flex-shrink: 0;
+  text-decoration: none;
+  transition: border-color 0.16s ease, color 0.16s ease, background-color 0.16s ease;
+}
+
+.btn-delete-profile:hover:not(:disabled) {
+  border-color: #ef4444;
+  color: #b91c1c;
+  background: #fef2f2;
+}
+
+.btn-delete-profile:disabled {
+  opacity: 0.4;
+  cursor: not-allowed;
+}
+
+/* 5b. Multi-Profile Switcher Box & Selectable Pills (.profile-switcher-box, .profile-pill) */
+.profile-switcher-box {
+  background: var(--bg-card, #f8faff);
+  border: 1px solid var(--border, #e0e6f7);
+  border-radius: var(--radius-md, 12px);
+  padding: 14px 16px;
+  margin-bottom: 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  min-width: 0;
+}
+
+.profile-switcher-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+.profile-switcher-title {
+  font-family: var(--font-display);
+  font-size: 0.86rem;
+  font-weight: 700;
+  color: var(--navy, #05264e);
+  margin: 0;
+}
+
+.profile-pills-row {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 7px;
+  min-width: 0;
+}
+
+.profile-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  height: 34px;
+  padding: 0 11px;
+  border-radius: var(--radius-full, 999px);
+  border: 1px solid var(--border-strong, #c8d3ee);
+  background: var(--bg-surface, #ffffff);
+  color: var(--navy, #05264e);
+  font-family: var(--font-body);
+  font-size: 0.8rem;
+  font-weight: 600;
+  line-height: 1;
+  text-decoration: none;
+  white-space: nowrap;
+  cursor: pointer;
+  max-width: 100%;
+  transition: background-color 0.16s ease, border-color 0.16s ease, color 0.16s ease;
+}
+
+.profile-pill:hover {
+  border-color: var(--primary, #3c65f5);
+  color: var(--primary, #3c65f5);
+  background: var(--primary-soft, #eef2ff);
+  text-decoration: none;
+}
+
+.profile-pill:focus-visible {
+  outline: 2px solid var(--primary, #3c65f5);
+  outline-offset: 2px;
+}
+
+.profile-pill.active,
+.profile-pill[aria-pressed="true"] {
+  background: var(--primary, #3c65f5);
+  border-color: var(--primary, #3c65f5);
+  color: #ffffff;
+}
+
+.profile-pill-name {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  max-width: 160px;
+}
+
+.profile-pill-delete {
+  display: inline-grid;
+  place-items: center;
+  width: 20px;
+  height: 20px;
+  padding: 0;
+  margin-right: -4px;
+  border: 0;
+  border-radius: 50%;
+  background: rgba(5, 38, 78, 0.08);
+  color: currentColor;
+  cursor: pointer;
+  flex-shrink: 0;
+  transition: background-color 0.14s ease, color 0.14s ease;
+}
+
+.profile-pill-delete:hover {
+  background: #ef4444;
+  color: #ffffff;
+}
+
+.profile-pill.active .profile-pill-delete {
+  background: rgba(255, 255, 255, 0.22);
+  color: #ffffff;
+}
+
+.profile-pill.active .profile-pill-delete:hover {
+  background: rgba(255, 255, 255, 0.36);
+}
+
+.preset-quick-row {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 6px;
+  padding-top: 8px;
+  border-top: 1px solid var(--border, #e0e6f7);
+}
+
+.preset-quick-label {
+  font-size: 0.74rem;
+  font-weight: 700;
+  color: var(--text-muted, #66789c);
+  margin-right: 4px;
+}
+
+.preset-quick-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  height: 30px;
+  padding: 0 10px;
+  border-radius: 6px;
+  border: 1px solid var(--border, #e0e6f7);
+  background: var(--bg-surface, #ffffff);
+  color: var(--navy, #05264e);
+  font-family: var(--font-body);
+  font-size: 0.76rem;
+  font-weight: 600;
+  text-decoration: none;
+  cursor: pointer;
+  transition: border-color 0.16s ease, color 0.16s ease, background-color 0.16s ease;
+}
+
+.preset-quick-btn:hover {
+  border-color: var(--primary, #3c65f5);
+  color: var(--primary, #3c65f5);
+  background: var(--primary-soft, #eef2ff);
+  text-decoration: none;
+}
+
+/* 5c. Profile Modal 3-Tab Segmented Navigation (.profile-tabs, .profile-tab) */
+.profile-tabs {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 4px;
+  padding: 4px;
+  background: var(--bg-chip, #eff3fc);
+  border: 1px solid var(--border, #e0e6f7);
+  border-radius: var(--radius-md, 12px);
+  margin-bottom: 18px;
+  width: 100%;
+  min-width: 0;
+}
+
+.profile-tab {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 7px;
+  height: 38px;
+  padding: 0 12px;
+  border: 1px solid transparent;
+  border-radius: var(--radius-sm, 8px);
+  background: transparent;
+  color: var(--text-muted, #66789c);
+  font-family: var(--font-body);
+  font-size: 0.83rem;
+  font-weight: 600;
+  line-height: 1;
+  text-decoration: none;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  min-width: 0;
+  cursor: pointer;
+  transition: background-color 0.16s ease, color 0.16s ease, border-color 0.16s ease, box-shadow 0.16s ease;
+}
+
+.profile-tab:hover {
+  color: var(--navy, #05264e);
+  text-decoration: none;
+}
+
+.profile-tab:focus-visible {
+  outline: 2px solid var(--primary, #3c65f5);
+  outline-offset: 1px;
+  text-decoration: none;
+}
+
+.profile-tab.active,
+.profile-tab[aria-selected="true"] {
+  background: var(--bg-surface, #ffffff);
+  color: var(--primary, #3c65f5);
+  border-color: var(--border, #e0e6f7);
+  box-shadow: 0 2px 6px rgba(5, 38, 78, 0.08);
+}
+
+/* 5d. Profile Tab Panels (.profile-tab-panel) */
+.profile-tab-panel {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  min-width: 0;
+  max-width: 100%;
+}
+
+.profile-tab-panel[hidden] {
+  display: none !important;
+}
+
+.profile-tab-panel .profile-modal-section,
+.profile-tab-panel .cv-analyzer-box,
+.profile-tab-panel .workspace-card,
+.profile-tab-panel .profile-checks,
+.profile-tab-panel .identity-grid {
+  margin-top: 0;
+  margin-bottom: 0;
+}
+
+/* 5e. Role & City 2-Column Fields Grid (.role-fields-grid) */
+.role-fields-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 14px;
+  min-width: 0;
+}
+
+.role-fields-grid > * {
+  min-width: 0;
+}
+
+.role-fields-grid .form-control {
+  height: 40px;
+}
+
+.role-fields-grid select.form-control {
+  padding-right: 28px;
+  text-overflow: ellipsis;
+  overflow: hidden;
+  white-space: nowrap;
+}
+
+/* 5f. Preset Quick 4-Column Equal Grid (.preset-grid-4, .preset-tile) */
+.preset-grid-4 {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 8px;
+  width: 100%;
+  min-width: 0;
+}
+
+.preset-tile {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  min-height: 40px;
+  height: 100%;
+  padding: 7px 10px;
+  border-radius: var(--radius-sm, 8px);
+  border: 1px solid var(--border-strong, #c8d3ee);
+  background: var(--bg-surface, #ffffff);
+  color: var(--navy, #05264e);
+  font-family: var(--font-body);
+  font-size: 0.78rem;
+  font-weight: 600;
+  line-height: 1.25;
+  text-align: center;
+  text-decoration: none;
+  cursor: pointer;
+  min-width: 0;
+  transition: border-color 0.16s ease, background-color 0.16s ease, color 0.16s ease, box-shadow 0.16s ease;
+}
+
+.preset-tile:hover {
+  border-color: var(--primary, #3c65f5);
+  color: var(--primary, #3c65f5);
+  background: var(--primary-soft, #eef2ff);
+  text-decoration: none;
+}
+
+.preset-tile:focus-visible {
+  outline: 2px solid var(--primary, #3c65f5);
+  outline-offset: 2px;
+  text-decoration: none;
+}
+
+.preset-tile.active,
+.preset-tile[aria-pressed="true"] {
+  background: var(--primary-soft, #eef2ff);
+  border-color: var(--primary, #3c65f5);
+  color: var(--primary, #3c65f5);
+  box-shadow: 0 0 0 1px var(--primary, #3c65f5);
+}
+
+/* 5g. Sector Filter Bar + Uniform 3-Column Sector Grid (.sector-filter-bar, .sector-grid-3, .sector-tile) */
+.sector-filter-bar {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 10px;
+  width: 100%;
+  min-width: 0;
+}
+
+.sector-filter-bar .form-control,
+#profile-sector-filter {
+  flex: 1 1 auto;
+  min-width: 0;
+  height: 36px;
+  padding: 0 12px;
+  font-size: 0.83rem;
+}
+
+.sector-count-badge {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  height: 30px;
+  padding: 0 10px;
+  border-radius: var(--radius-full, 999px);
+  background: var(--bg-chip, #eff3fc);
+  border: 1px solid var(--border, #e0e6f7);
+  color: var(--navy, #05264e);
+  font-size: 0.75rem;
+  font-weight: 700;
+  white-space: nowrap;
+  flex-shrink: 0;
+}
+
+.sector-filter-bar .btn,
+.btn-clear-sectors {
+  height: 36px;
+  padding: 0 12px;
+  font-size: 0.79rem;
+  white-space: nowrap;
+  flex-shrink: 0;
+  text-decoration: none;
+}
+
+.sector-grid-3 {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 8px;
+  width: 100%;
+  min-width: 0;
+}
+
+.sector-tile {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  min-height: 44px;
+  height: 100%;
+  padding: 8px 10px;
+  border-radius: var(--radius-sm, 8px);
+  border: 1px solid var(--border, #e0e6f7);
+  background: var(--bg-surface, #ffffff);
+  color: var(--navy, #05264e);
+  font-family: var(--font-body);
+  font-size: 0.8rem;
+  font-weight: 600;
+  line-height: 1.25;
+  text-align: left;
+  text-decoration: none;
+  cursor: pointer;
+  min-width: 0;
+  transition: border-color 0.16s ease, background-color 0.16s ease, color 0.16s ease, box-shadow 0.16s ease;
+}
+
+.sector-tile:hover {
+  border-color: var(--primary, #3c65f5);
+  background: var(--bg-card, #f8faff);
+  color: var(--primary, #3c65f5);
+  text-decoration: none;
+}
+
+.sector-tile:focus-visible {
+  outline: 2px solid var(--primary, #3c65f5);
+  outline-offset: 2px;
+  text-decoration: none;
+}
+
+.sector-tile.active,
+.sector-tile[aria-pressed="true"] {
+  background: var(--primary-soft, #eef2ff);
+  border-color: var(--primary, #3c65f5);
+  color: var(--primary, #3c65f5);
+  box-shadow: 0 0 0 1px rgba(60, 101, 245, 0.25);
+}
+
+.sector-tile-icon {
+  width: 26px;
+  height: 26px;
+  border-radius: 6px;
+  background: var(--bg-chip, #eff3fc);
+  color: var(--text-muted, #66789c);
+  display: inline-grid;
+  place-items: center;
+  flex-shrink: 0;
+  transition: background-color 0.16s ease, color 0.16s ease;
+}
+
+.sector-tile:hover .sector-tile-icon {
+  background: var(--primary-soft, #eef2ff);
+  color: var(--primary, #3c65f5);
+}
+
+.sector-tile.active .sector-tile-icon,
+.sector-tile[aria-pressed="true"] .sector-tile-icon {
+  background: var(--primary, #3c65f5);
+  color: #ffffff;
+}
+
+.sector-tile-label {
+  min-width: 0;
+  overflow: hidden;
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+}
+
+/* 5h. Compact Domain Chips Grid (15 sectors cleanly fitted in 3–4 rows) */
+.domain-chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 7px;
+  min-width: 0;
+}
+
+.domain-chip {
+  padding: 7px 11px;
+  font-size: 0.81rem;
+  line-height: 1.25;
+  gap: 6px;
+  text-decoration: none;
+  transition: border-color 0.16s ease, background-color 0.16s ease, color 0.16s ease;
+}
+
+.domain-chip:hover {
+  border-color: var(--primary, #3c65f5);
+  color: var(--primary, #3c65f5);
+  text-decoration: none;
+}
+
+.domain-chip:focus-visible {
+  outline: 2px solid var(--primary, #3c65f5);
+  outline-offset: 2px;
+}
+
+/* 5i. Profile Modal Grid & Select Clipping Fix */
+.profile-modal-grid {
+  grid-template-columns: minmax(260px, 1.12fr) minmax(240px, 1fr);
+  gap: 14px;
+  align-items: start;
+}
+
+.profile-modal-grid > * {
+  min-width: 0;
+}
+
+.profile-modal-grid .form-control {
+  height: 40px;
+}
+
+.profile-modal-grid select.form-control {
+  padding-right: 28px;
+  text-overflow: ellipsis;
+  overflow: hidden;
+  white-space: nowrap;
+}
+
+.profile-modal-grid .inline-input-group {
+  align-items: center;
+}
+
+.profile-modal-grid .inline-input-group .btn {
+  height: 40px;
+  padding: 0 14px;
+  flex-shrink: 0;
+  text-decoration: none;
+}
+
+/* 5j. CV Analyzer Left-Aligned Action Row */
+.cv-analyzer-actions {
+  justify-content: flex-start;
+  align-items: center;
+  gap: 10px;
+}
+
+.cv-analyzer-actions .btn {
+  height: 36px;
+  padding: 0 14px;
+  text-decoration: none;
+}
+
+/* 5k. Backup 3-Column Equal Grid (.backup-grid-3) */
+.backup-grid-3 {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 10px;
+  width: 100%;
+  min-width: 0;
+}
+
+.backup-grid-3 .btn,
+.backup-grid-3 button {
+  width: 100%;
+  min-width: 0;
+  height: 42px;
+  padding: 0 12px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 7px;
+  font-size: 0.81rem;
+  font-weight: 600;
+  line-height: 1.1;
+  text-decoration: none;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.backup-grid-3 .btn:hover,
+.backup-grid-3 button:hover {
+  text-decoration: none;
+}
+
+/* 5l. Symmetric Split Modal Footer (.modal-footer-split) */
+.modal-footer-split {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  flex-wrap: wrap;
+  margin-top: 18px;
+  padding-top: 16px;
+  border-top: 1px solid var(--border, #e0e6f7);
+}
+
+.modal-footer-split .btn {
+  height: 40px;
+  padding: 0 18px;
+  font-size: 0.87rem;
+  text-decoration: none;
+}
+
+.modal-footer-split .btn:hover,
+.modal-footer-split .btn:focus-visible {
+  text-decoration: none;
+}
+
+/* ==========================================================================
+   6. Dark Mode Overrides (html[data-theme="dark"])
+   ========================================================================== */
+html[data-theme="dark"] .role-express-card,
+html[data-theme="dark"] .btn-expand-categories,
+html[data-theme="dark"] .profile-switcher-select,
+html[data-theme="dark"] .btn-delete-profile,
+html[data-theme="dark"] .profile-pill,
+html[data-theme="dark"] .preset-quick-btn,
+html[data-theme="dark"] .preset-tile,
+html[data-theme="dark"] .sector-tile,
+html[data-theme="dark"] .role-radar-links .lp-btn,
+html[data-theme="dark"] .role-radar-btn {
+  background: var(--bg-surface, #111c31);
+  border-color: var(--border, #233454);
+  color: var(--navy, #f1f5ff);
+}
+
+html[data-theme="dark"] .role-express-card::before {
+  background: linear-gradient(90deg, #2ee8a6 0%, #5b82ff 52%, #38bdf8 100%);
+}
+
+html[data-theme="dark"] .role-express-icon {
+  background: var(--primary-soft, rgba(91, 130, 255, 0.16));
+  color: var(--primary, #5b82ff);
+}
+
+html[data-theme="dark"] .active-profile-pill {
+  background: rgba(16, 185, 129, 0.16);
+  border-color: rgba(52, 211, 153, 0.35);
+  color: #34d399;
+}
+
+html[data-theme="dark"] .active-profile-pill.is-neutral,
+html[data-theme="dark"] .sector-count-badge {
+  background: var(--bg-chip, #1a2a47);
+  border-color: var(--border, #233454);
+  color: var(--navy, #f1f5ff);
+}
+
+html[data-theme="dark"] .role-express-input,
+html[data-theme="dark"] .role-express-city,
+html[data-theme="dark"] .role-preset-pill,
+html[data-theme="dark"] .profile-switcher-bar,
+html[data-theme="dark"] .profile-switcher-box {
+  background: var(--bg-card, #132038);
+  border-color: var(--border, #233454);
+  color: var(--navy, #f1f5ff);
+}
+
+html[data-theme="dark"] .role-express-input:focus,
+html[data-theme="dark"] .role-express-city:focus,
+html[data-theme="dark"] .profile-switcher-select:focus {
+  background: var(--bg-surface, #111c31);
+  border-color: var(--primary, #5b82ff);
+  box-shadow: 0 0 0 3px rgba(91, 130, 255, 0.22);
+}
+
+html[data-theme="dark"] .role-preset-pill:hover,
+html[data-theme="dark"] .btn-expand-categories:hover,
+html[data-theme="dark"] .profile-pill:hover,
+html[data-theme="dark"] .preset-quick-btn:hover,
+html[data-theme="dark"] .preset-tile:hover,
+html[data-theme="dark"] .sector-tile:hover {
+  background: var(--primary-soft, rgba(91, 130, 255, 0.16));
+  border-color: var(--primary, #5b82ff);
+  color: #93c5fd;
+}
+
+html[data-theme="dark"] .role-preset-pill.active,
+html[data-theme="dark"] .role-preset-pill[aria-pressed="true"],
+html[data-theme="dark"] .profile-pill.active,
+html[data-theme="dark"] .profile-pill[aria-pressed="true"] {
+  background: var(--primary, #5b82ff);
+  border-color: var(--primary, #5b82ff);
+  color: #ffffff;
+}
+
+html[data-theme="dark"] .preset-tile.active,
+html[data-theme="dark"] .preset-tile[aria-pressed="true"],
+html[data-theme="dark"] .sector-tile.active,
+html[data-theme="dark"] .sector-tile[aria-pressed="true"],
+html[data-theme="dark"] .domain-chip.active {
+  background: rgba(91, 130, 255, 0.2);
+  border-color: var(--primary, #5b82ff);
+  color: #93c5fd;
+}
+
+html[data-theme="dark"] .sector-tile-icon {
+  background: var(--bg-chip, #1a2a47);
+  color: var(--text-muted, #94a3b8);
+}
+
+html[data-theme="dark"] .sector-tile.active .sector-tile-icon,
+html[data-theme="dark"] .sector-tile[aria-pressed="true"] .sector-tile-icon {
+  background: var(--primary, #5b82ff);
+  color: #ffffff;
+}
+
+html[data-theme="dark"] .scope-switcher,
+html[data-theme="dark"] .profile-tabs {
+  background: var(--bg-card, #132038);
+  border-color: var(--border, #233454);
+}
+
+html[data-theme="dark"] .scope-btn,
+html[data-theme="dark"] .profile-tab {
+  color: var(--text-muted, #94a3b8);
+}
+
+html[data-theme="dark"] .scope-btn:hover,
+html[data-theme="dark"] .profile-tab:hover {
+  color: var(--navy, #f1f5ff);
+}
+
+html[data-theme="dark"] .scope-btn.active,
+html[data-theme="dark"] .scope-btn[aria-pressed="true"],
+html[data-theme="dark"] .scope-btn[aria-selected="true"],
+html[data-theme="dark"] .profile-tab.active,
+html[data-theme="dark"] .profile-tab[aria-selected="true"] {
+  background: var(--bg-surface, #111c31);
+  border-color: var(--border-strong, #324973);
+  color: #93c5fd;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.34);
+}
+
+html[data-theme="dark"] .scope-count {
+  background: rgba(241, 245, 255, 0.1);
+  color: var(--navy, #f1f5ff);
+}
+
+html[data-theme="dark"] .scope-btn.active .scope-count,
+html[data-theme="dark"] .scope-btn[aria-pressed="true"] .scope-count,
+html[data-theme="dark"] .scope-btn[aria-selected="true"] .scope-count {
+  background: rgba(91, 130, 255, 0.22);
+  color: #93c5fd;
+}
+
+html[data-theme="dark"] .role-radar-fallback {
+  background: linear-gradient(180deg, rgba(91, 130, 255, 0.14) 0%, rgba(19, 32, 56, 0.94) 100%);
+  border-color: rgba(91, 130, 255, 0.36);
+  border-left-color: var(--primary, #5b82ff);
+}
+
+html[data-theme="dark"] .role-radar-icon,
+html[data-theme="dark"] .role-radar-role-chip {
+  background: var(--bg-surface, #111c31);
+  border-color: rgba(91, 130, 255, 0.38);
+  color: #93c5fd;
+}
+
+html[data-theme="dark"] .role-radar-links .lp-btn:hover,
+html[data-theme="dark"] .role-radar-btn:hover,
+html[data-theme="dark"] .role-radar-links .lp-btn-primary {
+  background: var(--primary, #5b82ff);
+  border-color: var(--primary, #5b82ff);
+  color: #ffffff;
+}
+
+html[data-theme="dark"] .btn-new-profile,
+html[data-theme="dark"] .profile-pill-add {
+  background: rgba(91, 130, 255, 0.16);
+  border-color: rgba(91, 130, 255, 0.55);
+  color: #93c5fd;
+}
+
+html[data-theme="dark"] .btn-new-profile:hover,
+html[data-theme="dark"] .profile-pill-add:hover {
+  background: var(--primary, #5b82ff);
+  border-color: var(--primary, #5b82ff);
+  color: #ffffff;
+}
+
+html[data-theme="dark"] .btn-delete-profile:hover:not(:disabled) {
+  background: rgba(239, 68, 68, 0.16);
+  border-color: rgba(239, 68, 68, 0.45);
+  color: #fca5a5;
+}
+
+html[data-theme="dark"] .profile-pill-delete {
+  background: rgba(241, 245, 255, 0.12);
+}
+
+/* ==========================================================================
+   7. Responsive Mobile & Tablet Support (<= 820px and <= 640px)
+   ========================================================================== */
+@media (max-width: 820px) {
+  .role-express-form {
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  }
+
+  .role-express-form .role-express-submit,
+  .role-express-form .btn[type="submit"] {
+    grid-column: 1 / -1;
+    width: 100%;
+  }
+
+  .profile-modal-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .preset-grid-4 {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .sector-grid-3 {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .profile-switcher-bar {
+    flex-wrap: wrap;
+  }
+
+  .profile-switcher-select {
+    max-width: 100%;
+  }
+}
+
+@media (max-width: 640px) {
+  .role-express-card {
+    padding: 18px 16px 16px;
+    gap: 14px;
+  }
+
+  .role-express-head {
+    flex-direction: column;
+    align-items: stretch;
+    gap: 12px;
+  }
+
+  .role-express-head-left {
+    flex: 1 1 auto;
+    width: 100%;
+    max-width: 100%;
+    align-items: flex-start;
+  }
+
+  .role-express-icon {
+    width: 40px;
+    height: 40px;
+  }
+
+  .active-profile-pill {
+    border-radius: var(--radius-sm, 8px);
+  }
+
+  .active-profile-pill span:last-child {
+    white-space: normal;
+  }
+
+  .role-express-actions {
+    width: 100%;
+  }
+
+  .role-express-actions .btn {
+    flex: 1 1 0;
+  }
+
+  .role-express-form {
+    grid-template-columns: 1fr;
+    gap: 8px;
+  }
+
+  .role-presets-row {
+    gap: 6px;
+  }
+
+  .role-preset-pill {
+    font-size: 0.75rem;
+    padding: 0 10px;
+  }
+
+  #offres .container > .scope-switcher,
+  .scope-switcher {
+    display: flex;
+    width: 100%;
+    border-radius: var(--radius-md, 12px);
+  }
+
+  .scope-btn {
+    flex: 1 1 0;
+    padding: 0 10px;
+    font-size: 0.8rem;
+    border-radius: var(--radius-sm, 8px);
+  }
+
+  .scope-btn-label {
+    max-width: 135px;
+  }
+
+  .role-radar-fallback {
+    padding: 16px;
+  }
+
+  .role-radar-links .lp-btn,
+  .role-radar-btn {
+    flex: 1 1 calc(50% - 4px);
+    padding: 0 10px;
+    font-size: 0.78rem;
+  }
+
+  .profile-switcher-bar {
+    flex-direction: column;
+    align-items: stretch;
+    gap: 8px;
+  }
+
+  .profile-switcher-left {
+    width: 100%;
+  }
+
+  .profile-switcher-controls {
+    width: 100%;
+    justify-content: space-between;
+  }
+
+  .profile-switcher-controls .btn-new-profile {
+    flex: 1 1 auto;
+  }
+
+  .profile-tabs {
+    grid-template-columns: 1fr;
+    gap: 4px;
+    padding: 4px;
+  }
+
+  .profile-tab {
+    height: 38px;
+    padding: 0 12px;
+    font-size: 0.82rem;
+    gap: 6px;
+  }
+
+  .profile-tab .icon,
+  .profile-tab svg {
+    display: none;
+  }
+
+  .role-fields-grid,
+  .sector-grid-3,
+  .backup-grid-3 {
+    grid-template-columns: 1fr;
+  }
+
+  .preset-grid-4 {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .sector-filter-bar {
+    flex-wrap: wrap;
+  }
+
+  .sector-filter-bar .form-control,
+  #profile-sector-filter {
+    flex: 1 1 100%;
+  }
+
+  .sector-filter-bar .btn,
+  .btn-clear-sectors {
+    margin-left: auto;
+  }
+
+  .cv-analyzer-actions {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .cv-analyzer-actions .btn {
+    width: 100%;
+  }
+
+  .modal-footer-split {
+    flex-direction: column-reverse;
+    align-items: stretch;
+    gap: 8px;
+  }
+
+  .modal-footer-split .btn {
+    width: 100%;
+  }
+}

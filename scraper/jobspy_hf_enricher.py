@@ -22,18 +22,20 @@ DATA_PATH = ROOT_DIR / "data" / "jobs.json"
 MAX_DESC_LEN = 2200
 
 SEARCH_QUERIES = [
-    ("Community Manager", "Dakar, Senegal"),
-    ("WordPress Developer", "Dakar, Senegal"),
-    ("Montage Video Motion Design", "Dakar, Senegal"),
-    ("Data Power BI Excel", "Dakar, Senegal"),
-    ("AI Automation n8n Make Remote", "Senegal"),
+    ("Commercial Vente", "Dakar, Senegal"),
+    ("Comptable Finance", "Dakar, Senegal"),
+    ("Chauffeur Logistique", "Dakar, Senegal"),
+    ("Cuisinier Restauration Hôtellerie", "Dakar, Senegal"),
+    ("Technicien Maintenance BTP", "Dakar, Senegal"),
+    ("Infirmier Santé", "Dakar, Senegal"),
+    ("Community Manager WordPress IA", "Senegal"),
 ]
 
 CANDIDATE_PROFILE_TEXT = (
-    "Profil polyvalent Bac/Licence avec de nombreuses certifications pratiques : "
-    "Intelligence Artificielle, automatisation (n8n, Make, ChatGPT), création d'applications, "
-    "développement WordPress, montage vidéo, motion design (After Effects, Premiere Pro), "
-    "Community Manager, Social Media, publicité digitale, Excel avancé et Power BI."
+    "Offres d'emploi au Sénégal (Dakar, Thiès, régions) et en télétravail couvrant tous les métiers : "
+    "commerce et vente, comptabilité et finance, transport et logistique, restauration, boucherie et hôtellerie, "
+    "BTP, artisanat et maintenance technique, santé et pharmacie, administration et RH, "
+    "éducation, industrie, agriculture, ONG, informatique, marketing digital et services."
 )
 
 

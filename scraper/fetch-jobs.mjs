@@ -1,7 +1,8 @@
 #!/usr/bin/env node
 /**
- * Door Waar — Bot d'agrégation multi-sources v4
- * (Deep-links 100% directs + Dates réelles + Hygiène entreprises + Dédoublonnage cross-sources)
+ * Door Waar — Bot d'agrégation universel multi-secteurs v5
+ * (Tous métiers Sénégal + Remote International • Deep-links 100% directs • Dates réelles
+ *  • Hygiène entreprises • Dédoublonnage cross-sources • Couverture 15 secteurs V3)
  *
  * RÈGLE ABSOLUE : Chaque offre retenue DOIT pointer vers la page exacte de l'offre
  * (validée par isDirectOfferUrl), jamais vers la page d'accueil d'un portail.
@@ -12,11 +13,11 @@
  *  - --skip-head-check  Ignore la vérification HTTP HEAD des liens en fin de collecte live
  *
  * ORDRE DE PRIORITÉ DE COLLECTE :
- *  === NIVEAU 1 : 4 SITES PRIORITAIRES SÉNÉGAL ===
- *  1. Senjob (https://senjob.com/) — Informatique, Marketing, Éducation, Gestion, Admin
- *  2. Expat-Dakar (https://www.expat-dakar.com/emploi) — Informatique, Marketing, Général
- *  3. EmploiSénégal (https://www.emploisenegal.com/)
- *  4. CoinAfrique Sénégal (https://sn.coinafrique.com/categorie/offres-demploi)
+ *  === NIVEAU 1 : 4 SITES PRIORITAIRES SÉNÉGAL (TOUS SECTEURS) ===
+ *  1. Senjob (https://senjob.com/) — Général + 11 catégories (Commerce, Restauration, BTP, Transport, Santé, Finance, Admin, Tech, Marketing, Éducation, Services)
+ *  2. Expat-Dakar (https://www.expat-dakar.com/emploi) — Général (pages 1–2) + 9 catégories métiers
+ *  3. EmploiSénégal (https://www.emploisenegal.com/) — Tous secteurs
+ *  4. CoinAfrique Sénégal (https://sn.coinafrique.com/categorie/offres-demploi) — Pages 1–3 (métiers terrain, commerce, artisanat, services)
  *
  *  === NIVEAU 2 : PORTAILS COMPLÉMENTAIRES SÉNÉGAL & REMOTE ===
  *  5. Concoursn (WP REST API — liens directs vers chaque article d'offre)
@@ -51,16 +52,24 @@ const HEADERS_HTML = {
   'Accept-Language': 'fr-FR,fr;q=0.9,en;q=0.8'
 };
 const HEADERS_JSON = {
-  'User-Agent': 'DoorWaarJobBot/4.0 (+https://github.com/mouhac/door-waar; job-aggregator-senegal)',
+  'User-Agent': 'DoorWaarJobBot/5.0 (+https://github.com/mouhac/door-waar; job-aggregator-senegal)',
   Accept: 'application/json'
 };
 const TIMEOUT_MS = 14000;
 const MAX_AGE_DAYS = 45;
 const DEFAULT_MAX_DESC_LEN = 2200;
+const MAX_DATASET_JOBS = 450;
+const FALLBACK_DOMAIN_ID = 'services-polyvalent';
 
-const EXCLUDED_TITLE_PATTERNS = [
-  /\b(chauffeur|conducteur|coursier|livreur|cuisinier|cuisiniere|femme de menage|menagere|gardien|vigile|macon|soudeur|plombier|electricien batiment|nounou|baby[- ]sitter|atelier de couture|grand recapitulatif|les candidatures sont ouvertes|productrice arraw)\b/i
+/**
+ * Filtres strictement éditoriaux / anti-bruit (aucun métier réel n'est exclu).
+ */
+const NON_JOB_NOISE_PATTERNS = [
+  /\b(grand\s+recapitulatif|recapitulatif\s+(?:des\s+offres|de\s+la\s+semaine)|resultats?\s+du\s+concours|resultats?\s+d['’]?admissibilite|resultats?\s+definitifs?|liste\s+des\s+admis|liste\s+definitive\s+des\s+admis|article\s+de\s+blog)\b/i,
+  /\b(comment\s+rediger\s+un\s+cv|modele\s+de\s+cv|lettre\s+de\s+motivation\s+gratuite|guide\s+complet\s+pour\s+trouver|astuces?\s+pour\s+reussir\s+son\s+entretien)\b/i
 ];
+
+const GENERIC_NON_OFFER_TITLES = /^(?:offres?\s*d['’\s]?emploi|emploi|emplois|voir\s+plus|lire\s+la\s+suite|toutes?\s+les?\s+offres?|accueil|connexion|s['’\s]?inscrire|page\s+\d+|suivant|precedent)$/i;
 
 const MONTHS_MAP = {
   jan: 1, janv: 1, janvier: 1, january: 1,
@@ -92,7 +101,7 @@ const GENERIC_COMPANY_PATTERNS = [
   /^anonyme$/i,
   /^non\s+precis[ee]?$/i,
   /^(?:n\/a|na|null|undefined|none|inconnu)$/i,
-  /^(?:webmaster|graphiste|commerciale?|assistante?|developpeur|stagiaire|community\s+manager)$/i
+  /^(?:webmaster|graphiste|commerciale?|assistante?|developpeur|stagiaire|community\s+manager|boucher|cuisiniere?|chauffeur|livreur|plombier|electricien|macon|gardien|infirmiere?|comptable|vendeure?s?|caissiere?|serveure?s?|technicien(?:ne)?)$/i
 ];
 
 /* ============================================================================
@@ -280,6 +289,56 @@ export function repairTruncatedDescription(text = '', maxLen = DEFAULT_MAX_DESC_
   }
 
   return finalizeTruncatedText(base);
+}
+
+/**
+ * Répare un titre coupé au milieu d'un mot par un portail (ex. cartes CoinAfrique
+ * finissant par « siège de da... », « b2b expérime... », « et placem... »).
+ */
+export function repairTruncatedTitle(rawTitle = '', description = '', rawUrl = '') {
+  const title = stripHtmlSingleLine(rawTitle || '');
+  if (!title || !/(?:\.\.\.|…)$/.test(title)) return title;
+
+  const base = title.replace(/(?:\.\.\.|…)+$/, '').trimEnd();
+  const match = base.match(/^(.*?)([A-Za-zÀ-ÿ0-9]+)$/);
+  if (!match) return base;
+
+  const [, head, fragment] = match;
+  const fold = (s) => String(s || '').normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase();
+  const foldedFrag = fold(fragment);
+
+  // 1. Chercher le mot complet avec ses accents dans la description
+  if (foldedFrag.length >= 2 && description) {
+    const descWords = String(description).match(/[A-Za-zÀ-ÿ0-9'-]{3,}/g) || [];
+    const foundInDesc = descWords.find((w) => {
+      const fw = fold(w);
+      return fw.startsWith(foldedFrag) && fw.length > foldedFrag.length;
+    });
+    if (foundInDesc) {
+      const replacement = fragment[0] === fragment[0].toUpperCase() && fragment[0] !== fragment[0].toLowerCase()
+        ? foundInDesc[0].toUpperCase() + foundInDesc.slice(1)
+        : foundInDesc;
+      return `${head}${replacement}`.replace(/\s+/g, ' ').trim();
+    }
+  }
+
+  // 2. Sinon compléter depuis le slug d'URL (en conservant les accents du préfixe)
+  if (foldedFrag.length >= 2 && rawUrl) {
+    const slugTokens = fold(rawUrl).split(/[^a-z0-9]+/).filter((t) => t.length > foldedFrag.length);
+    const foundInSlug = slugTokens.find((t) => t.startsWith(foldedFrag));
+    if (foundInSlug) {
+      const completed = fragment + foundInSlug.slice(foldedFrag.length);
+      return `${head}${completed}`.replace(/\s+/g, ' ').trim();
+    }
+  }
+
+  // 3. Repli propre : retirer le fragment tronqué et un éventuel mot de liaison pendant
+  const cleanedHead = head
+    .replace(/[\s,;:\-–—]+$/g, '')
+    .replace(/\s+(?:et|ou|de|du|des|le|la|les|d'|l'|à|au|aux|en|un|une|pour|avec|sur|dans|par)$/i, '')
+    .replace(/[\s,;:\-–—]+$/g, '')
+    .trim();
+  return cleanedHead || base;
 }
 
 function formatUtcIsoDate(year, month, day) {
@@ -688,7 +747,7 @@ export function extractCompanyFromText(title = '', desc = '', existingCompany = 
   const titleRecruitMatch = cleanTitle.match(/^Recrutement\s+([^:–—\-]{2,55}?)\s*[:–—]\s+.+/i);
   if (titleRecruitMatch) {
     const cand = tryCandidate(titleRecruitMatch[1]);
-    if (cand && !/\b(?:agent|assistant|community|developpeur|stagiaire|operateur|commercial|graphiste|webmaster|technicien)\b/i.test(cand)) {
+    if (cand && !/\b(?:agent|assistant|community|developpeur|stagiaire|operateur|commercial|graphiste|webmaster|technicien|boucher|cuisinier|chauffeur|plombier|electricien|infirmier|comptable|vendeur|caissier|gardien|macon|serveur|livreur|mecanicien)\b/i.test(normalizeText(cand))) {
       return cand;
     }
   }
@@ -747,12 +806,37 @@ export function extractCompanyFromText(title = '', desc = '', existingCompany = 
   return fallbackCompanyForSource(source);
 }
 
-export function isRelevantJob(title = '', desc = '') {
-  const normTitle = normalizeText(title);
-  if (EXCLUDED_TITLE_PATTERNS.some((rx) => rx.test(normTitle))) return false;
-  const domains = detectDomains(title, desc);
-  return domains.length > 0;
+/**
+ * Filtre universel v5 : accepte TOUTE véritable offre d'emploi (tous métiers et secteurs :
+ * boucherie, restauration, commerce, BTP, transport, santé, finance, admin, tech, services...)
+ * et écarte uniquement le bruit éditorial (résultats de concours, listes d'admis, articles de blog, récapitulatifs).
+ */
+export function isValidJobOffer(title = '', desc = '') {
+  const cleanTitle = stripHtmlSingleLine(title);
+  if (!cleanTitle || cleanTitle.length < 4) return false;
+
+  const normTitle = normalizeText(cleanTitle);
+  if (!normTitle || normTitle.length < 4) return false;
+  if (GENERIC_NON_OFFER_TITLES.test(normTitle)) return false;
+  if (NON_JOB_NOISE_PATTERNS.some((rx) => rx.test(normTitle))) return false;
+
+  // Rejeter les annonces génériques "Les candidatures sont ouvertes" qui ne désignent aucun poste précis
+  if (/\bles\s+candidatures\s+sont\s+ouvertes\b/i.test(normTitle)) {
+    const hasSpecificRole = /\b(recrute|poste\s+de|emploi\s*:|offre\s+de\s+poste|technicien|chauffeur|boucher|cuisinier|commercial|comptable|infirmier|developpeur|assistant|agent|responsable|charge\s+de|directeur|ingenieur|stagiaire|vendeur|caissier|plombier|electricien|macon|medecin|enseignant|professeur|gardien|magasinier|pharmacien)\b/i.test(normTitle);
+    if (!hasSpecificRole) return false;
+  }
+
+  // Filtrer les articles éditoriaux non-offres sur les portails WordPress
+  const normDescHead = normalizeText(String(desc || '').slice(0, 280));
+  if (/^(?:resultats?\s+du\s+concours|liste\s+des\s+admis|liste\s+definitive\s+des\s+admis|article\s+de\s+blog)\b/i.test(normDescHead)) {
+    return false;
+  }
+
+  return true;
 }
+
+// Alias de rétrocompatibilité
+export const isRelevantJob = isValidJobOffer;
 
 export function extractEmail(text = '') {
   const m = String(text || '').match(/[a-zA-Z0-9._%+-]+@[a-zA-Z0-9.-]+\.[a-zA-Z]{2,}/);
@@ -788,22 +872,74 @@ async function safeFetchHtml(url) {
   return res.text();
 }
 
+/**
+ * Intercale les candidats issus de plusieurs pages/catégories en round-robin
+ * afin de garantir une représentation équilibrée de tous les secteurs dans le plafond fixé.
+ */
+function interleaveUniqueCandidates(buckets, keyFn, maxItems) {
+  const seen = new Set();
+  const out = [];
+  let round = 0;
+  while (out.length < maxItems) {
+    let sawAny = false;
+    for (const bucket of buckets) {
+      if (round < bucket.length) {
+        sawAny = true;
+        const item = bucket[round];
+        const key = keyFn(item);
+        if (key && !seen.has(key)) {
+          seen.add(key);
+          out.push(item);
+          if (out.length >= maxItems) break;
+        }
+      }
+    }
+    if (!sawAny) break;
+    round += 1;
+  }
+  return out;
+}
+
+async function mapWithConcurrency(items, concurrency, mapper) {
+  const results = new Array(items.length);
+  let cursor = 0;
+
+  async function worker() {
+    while (cursor < items.length) {
+      const index = cursor++;
+      results[index] = await mapper(items[index], index);
+    }
+  }
+
+  const workers = Array.from({ length: Math.min(concurrency, items.length || 1) }, () => worker());
+  await Promise.all(workers);
+  return results.filter(Boolean);
+}
+
 /* ============================================================================
-   NIVEAU 1 : LES 4 SITES PRIORITAIRES SÉNÉGAL
+   NIVEAU 1 : LES 4 SITES PRIORITAIRES SÉNÉGAL (COUVERTURE UNIVERSELLE TOUS SECTEURS)
    ============================================================================ */
 
 async function fetchSenjobPriority() {
   const pages = [
+    'https://senjob.com/offres-d-emploi.php',             // Listing général page 1
+    'https://senjob.com/offres-d-emploi.php?page=2',      // Listing général page 2
     'https://senjob.com/offres-d-emploi.php?Category=8',  // Informatique, Télécoms
     'https://senjob.com/offres-d-emploi.php?Category=3',  // Marketing, Communication
-    'https://senjob.com/offres-d-emploi.php?Category=25', // Éducation, Enseignement
-    'https://senjob.com/offres-d-emploi.php?Category=15', // Administration, Services généraux
-    'https://senjob.com/offres-d-emploi.php?Category=2',  // Finances, Gestion (Excel/Power BI)
-    'https://senjob.com/offres-d-emploi.php'
+    'https://senjob.com/offres-d-emploi.php?Category=1',  // Commercial, Vente
+    'https://senjob.com/offres-d-emploi.php?Category=2',  // Finances, Comptabilité
+    'https://senjob.com/offres-d-emploi.php?Category=15', // Administration, Secrétariat
+    'https://senjob.com/offres-d-emploi.php?Category=16', // Hôtellerie, Restauration
+    'https://senjob.com/offres-d-emploi.php?Category=12', // BTP, Industrie
+    'https://senjob.com/offres-d-emploi.php?Category=18', // Transport, Logistique
+    'https://senjob.com/offres-d-emploi.php?Category=20', // Santé, Médical
+    'https://senjob.com/offres-d-emploi.php?Category=25', // Éducation, Formation
+    'https://senjob.com/offres-d-emploi.php?Category=19'  // Services, Artisanat
   ];
 
-  const candidates = new Map();
+  const pageBuckets = [];
   for (const pageUrl of pages) {
+    const bucket = [];
     try {
       const html = await safeFetchHtml(pageUrl);
       const regex = /<a[^>]+href=["'](https?:\/\/senjob\.com\/jobseekers\/[^"']*_e_\d+\.html)["'][^>]*>([\s\S]*?)<\/a>/gi;
@@ -811,20 +947,21 @@ async function fetchSenjobPriority() {
       while ((m = regex.exec(html)) !== null) {
         const href = m[1];
         const title = stripHtmlSingleLine(m[2]);
-        if (!title || title.length < 6 || candidates.has(href)) continue;
-        if (!isRelevantJob(title, '')) continue;
-        candidates.set(href, title);
+        if (!title || title.length < 4 || !isDirectOfferUrl(href)) continue;
+        if (!isValidJobOffer(title, '')) continue;
+        bucket.push({ href, title });
       }
     } catch {
-      // Poursuivre
+      // Poursuivre sur les autres catégories
     }
+    if (bucket.length > 0) pageBuckets.push(bucket);
   }
 
+  const selected = interleaveUniqueCandidates(pageBuckets, (c) => c.href, 45);
   const now = new Date();
   const nowIso = now.toISOString();
-  const results = [];
-  for (const [href, title] of Array.from(candidates.entries()).slice(0, 18)) {
-    if (!isDirectOfferUrl(href)) continue;
+
+  return mapWithConcurrency(selected, 4, async ({ href, title }, idx) => {
     let description = `${title} — Offre publiée sur Senjob (Dakar, Sénégal).`;
     let rawCompany = '';
     let email = null;
@@ -860,8 +997,8 @@ async function fetchSenjobPriority() {
     const contractType = inferContract(`${title} ${description}`);
     const idMatch = href.match(/_e_(\d+)\.html/);
 
-    results.push({
-      id: `senjob-live-${idMatch ? idMatch[1] : results.length}`,
+    return {
+      id: `senjob-live-${idMatch ? idMatch[1] : idx}`,
       title,
       company,
       location: isRemote ? 'Dakar / Télétravail' : 'Dakar, Sénégal',
@@ -883,22 +1020,28 @@ async function fetchSenjobPriority() {
       lastVerifiedAt: nowIso,
       linkVerified: true,
       description
-    });
-  }
-
-  return results;
+    };
+  });
 }
 
 async function fetchExpatDakarPriority() {
   const pages = [
+    'https://www.expat-dakar.com/emploi',
+    'https://www.expat-dakar.com/emploi?page=2',
+    'https://www.expat-dakar.com/emploi-commerce-vente',
+    'https://www.expat-dakar.com/emploi-restauration-hotellerie',
+    'https://www.expat-dakar.com/emploi-transport-logistique',
+    'https://www.expat-dakar.com/emploi-btp-construction',
+    'https://www.expat-dakar.com/emploi-sante-medical',
+    'https://www.expat-dakar.com/emploi-comptabilite-finance',
     'https://www.expat-dakar.com/emploi-informatique',
     'https://www.expat-dakar.com/emploi-marketing-communication',
-    'https://www.expat-dakar.com/emploi-vente-commercial',
-    'https://www.expat-dakar.com/emploi'
+    'https://www.expat-dakar.com/emploi-administration-secretariat'
   ];
 
-  const candidates = new Map();
+  const pageBuckets = [];
   for (const pageUrl of pages) {
+    const bucket = [];
     try {
       const html = await safeFetchHtml(pageUrl);
       const regex = /<a[^>]+href=["'](https:\/\/www\.expat-dakar\.com\/annonce\/[^"']+)["'][^>]*>([\s\S]*?)<\/a>/gi;
@@ -906,21 +1049,21 @@ async function fetchExpatDakarPriority() {
       while ((m = regex.exec(html)) !== null) {
         const href = m[1];
         const title = stripHtmlSingleLine(m[2]);
-        if (!title || title.length < 6 || /^offre d'emploi$/i.test(title) || candidates.has(href)) continue;
-        const hint = pageUrl.includes('informatique') ? 'informatique web' : pageUrl.includes('marketing') ? 'marketing communication' : '';
-        if (!isRelevantJob(title, hint)) continue;
-        candidates.set(href, title);
+        if (!title || title.length < 4 || !isDirectOfferUrl(href)) continue;
+        if (!isValidJobOffer(title, '')) continue;
+        bucket.push({ href, title });
       }
     } catch {
-      // Poursuivre
+      // Poursuivre sur les autres catégories
     }
+    if (bucket.length > 0) pageBuckets.push(bucket);
   }
 
+  const selected = interleaveUniqueCandidates(pageBuckets, (c) => c.href, 45);
   const now = new Date();
   const nowIso = now.toISOString();
-  const results = [];
-  for (const [href, title] of Array.from(candidates.entries()).slice(0, 16)) {
-    if (!isDirectOfferUrl(href)) continue;
+
+  return mapWithConcurrency(selected, 4, async ({ href, title }, idx) => {
     let description = `${title} — Offre publiée sur Expat-Dakar.`;
     let rawCompany = '';
     let location = 'Dakar, Sénégal';
@@ -960,8 +1103,8 @@ async function fetchExpatDakarPriority() {
     const contractType = inferContract(`${title} ${description}`);
     const idMatch = href.match(/-(\d+)$/);
 
-    results.push({
-      id: `expatdakar-live-${idMatch ? idMatch[1] : results.length}`,
+    return {
+      id: `expatdakar-live-${idMatch ? idMatch[1] : idx}`,
       title,
       company,
       location,
@@ -983,35 +1126,46 @@ async function fetchExpatDakarPriority() {
       lastVerifiedAt: nowIso,
       linkVerified: true,
       description
-    });
-  }
-
-  return results;
+    };
+  });
 }
 
 async function fetchEmploiSenegalPriority() {
-  const html = await safeFetchHtml('https://www.emploisenegal.com/recherche-jobs-senegal');
-  if (/cf-challenge|just a moment|attention required/i.test(html)) {
+  const firstHtml = await safeFetchHtml('https://www.emploisenegal.com/recherche-jobs-senegal');
+  if (/cf-challenge|just a moment|attention required/i.test(firstHtml)) {
     throw new Error('Protection Cloudflare active — consultation directe via Radar Door Waar');
+  }
+
+  const pagesHtml = [firstHtml];
+  try {
+    const page2Html = await safeFetchHtml('https://www.emploisenegal.com/recherche-jobs-senegal?page=1');
+    if (page2Html && !/cf-challenge|just a moment|attention required/i.test(page2Html)) {
+      pagesHtml.push(page2Html);
+    }
+  } catch {
+    // Page 2 optionnelle
   }
 
   const now = new Date();
   const nowIso = now.toISOString();
   const candidates = [];
   const seen = new Set();
-  const regex = /<a[^>]+href=["'](\/offre-emploi-senegal\/[^"']+)["'][^>]*>([\s\S]*?)<\/a>/gi;
-  let m;
-  while ((m = regex.exec(html)) !== null && candidates.length < 12) {
-    const fullUrl = `https://www.emploisenegal.com${m[1]}`;
-    const title = stripHtmlSingleLine(m[2]);
-    if (!title || title.length < 8 || seen.has(fullUrl) || !isDirectOfferUrl(fullUrl)) continue;
-    if (!isRelevantJob(title, '')) continue;
-    seen.add(fullUrl);
-    candidates.push({ url: fullUrl, title });
+
+  for (const html of pagesHtml) {
+    const regex = /<a[^>]+href=["'](\/offre-emploi-senegal\/[^"']+)["'][^>]*>([\s\S]*?)<\/a>/gi;
+    let m;
+    while ((m = regex.exec(html)) !== null && candidates.length < 25) {
+      const fullUrl = `https://www.emploisenegal.com${m[1]}`;
+      const title = stripHtmlSingleLine(m[2]);
+      if (!title || title.length < 5 || seen.has(fullUrl) || !isDirectOfferUrl(fullUrl)) continue;
+      if (!isValidJobOffer(title, '')) continue;
+      seen.add(fullUrl);
+      candidates.push({ url: fullUrl, title });
+    }
+    if (candidates.length >= 25) break;
   }
 
-  const results = [];
-  for (const c of candidates) {
+  return mapWithConcurrency(candidates, 4, async (c, idx) => {
     let description = `Offre publiée sur EmploiSénégal : ${c.title}.`;
     let rawCompany = '';
     let email = null;
@@ -1044,8 +1198,8 @@ async function fetchEmploiSenegalPriority() {
     const contractType = inferContract(`${c.title} ${description}`);
     const isRemote = /remote|télétravail|teletravail|à distance/i.test(`${c.title} ${description}`);
 
-    results.push({
-      id: `emploisenegal-live-${results.length}-${Date.now().toString(36)}`,
+    return {
+      id: `emploisenegal-live-${idx}-${Date.now().toString(36)}`,
       title: c.title,
       company,
       location: isRemote ? 'Dakar / Télétravail' : 'Dakar, Sénégal',
@@ -1067,44 +1221,57 @@ async function fetchEmploiSenegalPriority() {
       lastVerifiedAt: nowIso,
       linkVerified: true,
       description
-    });
-  }
-  return results;
+    };
+  });
 }
 
 async function fetchCoinAfriquePriority() {
-  const html = await safeFetchHtml('https://sn.coinafrique.com/categorie/offres-demploi');
-  const cards = html.split(/class="col s6 m4 l3"/i).slice(1);
+  const pages = [
+    'https://sn.coinafrique.com/categorie/offres-demploi',
+    'https://sn.coinafrique.com/categorie/offres-demploi?page=2',
+    'https://sn.coinafrique.com/categorie/offres-demploi?page=3'
+  ];
+
   const candidates = [];
   const seen = new Set();
 
-  for (const card of cards) {
-    const hrefMatch = card.match(/href="(\/annonce\/offres-demploi\/[^"]+)"/i);
-    const titleMatch = card.match(/class="ad__card-description"[^>]*>([\s\S]*?)<\/a>/i)
-      || card.match(/title="([^"]+)"/i);
-    const locMatch = card.match(/class="ad__card-location"[^>]*>([\s\S]*?)<\/p>/i);
-    const cardDateMatch = card.match(/class="ad__card-timesince"[^>]*>([\s\S]*?)<\/span>/i);
+  for (const pageUrl of pages) {
+    try {
+      const html = await safeFetchHtml(pageUrl);
+      const cards = html.split(/class="col s6 m4 l3"/i).slice(1);
 
-    if (!hrefMatch || !titleMatch) continue;
-    const fullUrl = `https://sn.coinafrique.com${hrefMatch[1]}`;
-    const title = stripHtmlSingleLine(titleMatch[1]);
-    if (!title || title.length < 6 || seen.has(fullUrl) || !isDirectOfferUrl(fullUrl)) continue;
-    if (!isRelevantJob(title, '')) continue;
+      for (const card of cards) {
+        const hrefMatch = card.match(/href="(\/annonce\/offres-demploi\/[^"]+)"/i);
+        const titleMatch = card.match(/class="ad__card-description"[^>]*>([\s\S]*?)<\/a>/i)
+          || card.match(/title="([^"]+)"/i);
+        const locMatch = card.match(/class="ad__card-location"[^>]*>([\s\S]*?)<\/p>/i);
+        const cardDateMatch = card.match(/class="ad__card-timesince"[^>]*>([\s\S]*?)<\/span>/i);
 
-    seen.add(fullUrl);
-    candidates.push({
-      url: fullUrl,
-      title,
-      location: locMatch ? stripHtmlSingleLine(locMatch[1]) : 'Dakar, Sénégal',
-      cardDateHint: cardDateMatch ? stripHtmlSingleLine(cardDateMatch[1]) : ''
-    });
-    if (candidates.length >= 14) break;
+        if (!hrefMatch || !titleMatch) continue;
+        const fullUrl = `https://sn.coinafrique.com${hrefMatch[1]}`;
+        const title = stripHtmlSingleLine(titleMatch[1]);
+        if (!title || title.length < 4 || seen.has(fullUrl) || !isDirectOfferUrl(fullUrl)) continue;
+        if (!isValidJobOffer(title, '')) continue;
+
+        seen.add(fullUrl);
+        candidates.push({
+          url: fullUrl,
+          title,
+          location: locMatch ? stripHtmlSingleLine(locMatch[1]) : 'Dakar, Sénégal',
+          cardDateHint: cardDateMatch ? stripHtmlSingleLine(cardDateMatch[1]) : ''
+        });
+        if (candidates.length >= 45) break;
+      }
+    } catch {
+      // Poursuivre sur les pages suivantes
+    }
+    if (candidates.length >= 45) break;
   }
 
   const now = new Date();
   const nowIso = now.toISOString();
-  const results = [];
-  for (const c of candidates) {
+
+  return mapWithConcurrency(candidates, 4, async (c, idx) => {
     let description = `${c.title} — Annonce publiée sur CoinAfrique Sénégal (${c.location}).`;
     let email = null;
     let phone = null;
@@ -1119,6 +1286,16 @@ async function fetchCoinAfriquePriority() {
 
     try {
       const detailHtml = await safeFetchHtml(c.url);
+      if (/(?:\.\.\.|…)$/.test(c.title)) {
+        const h1Match = detailHtml.match(/<h1[^>]*>([\s\S]{4,180}?)<\/h1>/i)
+          || detailHtml.match(/<meta[^>]+property=["']og:title["'][^>]+content=["']([^"']{4,180})["']/i);
+        if (h1Match) {
+          const fullTitle = stripHtmlSingleLine(h1Match[1]).replace(/\s*[-|–]\s*CoinAfrique.*$/i, '').trim();
+          if (fullTitle.length > c.title.length - 3 && !/(?:\.\.\.|…)$/.test(fullTitle)) {
+            c.title = fullTitle;
+          }
+        }
+      }
       const descMatch = detailHtml.match(/class="ad__info__box ad__info__box-descriptions"[^>]*>([\s\S]*?)<\/div>/i)
         || detailHtml.match(/<meta[^>]+name="description"[^>]+content="([^"]+)"/i);
       const structured = htmlToStructuredText(descMatch ? descMatch[1] : '').replace(/^Détails du produit\s*/i, '').trim();
@@ -1141,8 +1318,8 @@ async function fetchCoinAfriquePriority() {
     const contractType = inferContract(`${c.title} ${description}`);
     const idMatch = c.url.match(/-(\d+)$/);
 
-    results.push({
-      id: `coinafrique-live-${idMatch ? idMatch[1] : results.length}`,
+    return {
+      id: `coinafrique-live-${idMatch ? idMatch[1] : idx}`,
       title: c.title,
       company,
       location: c.location || 'Dakar, Sénégal',
@@ -1164,10 +1341,8 @@ async function fetchCoinAfriquePriority() {
       lastVerifiedAt: nowIso,
       linkVerified: true,
       description
-    });
-  }
-
-  return results;
+    };
+  });
 }
 
 /* ============================================================================
@@ -1175,7 +1350,7 @@ async function fetchCoinAfriquePriority() {
    ============================================================================ */
 
 async function fetchWordPressSource({ name, baseUrl, region = 'senegal', defaultLocation = 'Dakar, Sénégal' }) {
-  const endpoint = `${baseUrl.replace(/\/$/, '')}/wp-json/wp/v2/posts?per_page=35&_embed=wp:featuredmedia`;
+  const endpoint = `${baseUrl.replace(/\/$/, '')}/wp-json/wp/v2/posts?per_page=45&_embed=wp:featuredmedia`;
   const posts = await safeFetchJson(endpoint);
   if (!Array.isArray(posts)) return [];
 
@@ -1183,11 +1358,12 @@ async function fetchWordPressSource({ name, baseUrl, region = 'senegal', default
   const nowIso = now.toISOString();
   const results = [];
   for (const post of posts) {
+    if (results.length >= 30) break;
     if (!isDirectOfferUrl(post.link)) continue;
     const title = stripHtmlSingleLine(post?.title?.rendered || '');
     const fullStructured = htmlToStructuredText(post?.content?.rendered || post?.excerpt?.rendered || '');
     const structured = truncateCleanly(fullStructured, DEFAULT_MAX_DESC_LEN);
-    if (!title || !isRelevantJob(title, structured)) continue;
+    if (!title || !isValidJobOffer(title, structured)) continue;
 
     const isRemote = /télétravail|teletravail|remote|à distance/i.test(structured);
     const contractType = inferContract(`${title} ${structured}`);
@@ -1226,14 +1402,14 @@ async function fetchWordPressSource({ name, baseUrl, region = 'senegal', default
 }
 
 async function fetchRemotive() {
-  const data = await safeFetchJson('https://remotive.com/api/remote-jobs?limit=25');
+  const data = await safeFetchJson('https://remotive.com/api/remote-jobs?limit=30');
   const jobs = Array.isArray(data?.jobs) ? data.jobs : [];
   const now = new Date();
   const nowIso = now.toISOString();
 
   return jobs
-    .filter((j) => isDirectOfferUrl(j.url) && isRelevantJob(j.title, `${j.category} ${(j.tags || []).join(' ')}`))
-    .slice(0, 8)
+    .filter((j) => isDirectOfferUrl(j.url) && isValidJobOffer(j.title, `${j.category} ${(j.tags || []).join(' ')}`))
+    .slice(0, 10)
     .map((j) => {
       const fullDesc = htmlToStructuredText(j.description || '');
       const desc = truncateCleanly(fullDesc, DEFAULT_MAX_DESC_LEN);
@@ -1266,14 +1442,14 @@ async function fetchRemotive() {
 }
 
 async function fetchJobicy() {
-  const data = await safeFetchJson('https://jobicy.com/api/v2/remote-jobs?count=20');
+  const data = await safeFetchJson('https://jobicy.com/api/v2/remote-jobs?count=25');
   const jobs = Array.isArray(data?.jobs) ? data.jobs : [];
   const now = new Date();
   const nowIso = now.toISOString();
 
   return jobs
-    .filter((j) => isDirectOfferUrl(j.url) && isRelevantJob(j.jobTitle, `${j.jobIndustry?.join(' ') || ''} ${j.jobExcerpt || ''}`))
-    .slice(0, 8)
+    .filter((j) => isDirectOfferUrl(j.url) && isValidJobOffer(j.jobTitle, `${j.jobIndustry?.join(' ') || ''} ${j.jobExcerpt || ''}`))
+    .slice(0, 10)
     .map((j) => {
       const title = stripHtmlSingleLine(j.jobTitle);
       const fullDesc = htmlToStructuredText(j.jobDescription || j.jobExcerpt || '');
@@ -1316,8 +1492,8 @@ async function fetchArbeitnow() {
   const nowIso = now.toISOString();
 
   return jobs
-    .filter((j) => j.remote && isDirectOfferUrl(j.url) && isRelevantJob(j.title, (j.tags || []).join(' ')))
-    .slice(0, 6)
+    .filter((j) => j.remote && isDirectOfferUrl(j.url) && isValidJobOffer(j.title, (j.tags || []).join(' ')))
+    .slice(0, 8)
     .map((j) => {
       const title = stripHtmlSingleLine(j.title);
       const fullDesc = htmlToStructuredText(j.description || '');
@@ -1376,8 +1552,8 @@ async function enrichWithHuggingFace(job) {
 
 export function normalizeAndCleanJob(job, now = new Date()) {
   const nowIso = now.toISOString();
-  const title = stripHtmlSingleLine(job.title || '');
   const description = repairTruncatedDescription(job.description || '', DEFAULT_MAX_DESC_LEN);
+  const title = repairTruncatedTitle(job.title || '', description, job.url || '');
   const source = String(job.source || 'Direct').trim();
   const company = extractCompanyFromText(title, description, job.company || '', source);
   const contractType = job.contractType || inferContract(`${title} ${description}`);
@@ -1672,8 +1848,8 @@ async function run() {
 
   console.log(
     reprocessOnly
-      ? 'Door Waar Bot v4 — Mode --reprocess-only (hygiène, dédoublonnage & re-scoring local)...\n'
-      : 'Door Waar Bot v4 — Collecte prioritaire 100% liens directs...\n'
+      ? 'Door Waar Bot v5 — Mode --reprocess-only (hygiène universelle, dédoublonnage & re-scoring local)...\n'
+      : 'Door Waar Bot v5 — Collecte universelle tous métiers Sénégal + Remote (100% liens directs)...\n'
   );
 
   let existingJobs = [];
@@ -1683,7 +1859,7 @@ async function run() {
     const parsed = JSON.parse(raw);
     previousSources = Array.isArray(parsed?.meta?.sources) ? parsed.meta.sources : [];
     existingJobs = (Array.isArray(parsed.jobs) ? parsed.jobs : [])
-      .filter((j) => isDirectOfferUrl(j.url) && isRelevantJob(j.title, j.description))
+      .filter((j) => isDirectOfferUrl(j.url) && isValidJobOffer(j.title, j.description))
       .map((j) => normalizeAndCleanJob(j, now));
   } catch {
     existingJobs = [];
@@ -1740,7 +1916,14 @@ async function run() {
   const processed = [];
   for (const job of verifiedJobs) {
     const analysis = scoreJobForProfile(job, DEFAULT_USER_PROFILE, now);
-    let aiSummary = buildSmartSummary(job, analysis);
+    const detectedDomains = Array.isArray(analysis.domains) && analysis.domains.length > 0
+      ? analysis.domains
+      : detectDomains(job.title, job.description);
+    const finalDomains = Array.isArray(detectedDomains) && detectedDomains.length > 0
+      ? detectedDomains
+      : [FALLBACK_DOMAIN_ID];
+
+    let aiSummary = buildSmartSummary(job, { ...analysis, domains: finalDomains });
 
     if (!reprocessOnly && process.env.HF_TOKEN && hfCount < 8 && analysis.score >= 70) {
       const hfRes = await enrichWithHuggingFace(job);
@@ -1752,7 +1935,7 @@ async function run() {
 
     processed.push({
       ...job,
-      domains: analysis.domains,
+      domains: finalDomains,
       skills: analysis.skills,
       educationLevel: analysis.education.level,
       educationLabel: analysis.education.label,
@@ -1763,9 +1946,10 @@ async function run() {
   }
 
   processed.sort((a, b) => (b.defaultScore || 0) - (a.defaultScore || 0));
+  const finalJobs = processed.slice(0, MAX_DATASET_JOBS);
 
   const finalCountsBySource = new Map();
-  for (const job of processed) {
+  for (const job of finalJobs) {
     const s = job.source || 'Direct';
     finalCountsBySource.set(s, (finalCountsBySource.get(s) || 0) + 1);
   }
@@ -1788,8 +1972,9 @@ async function run() {
   const payload = {
     meta: {
       platform: 'Door Waar',
+      scraperVersion: '5.0',
       updatedAt: now.toISOString(),
-      totalJobs: processed.length,
+      totalJobs: finalJobs.length,
       liveFetchedCount: fetched.length,
       reprocessedOnly: reprocessOnly,
       allDirectLinks: true,
@@ -1807,7 +1992,7 @@ async function run() {
       ],
       sources: mergedSources
     },
-    jobs: processed.slice(0, 250)
+    jobs: finalJobs
   };
 
   await fs.mkdir(path.dirname(DATA_PATH), { recursive: true });

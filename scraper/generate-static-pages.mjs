@@ -17,6 +17,8 @@ const __dirname = path.dirname(__filename);
 const ROOT_DIR = path.resolve(__dirname, '..');
 
 const DEFAULT_SITE_URL = (process.env.DOORWAAR_SITE_URL || 'https://mouhac.github.io/door-waar').replace(/\/+$/, '');
+const MAX_FEED_ITEMS = 50;
+const WRITE_CONCURRENCY = 24;
 
 function escapeHtml(value = '') {
   return String(value ?? '')
@@ -110,7 +112,7 @@ function buildJobPostingSchema(job, staticPageUrl, updatedAtIso) {
 
   const isRemote = job.workMode === 'remote';
   const locationText = String(job.location || 'Dakar, Sénégal').trim();
-  const isSenegal = /s[eé]n[eé]gal|dakar|thi[eè]s|diamniadio|m[eé]dina|almadies|plateau|saint-louis/i.test(locationText)
+  const isSenegal = /s[eé]n[eé]gal|dakar|thi[eè]s|diamniadio|m[eé]dina|almadies|plateau|saint-louis|mbour|saly|touba|kaolack|ziguinchor|diourbel|rufisque|pikine|gu[eé]diawaye|louga|tambacounda|kolda/i.test(locationText)
     || job.region === 'senegal';
 
   const schema = {
@@ -430,7 +432,7 @@ function renderRssFeedXml(entries, siteUrl, updatedAtIso) {
       if (dateDiff !== 0) return dateDiff;
       return (Number(b.job.defaultScore) || 0) - (Number(a.job.defaultScore) || 0);
     })
-    .slice(0, 40);
+    .slice(0, MAX_FEED_ITEMS);
 
   const itemsXml = sorted.map(({ job, slug }) => {
     const staticUrl = `${siteUrl}/offres/${slug}/`;
@@ -507,13 +509,19 @@ export async function generateStaticOutputs(options = {}) {
   // Write external CSP-safe redirect helper
   await fs.writeFile(path.join(offresDir, 'redirect.js'), renderRedirectHelperJs(), 'utf8');
 
-  // Write individual offer pages
-  for (const { job, slug } of entries) {
-    const dir = path.join(offresDir, slug);
-    await fs.mkdir(dir, { recursive: true });
-    const html = renderStaticOfferHtml(job, slug, siteUrl, updatedAtIso);
-    await fs.writeFile(path.join(dir, 'index.html'), html, 'utf8');
+  // Write individual offer pages in bounded parallel batches (fast for 300-450+ offers)
+  let cursor = 0;
+  async function writeWorker() {
+    while (cursor < entries.length) {
+      const { job, slug } = entries[cursor++];
+      const dir = path.join(offresDir, slug);
+      await fs.mkdir(dir, { recursive: true });
+      const html = renderStaticOfferHtml(job, slug, siteUrl, updatedAtIso);
+      await fs.writeFile(path.join(dir, 'index.html'), html, 'utf8');
+    }
   }
+  const workerCount = Math.min(WRITE_CONCURRENCY, entries.length || 1);
+  await Promise.all(Array.from({ length: workerCount }, () => writeWorker()));
 
   // Write sitemap.xml and feed.xml
   const sitemapXml = renderSitemapXml(entries, siteUrl, updatedAtIso);
@@ -524,7 +532,7 @@ export async function generateStaticOutputs(options = {}) {
 
   return {
     totalPages: entries.length,
-    feedItems: Math.min(entries.length, 40),
+    feedItems: Math.min(entries.length, MAX_FEED_ITEMS),
     offresDir,
     sitemapPath: path.join(rootDir, 'sitemap.xml'),
     feedPath: path.join(rootDir, 'feed.xml')

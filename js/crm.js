@@ -372,7 +372,11 @@ function normalizeBackupProfile(raw = {}) {
 
   return {
     ...base,
+    id: typeof src.id === 'string' && src.id.trim() ? src.id.trim() : base.id,
     name: typeof src.name === 'string' && src.name.trim() ? src.name.trim() : base.name,
+    isConfigured: typeof src.isConfigured === 'boolean' ? src.isConfigured : Boolean(src.targetRole || (Array.isArray(src.selectedDomains) && src.selectedDomains.length > 0)),
+    targetRole: typeof src.targetRole === 'string' ? src.targetRole.trim() : '',
+    preferredCity: typeof src.preferredCity === 'string' ? src.preferredCity.trim() : (typeof src.city === 'string' ? src.city.trim() : ''),
     fullName: typeof src.fullName === 'string' ? src.fullName.trim() : '',
     phone: typeof src.phone === 'string' ? src.phone.trim() : '',
     portfolioUrl: typeof src.portfolioUrl === 'string' ? sanitizeUrl(src.portfolioUrl.trim()) : '',
