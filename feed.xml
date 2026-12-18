@@ -6,7 +6,7 @@
     <atom:link href="https://mouhac.github.io/door-waar/feed.xml" rel="self" type="application/rss+xml" />
     <description>Flux RSS gratuit des dernières offres vérifiées au Sénégal (Dakar) et en télétravail international, agrégées par Door Waar.</description>
     <language>fr-sn</language>
-    <lastBuildDate>Fri, 18 Dec 2026 17:04:51 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 21:26:23 GMT</lastBuildDate>
     <item>
       <title>Coursiers livreurs- Dakar - moto fourni — Entreprise De Livraison (Medina, Dakar, Sénégal)</title>
       <link>https://mouhac.github.io/door-waar/offres/coursiers-livreurs-dakar-moto-fourni-coinafrique-live-6071710/</link>
@@ -17,15 +17,6 @@
       <description>Entreprise De Livraison recrute un(e) Coursiers livreurs- Dakar - moto fourni (basé à Medina, Dakar, Sénégal, CDI / CDD). Compétences clés repérées : Permis B/C/D, Livraison / Logistique. Profil orienté compétences pratiques et expérience terrain bienvenu.</description>
     </item>
     <item>
-      <title>Recrutement stage rémunéré — Annonceur CoinAfrique (Mermoz-Sacré Coeur, Dakar, Sénégal)</title>
-      <link>https://mouhac.github.io/door-waar/offres/stage-remunere-coinafrique-live-5965674/</link>
-      <guid isPermaLink="true">https://mouhac.github.io/door-waar/offres/stage-remunere-coinafrique-live-5965674/</guid>
-      <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
-      <category>CoinAfrique</category>
-      <category>tech-dev-ia</category>
-      <description>Nous recrutons un(e) stagiaire wordpress (stage rémunéré) vous êtes passionné(e) par le web et souhaitez développer vos compétences sur des projets concrets ? dans le cadre du développement de notre activité de création de sites web, netlys pro recrute un(e) stagiaire wordpress motivé(e) pour rejoindre son équipe.</description>
-    </item>
-    <item>
       <title>Offre de stages — Annonceur CoinAfrique (Ouest Foire, Dakar, Sénégal)</title>
       <link>https://mouhac.github.io/door-waar/offres/offre-de-stages-coinafrique-live-5966983/</link>
       <guid isPermaLink="true">https://mouhac.github.io/door-waar/offres/offre-de-stages-coinafrique-live-5966983/</guid>
@@ -33,6 +24,15 @@
       <category>CoinAfrique</category>
       <category>btp-artisanat</category>
       <description>Recherche pour une nouvelle société des stagiaires : une assistante polyvalente (maitrise administrative, comptabilité serait un atout non négligeable...) et 2 techniciennes en froid, électricité, mécanique ... disposant du permis et sachant bien conduire dans dakar logeant sur la zone ouest foire et alentours.</description>
+    </item>
+    <item>
+      <title>Recrutement stage rémunéré — Annonceur CoinAfrique (Mermoz-Sacré Coeur, Dakar, Sénégal)</title>
+      <link>https://mouhac.github.io/door-waar/offres/stage-remunere-coinafrique-live-5965674/</link>
+      <guid isPermaLink="true">https://mouhac.github.io/door-waar/offres/stage-remunere-coinafrique-live-5965674/</guid>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
+      <category>CoinAfrique</category>
+      <category>tech-dev-ia</category>
+      <description>Nous recrutons un(e) stagiaire wordpress (stage rémunéré) vous êtes passionné(e) par le web et souhaitez développer vos compétences sur des projets concrets ? dans le cadre du développement de notre activité de création de sites web, netlys pro recrute un(e) stagiaire wordpress motivé(e) pour rejoindre son équipe.</description>
     </item>
     <item>
       <title>Impact recrute 01 Chargé.e de Finance pour l’Afrque Centrale, basé.e à Bangui ou Dakar — IMPACT (Dakar, Sénégal)</title>
@@ -91,6 +91,15 @@
       <description>Le cabinet ADN Corp (AI &amp; Data Nexus) recrute, pour le compte de l&apos;un de ses clients majeurs à Dakar, un(e) Consultant(e) Odoo Technique (H/F) pour intervenir sur le développement, le paramétrage et le déploiement de projets ERP Odoo.</description>
     </item>
     <item>
+      <title>Recrutement ADN Corp : Consultant Odoo Fonctionnel (Dakar / Sénégal – Session 2026) — ADN Corp (Dakar, Sénégal)</title>
+      <link>https://mouhac.github.io/door-waar/offres/adn-corp-consultant-odoo-fonctionnel-wp-concoursn-467828/</link>
+      <guid isPermaLink="true">https://mouhac.github.io/door-waar/offres/adn-corp-consultant-odoo-fonctionnel-wp-concoursn-467828/</guid>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
+      <category>Concoursn</category>
+      <category>data-finance</category>
+      <description>Le cabinet ADN Corp (AI &amp; Data Nexus) recrute, pour le compte de l&apos;un de ses clients de référence, un(e) Consultant(e) Odoo Fonctionnel (H/F) pour intervenir sur des projets d&apos;intégration et de transformation digitale.</description>
+    </item>
+    <item>
       <title>Recrutement VIS Sénégal : Agent d&apos;Entretien &amp; Nettoyage des Bureaux (Kaolack – Session 2026/2027) — VIS Sénégal (Dakar, Sénégal)</title>
       <link>https://mouhac.github.io/door-waar/offres/vis-senegal-agent-d-entretien-nettoyage-des-wp-concoursn-467824/</link>
       <guid isPermaLink="true">https://mouhac.github.io/door-waar/offres/vis-senegal-agent-d-entretien-nettoyage-des-wp-concoursn-467824/</guid>
@@ -109,15 +118,6 @@
       <category>commerce-vente</category>
       <category>btp-artisanat</category>
       <description>La société Diagne Aluminium Service recrute un(e) Commercial(e) Terrain – Secteur BTP (H/F) pour accompagner le développement de ses activités et renforcer son équipe commerciale à Dakar et ses environs .</description>
-    </item>
-    <item>
-      <title>Recrutement ADN Corp : Consultant Odoo Fonctionnel (Dakar / Sénégal – Session 2026) — ADN Corp (Dakar, Sénégal)</title>
-      <link>https://mouhac.github.io/door-waar/offres/adn-corp-consultant-odoo-fonctionnel-wp-concoursn-467828/</link>
-      <guid isPermaLink="true">https://mouhac.github.io/door-waar/offres/adn-corp-consultant-odoo-fonctionnel-wp-concoursn-467828/</guid>
-      <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
-      <category>Concoursn</category>
-      <category>data-finance</category>
-      <description>Le cabinet ADN Corp (AI &amp; Data Nexus) recrute, pour le compte de l&apos;un de ses clients de référence, un(e) Consultant(e) Odoo Fonctionnel (H/F) pour intervenir sur des projets d&apos;intégration et de transformation digitale.</description>
     </item>
     <item>
       <title>Recrutement SINOTEC Sénégal : Chauffeurs VTC – Flotte de Voitures Électriques (Dakar – Session 2026) — SINOTEC Sénégal (Dakar, Sénégal)</title>
@@ -183,15 +183,6 @@
       <description>NOTRE MISSION Médecins du Monde est une ONG internationale de développement médical faisant partie d’un réseau international. Nous fournissons une assistance médicale aux groupes vulnérables, en Belgique et dans le reste du monde.</description>
     </item>
     <item>
-      <title>Résidence les Embruns recrute 01 Medecin coordonnateur H/F/X — Résidence les Embruns (Dakar, Sénégal)</title>
-      <link>https://mouhac.github.io/door-waar/offres/residence-les-embruns-recrute-01-medecin-wp-concoursn-467870/</link>
-      <guid isPermaLink="true">https://mouhac.github.io/door-waar/offres/residence-les-embruns-recrute-01-medecin-wp-concoursn-467870/</guid>
-      <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
-      <category>Concoursn</category>
-      <category>sante-social</category>
-      <description>La Résidence les Embruns, du réseau Croix-Rouge Française, recherche un/une médecin coordonnateur(rice) La résidence, située à Port-en-Bessin à 10 minutes de Bayeux, est implantée dans un agréable écrin de verdure en bordure de mer.</description>
-    </item>
-    <item>
       <title>HI recrute 01 Rehabilitation Specialist – Ukraine — Entreprise via Concoursn (Dakar, Sénégal)</title>
       <link>https://mouhac.github.io/door-waar/offres/hi-recrute-01-rehabilitation-specialist-wp-concoursn-467866/</link>
       <guid isPermaLink="true">https://mouhac.github.io/door-waar/offres/hi-recrute-01-rehabilitation-specialist-wp-concoursn-467866/</guid>
@@ -199,6 +190,15 @@
       <category>Concoursn</category>
       <category>services-polyvalent</category>
       <description>Place: Kyiv, Ukraine Starting date: as soon as possible Duration of contract: 6 months Closing date for applications: January 17th, 2027 Humanity &amp; Inclusion is an independent and impartial aid organisation working in situations of poverty and exclusion, conflict and disaster.</description>
+    </item>
+    <item>
+      <title>Résidence les Embruns recrute 01 Medecin coordonnateur H/F/X — Résidence les Embruns (Dakar, Sénégal)</title>
+      <link>https://mouhac.github.io/door-waar/offres/residence-les-embruns-recrute-01-medecin-wp-concoursn-467870/</link>
+      <guid isPermaLink="true">https://mouhac.github.io/door-waar/offres/residence-les-embruns-recrute-01-medecin-wp-concoursn-467870/</guid>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
+      <category>Concoursn</category>
+      <category>sante-social</category>
+      <description>La Résidence les Embruns, du réseau Croix-Rouge Française, recherche un/une médecin coordonnateur(rice) La résidence, située à Port-en-Bessin à 10 minutes de Bayeux, est implantée dans un agréable écrin de verdure en bordure de mer.</description>
     </item>
     <item>
       <title>Recrutement Netsysteme Informatique : 05 Techniciens Spécialisés en Fibre Optique FTTH (Thiès &amp; Mbour – Session 2026) — Netsysteme Informatique &amp; Télécommunication (Dakar, Sénégal)</title>
@@ -209,6 +209,42 @@
       <category>tech-dev-ia</category>
       <category>btp-artisanat</category>
       <description>La société Netsysteme Informatique &amp; Télécommunication lance un recrutement urgent de cinq (05) techniciens spécialisés en fibre optique FTTH pour renforcer immédiatement ses équipes techniques sur le terrain.</description>
+    </item>
+    <item>
+      <title>Senior Software Engineer - XTM One — Filigran (France)</title>
+      <link>https://mouhac.github.io/door-waar/offres/senior-software-engineer-xtm-one-jobicy-169921/</link>
+      <guid isPermaLink="true">https://mouhac.github.io/door-waar/offres/senior-software-engineer-xtm-one-jobicy-169921/</guid>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
+      <category>Jobicy</category>
+      <category>tech-dev-ia</category>
+      <description>🌀 The Company Founded in 2022, Filigran is a global cybersecurity company on a mission to empower defense teams to be proactive through open-source solutions that uncover threats and drive action.</description>
+    </item>
+    <item>
+      <title>Strategic Account Executive (Thailand Market) — Datadog (Thailand)</title>
+      <link>https://mouhac.github.io/door-waar/offres/strategic-account-executive-thailand-market-jobicy-169918/</link>
+      <guid isPermaLink="true">https://mouhac.github.io/door-waar/offres/strategic-account-executive-thailand-market-jobicy-169918/</guid>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
+      <category>Jobicy</category>
+      <category>services-polyvalent</category>
+      <description>Our Strategic Account Executives target and close new business with Datadog ’s largest, most strategic customers and prospects in Thailand.</description>
+    </item>
+    <item>
+      <title>Demand Creation Regional Campaign Marketing Manager — Twilio (Singapore)</title>
+      <link>https://mouhac.github.io/door-waar/offres/demand-creation-regional-campaign-marketing-jobicy-169915/</link>
+      <guid isPermaLink="true">https://mouhac.github.io/door-waar/offres/demand-creation-regional-campaign-marketing-jobicy-169915/</guid>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
+      <category>Jobicy</category>
+      <category>marketing-media</category>
+      <description>Who we are At Twilio , we’re shaping the future of communications, all from the comfort of our homes. We deliver innovative solutions to hundreds of thousands of businesses and empower millions of developers worldwide to craft personalized customer experiences.</description>
+    </item>
+    <item>
+      <title>Senior DevOps Engineer (remote, full-time) — Lumiform (Berlin (Remote))</title>
+      <link>https://mouhac.github.io/door-waar/offres/senior-devops-engineer-remote-full-time-arbeitnow-senior-devops-engineer-remote/</link>
+      <guid isPermaLink="true">https://mouhac.github.io/door-waar/offres/senior-devops-engineer-remote-full-time-arbeitnow-senior-devops-engineer-remote/</guid>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
+      <category>Arbeitnow</category>
+      <category>tech-dev-ia</category>
+      <description>At Lumiform, we help companies with frontline teams digitise and automate their inspections, so they can meet the highest safety, quality, and efficiency standards every day.</description>
     </item>
     <item>
       <title>Senior Security Engineer, Application Security — Flex (USA)</title>
@@ -227,6 +263,51 @@
       <category>Jobicy</category>
       <category>tech-dev-ia</category>
       <description>Senior Engineering Manager, Data &amp; AI Lead the engineering team behind Foundry, Insights, Intel, and Voice: the agents, analytics, and data intelligence of the modern freight platform. About the Role Remote, United States. Some travel is required for team onsites, customer visits, and industry events.</description>
+    </item>
+    <item>
+      <title>Account Manager, Quebec — StackAdapt (Canada)</title>
+      <link>https://mouhac.github.io/door-waar/offres/account-manager-quebec-jobicy-169748/</link>
+      <guid isPermaLink="true">https://mouhac.github.io/door-waar/offres/account-manager-quebec-jobicy-169748/</guid>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
+      <category>Jobicy</category>
+      <category>services-polyvalent</category>
+      <description>StackAdapt is the leading technology company that empowers marketers to reach, engage, and convert audiences with precision.</description>
+    </item>
+    <item>
+      <title>Senior Product Manager — Vanilla Technologies (USA)</title>
+      <link>https://mouhac.github.io/door-waar/offres/senior-product-manager-jobicy-169747/</link>
+      <guid isPermaLink="true">https://mouhac.github.io/door-waar/offres/senior-product-manager-jobicy-169747/</guid>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
+      <category>Jobicy</category>
+      <category>services-polyvalent</category>
+      <description>About Us We’re a startup with big ambitions: to make estate planning modern, visual, and intelligent. Vanilla is the first AI-powered estate advisory platform, built by advisors, planners, and attorneys to transform how wealth is transferred across generations.</description>
+    </item>
+    <item>
+      <title>Head of Security — Rillet (USA)</title>
+      <link>https://mouhac.github.io/door-waar/offres/head-of-security-jobicy-169744/</link>
+      <guid isPermaLink="true">https://mouhac.github.io/door-waar/offres/head-of-security-jobicy-169744/</guid>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
+      <category>Jobicy</category>
+      <category>services-polyvalent</category>
+      <description>What We Do Rillet serves accounting and finance teams, the financial brains of their companies. Our job is to help them run the numbers with impossible speed, accuracy, and insight. Rillet is the Agentic ERP built for modern finance teams.</description>
+    </item>
+    <item>
+      <title>Customer Success Manager — Verse (USA)</title>
+      <link>https://mouhac.github.io/door-waar/offres/customer-success-manager-jobicy-169743/</link>
+      <guid isPermaLink="true">https://mouhac.github.io/door-waar/offres/customer-success-manager-jobicy-169743/</guid>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
+      <category>Jobicy</category>
+      <category>services-polyvalent</category>
+      <description>The race to AI has become the race to power. Every breakthrough in artificial intelligence depends on one thing: access to electricity. But across the country, aging grid infrastructure and years-long interconnection queues are slowing the deployment of the data centers that will power the next generation of innovation.</description>
+    </item>
+    <item>
+      <title>Enterprise Account Executive — Zocks (USA)</title>
+      <link>https://mouhac.github.io/door-waar/offres/enterprise-account-executive-jobicy-169745/</link>
+      <guid isPermaLink="true">https://mouhac.github.io/door-waar/offres/enterprise-account-executive-jobicy-169745/</guid>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
+      <category>Jobicy</category>
+      <category>services-polyvalent</category>
+      <description>THE OPPORTUNITY Join a team that’s changing financial services Zocks is the #1 AI assistant for financial advisors. We help advisors automate their operational work and grow their business. 5,000+ firms use Zocks to turn client conversations into completed work.</description>
     </item>
     <item>
       <title>HI recruits 01 Armed Violence Reduction Specialist, Sudan (M/F/X) — Entreprise via Concoursn (Dakar, Sénégal)</title>
@@ -248,49 +329,22 @@
       <description>Depuis 1988, l’IECD accompagne les jeunes de 12 à 30 ans dans leurs transitions éducatives et professionnelles afin qu’ils puissent poursuivre leurs études, construire leur projet d’avenir et accéder à une insertion durable.</description>
     </item>
     <item>
-      <title>Account Manager, Quebec — StackAdapt (Canada)</title>
-      <link>https://mouhac.github.io/door-waar/offres/account-manager-quebec-jobicy-169748/</link>
-      <guid isPermaLink="true">https://mouhac.github.io/door-waar/offres/account-manager-quebec-jobicy-169748/</guid>
+      <title>Account Manager, PNW — StackAdapt (USA)</title>
+      <link>https://mouhac.github.io/door-waar/offres/account-manager-pnw-jobicy-169742/</link>
+      <guid isPermaLink="true">https://mouhac.github.io/door-waar/offres/account-manager-pnw-jobicy-169742/</guid>
       <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
       <category>Jobicy</category>
       <category>services-polyvalent</category>
       <description>StackAdapt is the leading technology company that empowers marketers to reach, engage, and convert audiences with precision.</description>
     </item>
     <item>
-      <title>Senior Product Manager — Vanilla Technologies (USA)</title>
-      <link>https://mouhac.github.io/door-waar/offres/senior-product-manager-jobicy-169747/</link>
-      <guid isPermaLink="true">https://mouhac.github.io/door-waar/offres/senior-product-manager-jobicy-169747/</guid>
+      <title>Backend Engineer, Source Code: Repository Services (Ruby) — Gitlab (Remote (Remote))</title>
+      <link>https://mouhac.github.io/door-waar/offres/backend-engineer-source-code-repository-arbeitnow-remote-backend-engineer/</link>
+      <guid isPermaLink="true">https://mouhac.github.io/door-waar/offres/backend-engineer-source-code-repository-arbeitnow-remote-backend-engineer/</guid>
       <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
-      <category>Jobicy</category>
-      <category>services-polyvalent</category>
-      <description>About Us We’re a startup with big ambitions: to make estate planning modern, visual, and intelligent. Vanilla is the first AI-powered estate advisory platform, built by advisors, planners, and attorneys to transform how wealth is transferred across generations.</description>
-    </item>
-    <item>
-      <title>Enterprise Account Executive — Zocks (USA)</title>
-      <link>https://mouhac.github.io/door-waar/offres/enterprise-account-executive-jobicy-169745/</link>
-      <guid isPermaLink="true">https://mouhac.github.io/door-waar/offres/enterprise-account-executive-jobicy-169745/</guid>
-      <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
-      <category>Jobicy</category>
-      <category>services-polyvalent</category>
-      <description>THE OPPORTUNITY Join a team that’s changing financial services Zocks is the #1 AI assistant for financial advisors. We help advisors automate their operational work and grow their business. 5,000+ firms use Zocks to turn client conversations into completed work.</description>
-    </item>
-    <item>
-      <title>Head of Security — Rillet (USA)</title>
-      <link>https://mouhac.github.io/door-waar/offres/head-of-security-jobicy-169744/</link>
-      <guid isPermaLink="true">https://mouhac.github.io/door-waar/offres/head-of-security-jobicy-169744/</guid>
-      <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
-      <category>Jobicy</category>
-      <category>services-polyvalent</category>
-      <description>What We Do Rillet serves accounting and finance teams, the financial brains of their companies. Our job is to help them run the numbers with impossible speed, accuracy, and insight. Rillet is the Agentic ERP built for modern finance teams.</description>
-    </item>
-    <item>
-      <title>Customer Success Manager — Verse (USA)</title>
-      <link>https://mouhac.github.io/door-waar/offres/customer-success-manager-jobicy-169743/</link>
-      <guid isPermaLink="true">https://mouhac.github.io/door-waar/offres/customer-success-manager-jobicy-169743/</guid>
-      <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
-      <category>Jobicy</category>
-      <category>services-polyvalent</category>
-      <description>The race to AI has become the race to power. Every breakthrough in artificial intelligence depends on one thing: access to electricity. But across the country, aging grid infrastructure and years-long interconnection queues are slowing the deployment of the data centers that will power the next generation of innovation.</description>
+      <category>Arbeitnow</category>
+      <category>tech-dev-ia</category>
+      <description>&amp;lt;div class=&quot;content-intro&quot;&amp;gt;&amp;lt;p&amp;gt;GitLab is the intelligent orchestration platform for DevSecOps. GitLab enables organizations to increase developer productivity, improve operational efficiency, reduce security and compliance risk, and accelerate digital transformation.</description>
     </item>
     <item>
       <title>PUI recrute 01 Coordinateur·trice Logistique – TCHAD / CAMEROUN – basé à N’Djamena — PUI (Dakar, Sénégal)</title>
@@ -302,15 +356,6 @@
       <description>PUI recrute un(e) PUI recrute 01 Coordinateur·trice Logistique – TCHAD / CAMEROUN – basé à N’Djamena (basé à Dakar, Sénégal, CDI / CDD). Compétences clés repérées : Hygiène HACCP, Livraison / Logistique, Gestion de stock, Gestion de projet / ONG. Profil orienté compétences pratiques et expérience terrain bienvenu.</description>
     </item>
     <item>
-      <title>Account Manager, PNW — StackAdapt (USA)</title>
-      <link>https://mouhac.github.io/door-waar/offres/account-manager-pnw-jobicy-169742/</link>
-      <guid isPermaLink="true">https://mouhac.github.io/door-waar/offres/account-manager-pnw-jobicy-169742/</guid>
-      <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
-      <category>Jobicy</category>
-      <category>services-polyvalent</category>
-      <description>StackAdapt is the leading technology company that empowers marketers to reach, engage, and convert audiences with precision.</description>
-    </item>
-    <item>
       <title>L’Auberge des Migrants recrute 01 Chargé.e de Projet – Volet Terrain Logistique Channel Info Project — Entreprise via Concoursn (Dakar, Sénégal)</title>
       <link>https://mouhac.github.io/door-waar/offres/l-auberge-des-migrants-recrute-01-charge-e-wp-concoursn-467799/</link>
       <guid isPermaLink="true">https://mouhac.github.io/door-waar/offres/l-auberge-des-migrants-recrute-01-charge-e-wp-concoursn-467799/</guid>
@@ -319,15 +364,6 @@
       <category>transport-logistique</category>
       <category>ong-projets</category>
       <description>Entreprise via Concoursn recrute un(e) L’Auberge des Migrants recrute 01 Chargé.e de Projet – Volet Terrain Logistique Channel Info Project (basé à Dakar, Sénégal, CDD). Compétences clés repérées : Livraison / Logistique, Gestion de projet / ONG. Profil orienté compétences pratiques et expérience terrain bienvenu.</description>
-    </item>
-    <item>
-      <title>Backend Engineer, Source Code: Repository Services (Ruby) — Gitlab (Remote (Remote))</title>
-      <link>https://mouhac.github.io/door-waar/offres/backend-engineer-source-code-repository-arbeitnow-remote-backend-engineer/</link>
-      <guid isPermaLink="true">https://mouhac.github.io/door-waar/offres/backend-engineer-source-code-repository-arbeitnow-remote-backend-engineer/</guid>
-      <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
-      <category>Arbeitnow</category>
-      <category>tech-dev-ia</category>
-      <description>&amp;lt;div class=&quot;content-intro&quot;&amp;gt;&amp;lt;p&amp;gt;GitLab is the intelligent orchestration platform for DevSecOps. GitLab enables organizations to increase developer productivity, improve operational efficiency, reduce security and compliance risk, and accelerate digital transformation.</description>
     </item>
     <item>
       <title>HI recruits 01 MA Adviser to the Protection Cluster and HMA Chief of Party (H/F/X), Jordan — Entreprise via Concoursn (Dakar, Sénégal)</title>
@@ -428,42 +464,6 @@
       <category>Concoursn</category>
       <category>services-polyvalent</category>
       <description>L’ Organisation Ouest Africaine de la Santé (OOAS / WAHO) , institution spécialisée de la CEDEAO, lance un appel à manifestations d&apos;intérêt pour le recrutement d’un(e) Consultant(e) individuel(le) au poste d’Assistant(e) de Projet au sein de la Direction du Développement Humain et de l’Action Sociale (DDHAS).</description>
-    </item>
-    <item>
-      <title>Recrutement Bibliothèques Sans Frontières (BSF) : Responsable du Numérique Éducatif (Dakar – Session 2026/2027) — Bibliothèques Sans Frontières (BSF) (Dakar, Sénégal)</title>
-      <link>https://mouhac.github.io/door-waar/offres/bibliotheques-sans-frontieres-bsf-wp-concoursn-467804/</link>
-      <guid isPermaLink="true">https://mouhac.github.io/door-waar/offres/bibliotheques-sans-frontieres-bsf-wp-concoursn-467804/</guid>
-      <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
-      <category>Concoursn</category>
-      <category>services-polyvalent</category>
-      <description>L&apos;ONG internationale Bibliothèques Sans Frontières (BSF) recrute un(e) Responsable du Numérique Éducatif (H/F) pour piloter le développement, la standardisation et le passage à l&apos;échelle de ses solutions d&apos;éducation numérique hors ligne au Sénégal et dans la sous-région.</description>
-    </item>
-    <item>
-      <title>Freelance content creator — Entreprise via Senjob (Dakar, Sénégal)</title>
-      <link>https://mouhac.github.io/door-waar/offres/freelance-content-creator-senjob-live-165385/</link>
-      <guid isPermaLink="true">https://mouhac.github.io/door-waar/offres/freelance-content-creator-senjob-live-165385/</guid>
-      <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
-      <category>Senjob</category>
-      <category>marketing-media</category>
-      <description>Entreprise via Senjob recrute un(e) Freelance content creator (basé à Dakar, Sénégal, Freelance / Prestation). Compétences clés repérées : Marketing, Social &amp; Créa. Profil orienté compétences pratiques et expérience terrain bienvenu.</description>
-    </item>
-    <item>
-      <title>Stagiaire en gestion immobilière (Real Estate Intern) — Entreprise via Senjob (Dakar, Sénégal)</title>
-      <link>https://mouhac.github.io/door-waar/offres/stagiaire-en-gestion-immobiliere-real-senjob-live-165434/</link>
-      <guid isPermaLink="true">https://mouhac.github.io/door-waar/offres/stagiaire-en-gestion-immobiliere-real-senjob-live-165434/</guid>
-      <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
-      <category>Senjob</category>
-      <category>services-polyvalent</category>
-      <description>Présentation Nous sommes une entreprise indépendante de premier plan spécialisée dans les infrastructures de télécommunications, disposant de l’un des portefeuilles de tours de télécommunications les plus étendus en Afrique et au Moyen-Orient.</description>
-    </item>
-    <item>
-      <title>Assistant (e) commercial — Annonceur CoinAfrique (Mermoz-Sacré Coeur, Dakar, Sénégal)</title>
-      <link>https://mouhac.github.io/door-waar/offres/assistant-e-commercial-coinafrique-live-6126263/</link>
-      <guid isPermaLink="true">https://mouhac.github.io/door-waar/offres/assistant-e-commercial-coinafrique-live-6126263/</guid>
-      <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
-      <category>CoinAfrique</category>
-      <category>commerce-vente</category>
-      <description>Une entreprise a la place est a la recherche d&apos;un (e) assistant( e) commercial experimente. candidature recu uniquement par email; masdimmo2@gmail.com</description>
     </item>
   </channel>
 </rss>
