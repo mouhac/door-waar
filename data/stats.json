@@ -1,7 +1,7 @@
 {
   "platform": "Door Waar",
   "scraperVersion": "5.0",
-  "updatedAt": "2026-12-18T03:03:06.153Z",
+  "updatedAt": "2026-12-18T11:45:14.320Z",
   "totalJobs": 450,
   "liveFetchedCount": 0,
   "reprocessedOnly": true,
@@ -20,17 +20,17 @@
   ],
   "sources": [
     {
-      "name": "Senjob",
-      "tier": 1,
-      "status": "ok",
-      "count": 64,
-      "liveCount": 45
-    },
-    {
       "name": "CoinAfrique",
       "tier": 1,
       "status": "ok",
       "count": 44,
+      "liveCount": 45
+    },
+    {
+      "name": "Senjob",
+      "tier": 1,
+      "status": "ok",
+      "count": 42,
       "liveCount": 45
     },
     {
@@ -44,35 +44,35 @@
       "name": "Concoursn",
       "tier": 2,
       "status": "ok",
-      "count": 165,
+      "count": 181,
       "liveCount": 30
     },
     {
       "name": "Jobicy",
       "tier": 2,
       "status": "ok",
-      "count": 95,
+      "count": 98,
       "liveCount": 10
     },
     {
       "name": "Arbeitnow",
       "tier": 2,
       "status": "ok",
-      "count": 66,
+      "count": 70,
       "liveCount": 8
     },
     {
       "name": "Remotive",
       "tier": 2,
       "status": "ok",
-      "count": 4,
+      "count": 5,
       "liveCount": 10
     },
     {
       "name": "Linkedin (JobSpy)",
       "tier": 2,
       "status": "cached",
-      "count": 4,
+      "count": 2,
       "liveCount": 0
     }
   ]
