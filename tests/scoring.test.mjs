@@ -615,11 +615,14 @@ test('V3 : Radar Multi-Plateformes injecte targetRole & preferredCity (Boucher D
   assert.match(decodeURIComponent(fbThies.url), /Thiès/);
   assert.match(decodeURIComponent(fbThies.url), /Boucher/);
 
-  // Requête par défaut neutre : aucun mot-clé Tech codé en dur
-  const defaultRadar = buildSocialRadarChannels({});
+  // Requête par défaut neutre : aucun mot-clé Tech codé en dur, LinkedIn utilise "Emploi" sur sn.linkedin.com
+  const defaultRadar = buildSocialRadarChannels({ timeframe: 'all' });
   const defaultGoogle = defaultRadar.find((c) => c.id === 'google-jobs');
+  const defaultLinkedin = defaultRadar.find((c) => c.id === 'linkedin-senegal');
   assert.match(decodeURIComponent(defaultGoogle.url), /emploi OR recrutement OR poste/);
   assert.equal(/WordPress|Community Manager|Power BI/i.test(decodeURIComponent(defaultGoogle.url)), false);
+  assert.match(defaultLinkedin.url, /^https:\/\/sn\.linkedin\.com\/jobs\/search\/\?keywords=Emploi&location=/);
+  assert.equal(defaultLinkedin.url.includes('f_TPR='), false);
 
   // Secteurs sélectionnés (1–2) sans query ni targetRole
   const sectorRadar = buildSocialRadarChannels({ selectedDomains: ['btp-artisanat'], preferredCity: 'Dakar' });

@@ -1475,7 +1475,7 @@ function renderJobDetailPage(job, allRanked) {
 /* ----------------------------- PAGE 5 : SOCIAL RADAR ----------------------------- */
 
 function getActiveRadarChannels() {
-  const timeframe = state.filters.timeframe === 'all' ? 'week' : state.filters.timeframe;
+  const timeframe = state.filters.timeframe || 'all';
   return buildSocialRadarChannels({
     query: state.filters.search,
     timeframe,

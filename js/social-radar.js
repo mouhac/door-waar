@@ -91,7 +91,7 @@ export function buildSocialRadarChannels({
       ? '&tbs=qdr:w'
       : timeframe === 'month'
         ? '&tbs=qdr:m'
-        : '';
+        : '&tbs=qdr:w';
 
   const linkedinTime = timeframe === 'today'
     ? '&f_TPR=r86400'
@@ -166,7 +166,7 @@ export function buildSocialRadarChannels({
       name: `LinkedIn ${isRemote ? 'Remote' : city}`,
       icon: 'linkedin-logo',
       desc: `Offres récentes LinkedIn adaptées à ${targetContextLabel}.`,
-      url: `https://www.linkedin.com/jobs/search/?keywords=${enc(hasSpecific ? simpleTerm : 'emploi recrutement')}&location=${enc(linkedinLocation)}${linkedinTime}`
+      url: `https://sn.linkedin.com/jobs/search/?keywords=${enc(hasSpecific ? simpleTerm : 'Emploi')}&location=${enc(linkedinLocation)}${linkedinTime}`
     }
   ];
 }

@@ -22,6 +22,7 @@ DATA_PATH = ROOT_DIR / "data" / "jobs.json"
 MAX_DESC_LEN = 2200
 
 SEARCH_QUERIES = [
+    ("Emploi", "Dakar, Senegal"),
     ("Commercial Vente", "Dakar, Senegal"),
     ("Comptable Finance", "Dakar, Senegal"),
     ("Chauffeur Logistique", "Dakar, Senegal"),
