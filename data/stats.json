@@ -1,13 +1,13 @@
 {
   "platform": "Door Waar",
   "scraperVersion": "5.0",
-  "updatedAt": "2026-12-20T16:30:59.157Z",
+  "updatedAt": "2026-12-20T20:53:55.814Z",
   "totalJobs": 450,
   "liveFetchedCount": 0,
   "reprocessedOnly": true,
   "allDirectLinks": true,
   "hygiene": {
-    "deduplicatedCount": 2,
+    "deduplicatedCount": 1,
     "purgedExpiredCount": 0,
     "purgedOldCount": 0,
     "purgedDeadCount": 0
@@ -44,21 +44,21 @@
       "name": "Concoursn",
       "tier": 2,
       "status": "ok",
-      "count": 152,
+      "count": 148,
       "liveCount": 30
     },
     {
       "name": "Jobicy",
       "tier": 2,
       "status": "ok",
-      "count": 102,
+      "count": 109,
       "liveCount": 10
     },
     {
       "name": "Arbeitnow",
       "tier": 2,
       "status": "ok",
-      "count": 71,
+      "count": 69,
       "liveCount": 8
     },
     {
@@ -72,7 +72,7 @@
       "name": "Remotive",
       "tier": 2,
       "status": "ok",
-      "count": 4,
+      "count": 3,
       "liveCount": 10
     }
   ]
