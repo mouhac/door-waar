@@ -508,18 +508,25 @@ export function loadProfilesStore(
     }
   }
 
-  // Fallback migration transparente depuis l'ancien profil unique V2
+  // Fallback migration transparente depuis l'ancien profil unique V2 :
+  // On démarre toujours sur le profil neutre universel ("Explorer tous les métiers") afin
+  // d'éviter toute restriction digitale non voulue, tout en conservant le profil V2 migré
+  // dans la liste des profils enregistrés si l'utilisateur avait renseigné des données.
   if (legacyKey) {
     const legacyV2 = safeLocalStorageGet(legacyKey);
     const migrated = migrateLegacyProfile(legacyV2);
-    if (migrated) {
+    const defaultStore = createDefaultProfilesStore();
+    if (migrated && migrated.isConfigured) {
       const migratedStore = {
-        activeProfileId: migrated.id,
-        profiles: [migrated]
+        activeProfileId: defaultStore.activeProfileId,
+        profiles: [defaultStore.profiles[0], migrated]
       };
-      // Persiste immédiatement le store migré pour les prochaines visites
       saveProfilesStore(storageKey, migratedStore);
       return migratedStore;
+    }
+    if (migrated) {
+      saveProfilesStore(storageKey, defaultStore);
+      return defaultStore;
     }
   }
 

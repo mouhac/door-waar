@@ -216,12 +216,15 @@ ${jsonLd}
   <style>
     :root {
       color-scheme: light;
-      --navy: #05264e;
-      --primary: #3c65f5;
-      --text: #4f5e64;
-      --muted: #66789c;
-      --bg: #f2f6fd;
-      --border: #e0e6f7;
+      --dark: #111827;
+      --teal: #309689;
+      --teal-hover: #267b70;
+      --teal-soft: #ebf5f4;
+      --teal-border: #cde5e2;
+      --text: #4b5563;
+      --muted: #6c757d;
+      --bg: #ebf5f4;
+      --border: #e6eaee;
     }
     * { box-sizing: border-box; }
     body {
@@ -232,16 +235,16 @@ ${jsonLd}
       padding: 24px 16px;
       background: var(--bg);
       color: var(--text);
-      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      font-family: 'Figtree', -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
       line-height: 1.6;
     }
     .offer-card {
       width: min(640px, 100%);
       background: #ffffff;
-      border: 1px solid var(--border);
-      border-radius: 18px;
+      border: 1px solid var(--teal-border);
+      border-radius: 20px;
       padding: 28px;
-      box-shadow: 0 18px 40px -18px rgba(5, 38, 78, 0.14);
+      box-shadow: 0 18px 40px -18px rgba(17, 24, 39, 0.12);
     }
     .brand-row {
       display: flex;
@@ -259,13 +262,10 @@ ${jsonLd}
       font-size: 1.15rem;
       font-weight: 800;
       letter-spacing: -0.02em;
-      color: var(--navy);
+      color: var(--dark);
     }
     .brand-word span {
-      background: linear-gradient(90deg, #00c896, #0038b8);
-      -webkit-background-clip: text;
-      background-clip: text;
-      color: transparent;
+      color: var(--teal);
     }
     .meta-pills {
       display: flex;
@@ -276,9 +276,9 @@ ${jsonLd}
     .pill {
       font-size: 0.78rem;
       font-weight: 600;
-      color: var(--navy);
-      background: #eff3fc;
-      border: 1px solid var(--border);
+      color: var(--teal-hover);
+      background: var(--teal-soft);
+      border: 1px solid var(--teal-border);
       border-radius: 999px;
       padding: 4px 10px;
     }
@@ -286,7 +286,7 @@ ${jsonLd}
       margin: 0 0 8px;
       font-size: 1.35rem;
       line-height: 1.3;
-      color: var(--navy);
+      color: var(--dark);
     }
     .company-line {
       margin: 0 0 14px;
@@ -308,11 +308,11 @@ ${jsonLd}
     .skill {
       font-size: 0.76rem;
       font-weight: 600;
-      background: #f8faff;
-      color: var(--navy);
-      border: 1px solid var(--border);
-      border-radius: 6px;
-      padding: 3px 9px;
+      background: var(--teal-soft);
+      color: var(--teal-hover);
+      border: 1px solid var(--teal-border);
+      border-radius: 8px;
+      padding: 4px 10px;
     }
     .actions {
       display: flex;
@@ -333,13 +333,20 @@ ${jsonLd}
       border: 1px solid transparent;
     }
     .btn-primary {
-      background: var(--primary);
+      background: var(--teal);
       color: #ffffff;
+    }
+    .btn-primary:hover {
+      background: var(--teal-hover);
     }
     .btn-outline {
       background: #ffffff;
-      color: var(--navy);
-      border-color: #c8d3ee;
+      color: var(--dark);
+      border-color: var(--teal-border);
+    }
+    .btn-outline:hover {
+      background: var(--teal-soft);
+      color: var(--teal-hover);
     }
     .redirect-note {
       margin: 14px 0 0;
@@ -506,8 +513,23 @@ export async function generateStaticOutputs(options = {}) {
   await fs.rm(offresDir, { recursive: true, force: true });
   await fs.mkdir(offresDir, { recursive: true });
 
-  // Write external CSP-safe redirect helper
+  // Write external CSP-safe redirect helper & clean /offres/ directory index
   await fs.writeFile(path.join(offresDir, 'redirect.js'), renderRedirectHelperJs(), 'utf8');
+  const offresIndexHtml = `<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Offres d'emploi — Door Waar</title>
+  <meta http-equiv="refresh" content="0; url=../?page=jobs" />
+  <link rel="canonical" href="${escapeHtml(siteUrl)}/?page=jobs" />
+</head>
+<body>
+  <p>Redirection vers <a href="../?page=jobs">toutes les offres Door Waar</a>…</p>
+</body>
+</html>
+`;
+  await fs.writeFile(path.join(offresDir, 'index.html'), offresIndexHtml, 'utf8');
 
   // Write individual offer pages in bounded parallel batches (fast for 300-450+ offers)
   let cursor = 0;

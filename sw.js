@@ -4,7 +4,7 @@
  * Ne bloque jamais les appels réseau externes (Remotive, Jobicy, Arbeitnow).
  */
 
-const CACHE_VERSION = 'doorwaar-v3';
+const CACHE_VERSION = 'doorwaar-v4';
 const STATIC_CACHE = `${CACHE_VERSION}-static`;
 const DATA_CACHE = `${CACHE_VERSION}-data`;
 
@@ -12,10 +12,7 @@ const CORE_ASSETS = [
   './',
   './index.html',
   './manifest.json',
-  './css/styles.css',
-  './css/lot1-branding-links.css',
-  './css/lot3-intelligence-crm.css',
-  './css/v3-universal.css',
+  './css/figma-portal.css',
   './js/app.js',
   './js/scoring.js',
   './js/profiles.js',
