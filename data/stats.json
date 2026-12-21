@@ -1,13 +1,13 @@
 {
   "platform": "Door Waar",
   "scraperVersion": "5.0",
-  "updatedAt": "2026-12-21T13:45:48.179Z",
+  "updatedAt": "2026-12-21T23:54:39.256Z",
   "totalJobs": 450,
   "liveFetchedCount": 0,
   "reprocessedOnly": true,
   "allDirectLinks": true,
   "hygiene": {
-    "deduplicatedCount": 2,
+    "deduplicatedCount": 1,
     "purgedExpiredCount": 0,
     "purgedOldCount": 0,
     "purgedDeadCount": 0
@@ -23,35 +23,35 @@
       "name": "CoinAfrique",
       "tier": 1,
       "status": "ok",
-      "count": 73,
+      "count": 72,
       "liveCount": 45
     },
     {
       "name": "Senjob",
       "tier": 1,
       "status": "ok",
-      "count": 22,
+      "count": 27,
       "liveCount": 45
     },
     {
       "name": "Expat-Dakar",
       "tier": 1,
       "status": "ok",
-      "count": 15,
+      "count": 13,
       "liveCount": 0
     },
     {
       "name": "Concoursn",
       "tier": 2,
       "status": "ok",
-      "count": 152,
+      "count": 143,
       "liveCount": 30
     },
     {
       "name": "Jobicy",
       "tier": 2,
       "status": "ok",
-      "count": 110,
+      "count": 118,
       "liveCount": 10
     },
     {
@@ -62,18 +62,18 @@
       "liveCount": 8
     },
     {
-      "name": "Linkedin (JobSpy)",
-      "tier": 2,
-      "status": "cached",
-      "count": 3,
-      "liveCount": 0
-    },
-    {
       "name": "Remotive",
       "tier": 2,
       "status": "ok",
       "count": 2,
       "liveCount": 10
+    },
+    {
+      "name": "Linkedin (JobSpy)",
+      "tier": 2,
+      "status": "cached",
+      "count": 2,
+      "liveCount": 0
     },
     {
       "name": "EmploiDakar",
