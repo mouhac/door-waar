@@ -6,7 +6,7 @@
     <atom:link href="https://mouhac.github.io/door-waar/feed.xml" rel="self" type="application/rss+xml" />
     <description>Flux RSS gratuit des dernières offres vérifiées au Sénégal (Dakar) et en télétravail international, agrégées par Door Waar.</description>
     <language>fr-sn</language>
-    <lastBuildDate>Tue, 22 Dec 2026 13:09:05 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 22:38:30 GMT</lastBuildDate>
     <item>
       <title>Coursiers livreurs- Dakar - moto fourni — Entreprise De Livraison (Medina, Dakar, Sénégal)</title>
       <link>https://mouhac.github.io/door-waar/offres/coursiers-livreurs-dakar-moto-fourni-coinafrique-live-6071710/</link>
@@ -90,21 +90,21 @@
       <description>En application de l&apos;article 5 du décret n°2021-826 du 15 juin 2021 portant statut du Prytanée Militaire Charles NTCHORERE (PMS) de Saint-Louis , l&apos; Inspection d&apos;Académie de Saint-Louis lance un appel à candidature pour le recrutement de quatre (04) professeurs d&apos;enseignement secondaire ou moyen .</description>
     </item>
     <item>
-      <title>Offre d&apos;emploi - réceptionniste d&apos;entreprise — Annonceur CoinAfrique (Point E, Dakar, Sénégal)</title>
-      <link>https://mouhac.github.io/door-waar/offres/receptionniste-d-entreprise-coinafrique-live-6117941/</link>
-      <guid isPermaLink="true">https://mouhac.github.io/door-waar/offres/receptionniste-d-entreprise-coinafrique-live-6117941/</guid>
-      <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
-      <category>CoinAfrique</category>
-      <category>admin-rh-juridique</category>
-      <description>Nous recherchons un profil expérimenté, organisé, polyvalent et orienté résultats pour renforcer notre équipe commerciale. profil recherché : ✅ minimum 2 ans d’expérience obligatoire dans un poste similaire, justifiés par des attestations de travail et des références vérifiables.</description>
-    </item>
-    <item>
       <title>Offre d&apos;emploi - Support commercial — Annonceur CoinAfrique (Point E, Dakar, Sénégal)</title>
       <link>https://mouhac.github.io/door-waar/offres/support-commercial-coinafrique-live-6117943/</link>
       <guid isPermaLink="true">https://mouhac.github.io/door-waar/offres/support-commercial-coinafrique-live-6117943/</guid>
       <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
       <category>CoinAfrique</category>
       <category>commerce-vente</category>
+      <description>Nous recherchons un profil expérimenté, organisé, polyvalent et orienté résultats pour renforcer notre équipe commerciale. profil recherché : ✅ minimum 2 ans d’expérience obligatoire dans un poste similaire, justifiés par des attestations de travail et des références vérifiables.</description>
+    </item>
+    <item>
+      <title>Offre d&apos;emploi - réceptionniste d&apos;entreprise — Annonceur CoinAfrique (Point E, Dakar, Sénégal)</title>
+      <link>https://mouhac.github.io/door-waar/offres/receptionniste-d-entreprise-coinafrique-live-6117941/</link>
+      <guid isPermaLink="true">https://mouhac.github.io/door-waar/offres/receptionniste-d-entreprise-coinafrique-live-6117941/</guid>
+      <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
+      <category>CoinAfrique</category>
+      <category>admin-rh-juridique</category>
       <description>Nous recherchons un profil expérimenté, organisé, polyvalent et orienté résultats pour renforcer notre équipe commerciale. profil recherché : ✅ minimum 2 ans d’expérience obligatoire dans un poste similaire, justifiés par des attestations de travail et des références vérifiables.</description>
     </item>
     <item>
@@ -162,6 +162,61 @@
       <category>data-finance</category>
       <category>tech-dev-ia</category>
       <description>Dans le cadre de l&apos;optimisation et de la structuration de ses services informatiques et financiers, la société Senoptic recrute un(e) Responsable Gouvernance de la Facturation IT (H/F) .</description>
+    </item>
+    <item>
+      <title>Engineering Director — Synthesia (UK)</title>
+      <link>https://mouhac.github.io/door-waar/offres/engineering-director-jobicy-170511/</link>
+      <guid isPermaLink="true">https://mouhac.github.io/door-waar/offres/engineering-director-jobicy-170511/</guid>
+      <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
+      <category>Jobicy</category>
+      <category>services-polyvalent</category>
+      <description>Synthesia is the world’s leading AI video platform for business, used by over 90% of the Fortune 100. Founded in 2017, the company is headquartered in London, with offices and teams across Europe and the US.</description>
+    </item>
+    <item>
+      <title>Paid Media Specialist (Brazil) — Brafton (Brazil)</title>
+      <link>https://mouhac.github.io/door-waar/offres/paid-media-specialist-brazil-jobicy-170505/</link>
+      <guid isPermaLink="true">https://mouhac.github.io/door-waar/offres/paid-media-specialist-brazil-jobicy-170505/</guid>
+      <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
+      <category>Jobicy</category>
+      <category>marketing-media</category>
+      <description>Brafton is one of the world&apos;s leading content marketing firms, with offices in Boston, London, Toronto and Sydney. We aspire to continually raise the bar on what people consider &quot;marketing content.&quot; We create result-focused strategies and content to drive SEO, social engagement and leads for our clients.</description>
+    </item>
+    <item>
+      <title>Product Operations Manager — Binance (Hong Kong)</title>
+      <link>https://mouhac.github.io/door-waar/offres/product-operations-manager-jobicy-170499/</link>
+      <guid isPermaLink="true">https://mouhac.github.io/door-waar/offres/product-operations-manager-jobicy-170499/</guid>
+      <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
+      <category>Jobicy</category>
+      <category>data-finance</category>
+      <description>Binance is a leading global blockchain ecosystem behind the world’s largest cryptocurrency exchange by trading volume and registered users.</description>
+    </item>
+    <item>
+      <title>Senior Cloud Software Engineer (m/w/d) — virtual7 GmbH (Homeoffice (Remote))</title>
+      <link>https://mouhac.github.io/door-waar/offres/senior-cloud-software-engineer-m-w-d-arbeitnow-remote-senior-cloud-software/</link>
+      <guid isPermaLink="true">https://mouhac.github.io/door-waar/offres/senior-cloud-software-engineer-m-w-d-arbeitnow-remote-senior-cloud-software/</guid>
+      <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
+      <category>Arbeitnow</category>
+      <category>tech-dev-ia</category>
+      <description>Bei virtual7 verbinden wir unsere technologische Expertise mit einem tiefen Verständnis für die Bedürfnisse unserer Kunden. Durch maßgeschneiderte Lösungen schaffen wir einen echten Mehrwert für unsere Rahmenvertragspartner in der öffentlichen Verwaltung.</description>
+    </item>
+    <item>
+      <title>Senior Data Scientist - Research EU/UK (m/f/x) — Makersite GmbH (Remote job (Remote))</title>
+      <link>https://mouhac.github.io/door-waar/offres/senior-data-scientist-research-eu-uk-m-f-x-arbeitnow-remote-senior-data-scientist/</link>
+      <guid isPermaLink="true">https://mouhac.github.io/door-waar/offres/senior-data-scientist-research-eu-uk-m-f-x-arbeitnow-remote-senior-data-scientist/</guid>
+      <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
+      <category>Arbeitnow</category>
+      <category>data-finance</category>
+      <category>tech-dev-ia</category>
+      <description>Senior Data Scientist - Research (m/f/x) Location: EU (Remote) Who You’ll Work For : At Makersite, we&apos;re pioneering the future of sustainable product development and digital collaboration.</description>
+    </item>
+    <item>
+      <title>Marketing Manager (m/w/d) – Performance Marketing, E-Commerce &amp; Content — JayKay GmbH (Berlin (Remote))</title>
+      <link>https://mouhac.github.io/door-waar/offres/marketing-manager-m-w-d-performance-arbeitnow-marketing-manager-performance/</link>
+      <guid isPermaLink="true">https://mouhac.github.io/door-waar/offres/marketing-manager-m-w-d-performance-arbeitnow-marketing-manager-performance/</guid>
+      <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
+      <category>Arbeitnow</category>
+      <category>marketing-media</category>
+      <description>Über JAYKAY JayKay ist ein innovatives E-Mobility-Unternehmen mit Sitz in Kressbronn am Bodensee und Teil des Portfolios der Summiteer. Mit unseren elektrischen Antriebslösungen schaffen wir neue Möglichkeiten im Bereich Mikromobilität und Wassersport.</description>
     </item>
     <item>
       <title>Staff Backend Engineer (Go), Application Lifecycle — GitLab (UK)</title>
@@ -235,6 +290,15 @@
       <category>CoinAfrique</category>
       <category>transport-logistique</category>
       <description>Offre d’emploi internationale — russie triavenor group recrute des chauffeurs poids lourds et agents logistiques de chantier pour des projets en russie. candidatures ouvertes aux résidents du sénégal. chauffeurs : permis poids lourd valide + 1 an d’expérience minimum.</description>
+    </item>
+    <item>
+      <title>Advanced Support Specialist, Reports — Cloudbeds (LATAM)</title>
+      <link>https://mouhac.github.io/door-waar/offres/advanced-support-specialist-reports-jobicy-170506/</link>
+      <guid isPermaLink="true">https://mouhac.github.io/door-waar/offres/advanced-support-specialist-reports-jobicy-170506/</guid>
+      <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
+      <category>Jobicy</category>
+      <category>commerce-vente</category>
+      <description>What Makes Cloudbeds Unique At Cloudbeds , we&apos;re not just building software, we&apos;re transforming hospitality. Our platform powers hotels across 150 countries, processing billions in bookings annually.</description>
     </item>
     <item>
       <title>UX/UI Designer (m/w/d) – E-Commerce &amp; CRO — Sectionheroes (Berlin (Remote))</title>
@@ -338,6 +402,33 @@
       <description>La société Senoptic recrute un(e) Analyste Gouvernance de la Facturation IT (H/F) en Contrat à Durée Indéterminée ( CDI ) à Dakar.</description>
     </item>
     <item>
+      <title>Sr. Clinical Research Associate (Poland) — Alimentiv (Poland)</title>
+      <link>https://mouhac.github.io/door-waar/offres/sr-clinical-research-associate-poland-jobicy-170508/</link>
+      <guid isPermaLink="true">https://mouhac.github.io/door-waar/offres/sr-clinical-research-associate-poland-jobicy-170508/</guid>
+      <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
+      <category>Jobicy</category>
+      <category>services-polyvalent</category>
+      <description>Alimentiv is a global CRO with a singular focus: advancing therapies for patients with gastrointestinal diseases.</description>
+    </item>
+    <item>
+      <title>Project Coordinator — Alimentiv (Hungary, Poland, Romania)</title>
+      <link>https://mouhac.github.io/door-waar/offres/project-coordinator-jobicy-170502/</link>
+      <guid isPermaLink="true">https://mouhac.github.io/door-waar/offres/project-coordinator-jobicy-170502/</guid>
+      <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
+      <category>Jobicy</category>
+      <category>services-polyvalent</category>
+      <description>Alimentiv is a global CRO with a singular focus: advancing therapies for patients with gastrointestinal diseases.</description>
+    </item>
+    <item>
+      <title>Financial Services Specialist (m/w/d) — 1KOMMA5˚ (Berlin (Remote))</title>
+      <link>https://mouhac.github.io/door-waar/offres/financial-services-specialist-m-w-d-arbeitnow-financial-services-specialist/</link>
+      <guid isPermaLink="true">https://mouhac.github.io/door-waar/offres/financial-services-specialist-m-w-d-arbeitnow-financial-services-specialist/</guid>
+      <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
+      <category>Arbeitnow</category>
+      <category>services-polyvalent</category>
+      <description>1KOMMA5° Bei 1KOMMA5° verfolgen wir eine Vision: Living on wind and sunlight forever for free . Dafür bauen wir mit Heartbeat AI das Energiesystem der Zukunft.</description>
+    </item>
+    <item>
       <title>Partner Success Manager — Five9 (UK)</title>
       <link>https://mouhac.github.io/door-waar/offres/partner-success-manager-jobicy-170435/</link>
       <guid isPermaLink="true">https://mouhac.github.io/door-waar/offres/partner-success-manager-jobicy-170435/</guid>
@@ -373,97 +464,6 @@
       <category>CoinAfrique</category>
       <category>services-polyvalent</category>
       <description>Recherche d&apos;un agent de nettoyage pour une mission immédiate située à la liberté 1. le travail est prévu pour 6 jours par semaine à partir de 8h30. nous recherchons une personne sérieuse et dynamique dans le travail.</description>
-    </item>
-    <item>
-      <title>Offre d&apos;emploi - chauffeur voiture manuelle — Annonceur CoinAfrique (Almadies, Dakar, Sénégal)</title>
-      <link>https://mouhac.github.io/door-waar/offres/chauffeur-voiture-manuelle-coinafrique-live-6135690/</link>
-      <guid isPermaLink="true">https://mouhac.github.io/door-waar/offres/chauffeur-voiture-manuelle-coinafrique-live-6135690/</guid>
-      <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
-      <category>CoinAfrique</category>
-      <category>transport-logistique</category>
-      <description>Cherche chauffeur maitrisant les voitures manuelles avec expérience d&apos;au moins quatre ans. doit habiter sur dakar, ponctuel, travailleur, présentable.</description>
-    </item>
-    <item>
-      <title>Offre d&apos;emploi - Marketing — Annonceur CoinAfrique (Sicap Liberté, Dakar, Sénégal)</title>
-      <link>https://mouhac.github.io/door-waar/offres/marketing-coinafrique-live-6131076/</link>
-      <guid isPermaLink="true">https://mouhac.github.io/door-waar/offres/marketing-coinafrique-live-6131076/</guid>
-      <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
-      <category>CoinAfrique</category>
-      <category>marketing-media</category>
-      <description>Annonceur CoinAfrique recrute un(e) Offre d&apos;emploi - Marketing (basé à Sicap Liberté, Dakar, Sénégal, CDI / CDD). Compétences clés repérées : Marketing, Social &amp; Créa. Profil orienté compétences pratiques et expérience terrain bienvenu.</description>
-    </item>
-    <item>
-      <title>Gérante boutique (après-midi) — Annonceur CoinAfrique (Patte d&apos;oie, Dakar, Sénégal)</title>
-      <link>https://mouhac.github.io/door-waar/offres/gerante-boutique-apres-midi-coinafrique-live-6113896/</link>
-      <guid isPermaLink="true">https://mouhac.github.io/door-waar/offres/gerante-boutique-apres-midi-coinafrique-live-6113896/</guid>
-      <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
-      <category>CoinAfrique</category>
-      <category>commerce-vente</category>
-      <description>Bonjour à tous, je suis actuellement à la recherche d&apos;un emploi en tant que gérante dans une boutique de vêtements, chaussures ou accessoires pour le créneau de l&apos;après-midi sérieuse, souriante et passionnée par la mode</description>
-    </item>
-    <item>
-      <title>Recrutement de commerciaux pour télé travail — Annonceur CoinAfrique (Yoff, Dakar, Sénégal)</title>
-      <link>https://mouhac.github.io/door-waar/offres/de-commerciaux-pour-tele-travail-coinafrique-live-6102018/</link>
-      <guid isPermaLink="true">https://mouhac.github.io/door-waar/offres/de-commerciaux-pour-tele-travail-coinafrique-live-6102018/</guid>
-      <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
-      <category>CoinAfrique</category>
-      <category>marketing-media</category>
-      <description>Type d&apos;emploi contrat configuration du travail télécommande responsabilités votre mission _ exécution des commandes via la plate-forme ~rechercher de nouveaux partenaire. exigences et compétences maîtrise des réseau sociaux (whatsapp, facebook, tiktok...).</description>
-    </item>
-    <item>
-      <title>Chauffeur yango — Annonceur CoinAfrique (Medina, Dakar, Sénégal)</title>
-      <link>https://mouhac.github.io/door-waar/offres/chauffeur-yango-coinafrique-live-6095056/</link>
-      <guid isPermaLink="true">https://mouhac.github.io/door-waar/offres/chauffeur-yango-coinafrique-live-6095056/</guid>
-      <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
-      <category>CoinAfrique</category>
-      <category>transport-logistique</category>
-      <description>nous proposons un salaire mais il est possible d&apos;opter pour un versement par jour. vous pouvez m&apos;envoyer un sms au 839487</description>
-    </item>
-    <item>
-      <title>Offre d&apos;emploi - Technicien informatique (h/f), siège de dakar — Annonceur CoinAfrique (Almadies, Dakar, Sénégal)</title>
-      <link>https://mouhac.github.io/door-waar/offres/technicien-informatique-siege-de-dakar-coinafrique-live-6096607/</link>
-      <guid isPermaLink="true">https://mouhac.github.io/door-waar/offres/technicien-informatique-siege-de-dakar-coinafrique-live-6096607/</guid>
-      <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
-      <category>CoinAfrique</category>
-      <category>tech-dev-ia</category>
-      <description>Rattaché(e) au responsable it sites afrique, vous assurez le support informatique de proximité et le bon fonctionnement des équipements et services it du siège de dakar, en lien avec l’équipe groupe.</description>
-    </item>
-    <item>
-      <title>Offre d&apos;emploi - responsable marketing et communication — Annonceur CoinAfrique (Mermoz-Sacré Coeur, Dakar, Sénégal)</title>
-      <link>https://mouhac.github.io/door-waar/offres/responsable-marketing-et-communication-coinafrique-live-6080504/</link>
-      <guid isPermaLink="true">https://mouhac.github.io/door-waar/offres/responsable-marketing-et-communication-coinafrique-live-6080504/</guid>
-      <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
-      <category>CoinAfrique</category>
-      <category>marketing-media</category>
-      <description>Piloter les actions marketing et communication afin de renforcer la visibilité, l’acquisition, la pédagogie client et la cohérence de marque. le poste soutient la croissance en produisant des messages clairs, des supports commerciaux efficaces et des campagnes mesurables.</description>
-    </item>
-    <item>
-      <title>Recrute femme enseignante qui maîtrise l&apos;anglais — Annonceur CoinAfrique (Ouest Foire, Dakar, Sénégal)</title>
-      <link>https://mouhac.github.io/door-waar/offres/recrute-femme-enseignante-qui-maitrise-l-coinafrique-live-6079939/</link>
-      <guid isPermaLink="true">https://mouhac.github.io/door-waar/offres/recrute-femme-enseignante-qui-maitrise-l-coinafrique-live-6079939/</guid>
-      <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
-      <category>CoinAfrique</category>
-      <category>education-formation</category>
-      <description>**amnacours recrute** nous recherchons une ** femme enseignante maîtrisant parfaitement l’anglais** pour dispenser des cours à domicile à un élève du primaire, dans le secteur **ouest-foire**. **profil recherché :** * être une enseignante * maîtriser parfaitement l’anglais.</description>
-    </item>
-    <item>
-      <title>Offre d&apos;emploi- Téléopérateur / téléopératrice b2b expérimenté(e) – marché suisse — Annonceur CoinAfrique (Ngor, Dakar, Sénégal)</title>
-      <link>https://mouhac.github.io/door-waar/offres/teleoperateur-teleoperatrice-b2b-coinafrique-live-6066958/</link>
-      <guid isPermaLink="true">https://mouhac.github.io/door-waar/offres/teleoperateur-teleoperatrice-b2b-coinafrique-live-6066958/</guid>
-      <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
-      <category>CoinAfrique</category>
-      <category>commerce-vente</category>
-      <description>Vous avez le sens du contact, une excellente aisance à l’oral et une véritable expérience commerciale en b2b ? rejoignez-nous et donnez un nouvel élan à votre carrière !</description>
-    </item>
-    <item>
-      <title>Offre d&apos;emploi - Commerciale — Annonceur CoinAfrique (Medina, Dakar, Sénégal)</title>
-      <link>https://mouhac.github.io/door-waar/offres/commerciale-coinafrique-live-6050979/</link>
-      <guid isPermaLink="true">https://mouhac.github.io/door-waar/offres/commerciale-coinafrique-live-6050979/</guid>
-      <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
-      <category>CoinAfrique</category>
-      <category>commerce-vente</category>
-      <category>marketing-media</category>
-      <description>Nous recherchons une personne dynamique, créative et motivée pour rejoindre notre équipe.</description>
     </item>
   </channel>
 </rss>
