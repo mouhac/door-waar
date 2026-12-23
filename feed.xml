@@ -6,7 +6,7 @@
     <atom:link href="https://mouhac.github.io/door-waar/feed.xml" rel="self" type="application/rss+xml" />
     <description>Flux RSS gratuit des dernières offres vérifiées au Sénégal (Dakar) et en télétravail international, agrégées par Door Waar.</description>
     <language>fr-sn</language>
-    <lastBuildDate>Wed, 23 Dec 2026 03:58:30 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 12:52:23 GMT</lastBuildDate>
     <item>
       <title>Coursiers livreurs- Dakar - moto fourni — Entreprise De Livraison (Medina, Dakar, Sénégal)</title>
       <link>https://mouhac.github.io/door-waar/offres/coursiers-livreurs-dakar-moto-fourni-coinafrique-live-6071710/</link>
@@ -35,13 +35,49 @@
       <description>Nous recrutons un(e) stagiaire wordpress (stage rémunéré) vous êtes passionné(e) par le web et souhaitez développer vos compétences sur des projets concrets ? dans le cadre du développement de notre activité de création de sites web, netlys pro recrute un(e) stagiaire wordpress motivé(e) pour rejoindre son équipe.</description>
     </item>
     <item>
-      <title>Offre d&apos;emploi - Support commercial — Annonceur CoinAfrique (Point E, Dakar, Sénégal)</title>
-      <link>https://mouhac.github.io/door-waar/offres/support-commercial-coinafrique-live-6117943/</link>
-      <guid isPermaLink="true">https://mouhac.github.io/door-waar/offres/support-commercial-coinafrique-live-6117943/</guid>
+      <title>Principal Product Marketing Manager — StackAdapt (Canada, USA)</title>
+      <link>https://mouhac.github.io/door-waar/offres/principal-product-marketing-manager-jobicy-170814/</link>
+      <guid isPermaLink="true">https://mouhac.github.io/door-waar/offres/principal-product-marketing-manager-jobicy-170814/</guid>
       <pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate>
-      <category>CoinAfrique</category>
-      <category>commerce-vente</category>
-      <description>Nous recherchons un profil expérimenté, organisé, polyvalent et orienté résultats pour renforcer notre équipe commerciale. profil recherché : ✅ minimum 2 ans d’expérience obligatoire dans un poste similaire, justifiés par des attestations de travail et des références vérifiables.</description>
+      <category>Jobicy</category>
+      <category>marketing-media</category>
+      <description>StackAdapt is the leading technology company that empowers marketers to reach, engage, and convert audiences with precision.</description>
+    </item>
+    <item>
+      <title>Senior Software Engineer, Developer Platform — Chainguard (Canada, USA)</title>
+      <link>https://mouhac.github.io/door-waar/offres/senior-software-engineer-developer-platform-jobicy-170813/</link>
+      <guid isPermaLink="true">https://mouhac.github.io/door-waar/offres/senior-software-engineer-developer-platform-jobicy-170813/</guid>
+      <pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate>
+      <category>Jobicy</category>
+      <category>tech-dev-ia</category>
+      <description>Chainguard is the trusted source for open source. By delivering hardened, secure, and production-ready builds of all the open source software engineers and AI agents rely on, Chainguard helps organizations build faster, stay compliant, and eliminate risk.</description>
+    </item>
+    <item>
+      <title>Associate Counsel — Fieldguide (Remote (Remote))</title>
+      <link>https://mouhac.github.io/door-waar/offres/associate-counsel-arbeitnow-remote-associate-counsel/</link>
+      <guid isPermaLink="true">https://mouhac.github.io/door-waar/offres/associate-counsel-arbeitnow-remote-associate-counsel/</guid>
+      <pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate>
+      <category>Arbeitnow</category>
+      <category>data-finance</category>
+      <description>About Us Fieldguide is establishing a new state of trust for global commerce and capital markets through automating and streamlining the work of assurance and audit practitioners specifically within cybersecurity, privacy, and financial audit.</description>
+    </item>
+    <item>
+      <title>Vaste Campagne de Recrutement Dakar Dem Dikk : Plus de 635 Postes à Pourvoir (Dakar – Session Décembre 2026) — Dakar Dem Dikk (Dakar, Sénégal)</title>
+      <link>https://mouhac.github.io/door-waar/offres/vaste-campagne-de-recrutement-dakar-dem-wp-concoursn-468075/</link>
+      <guid isPermaLink="true">https://mouhac.github.io/door-waar/offres/vaste-campagne-de-recrutement-dakar-dem-wp-concoursn-468075/</guid>
+      <pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate>
+      <category>Concoursn</category>
+      <category>data-finance</category>
+      <description>La société nationale de transport public Dakar Dem Dikk lance une campagne de recrutement massive et sans précédent pour pourvoir plus de 635 postes au sein de ses différents départements opérationnels, techniques, médicaux et administratifs à Dakar.</description>
+    </item>
+    <item>
+      <title>Recrutement Dakar Dem Dikk : 02 Infirmiers d’État (Dakar – Session 2026/2027) — Dakar Dem Dikk (Dakar, Sénégal)</title>
+      <link>https://mouhac.github.io/door-waar/offres/dakar-dem-dikk-02-infirmiers-d-etat-wp-concoursn-468063/</link>
+      <guid isPermaLink="true">https://mouhac.github.io/door-waar/offres/dakar-dem-dikk-02-infirmiers-d-etat-wp-concoursn-468063/</guid>
+      <pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate>
+      <category>Concoursn</category>
+      <category>sante-social</category>
+      <description>Dans le cadre du renforcement de son service médical interne et de la prise en charge de la santé au travail de ses collaborateurs, la société nationale Dakar Dem Dikk lance un appel à candidatures pour le recrutement de 02 Infirmiers d’État (H/F) .</description>
     </item>
     <item>
       <title>Offre d&apos;emploi - réceptionniste d&apos;entreprise — Annonceur CoinAfrique (Point E, Dakar, Sénégal)</title>
@@ -50,6 +86,15 @@
       <pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate>
       <category>CoinAfrique</category>
       <category>admin-rh-juridique</category>
+      <description>Nous recherchons un profil expérimenté, organisé, polyvalent et orienté résultats pour renforcer notre équipe commerciale. profil recherché : ✅ minimum 2 ans d’expérience obligatoire dans un poste similaire, justifiés par des attestations de travail et des références vérifiables.</description>
+    </item>
+    <item>
+      <title>Offre d&apos;emploi - Support commercial — Annonceur CoinAfrique (Point E, Dakar, Sénégal)</title>
+      <link>https://mouhac.github.io/door-waar/offres/support-commercial-coinafrique-live-6117943/</link>
+      <guid isPermaLink="true">https://mouhac.github.io/door-waar/offres/support-commercial-coinafrique-live-6117943/</guid>
+      <pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate>
+      <category>CoinAfrique</category>
+      <category>commerce-vente</category>
       <description>Nous recherchons un profil expérimenté, organisé, polyvalent et orienté résultats pour renforcer notre équipe commerciale. profil recherché : ✅ minimum 2 ans d’expérience obligatoire dans un poste similaire, justifiés par des attestations de travail et des références vérifiables.</description>
     </item>
     <item>
@@ -71,6 +116,51 @@
       <description>Cherche une personne passionnée par la couture. stage de 3 mois et plus si confirmee. habitant les alentours de yoof .</description>
     </item>
     <item>
+      <title>Recrutement Dakar Dem Dikk : Cadre Supérieur en Comptabilité Analytique (Dakar – Session 2026/2027) — Dakar Dem Dikk (Dakar, Sénégal)</title>
+      <link>https://mouhac.github.io/door-waar/offres/dakar-dem-dikk-cadre-superieur-en-wp-concoursn-468071/</link>
+      <guid isPermaLink="true">https://mouhac.github.io/door-waar/offres/dakar-dem-dikk-cadre-superieur-en-wp-concoursn-468071/</guid>
+      <pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate>
+      <category>Concoursn</category>
+      <category>data-finance</category>
+      <description>Dans le cadre du renforcement de son pôle financier et du contrôle de gestion, la société nationale de transport public Dakar Dem Dikk lance un appel à candidatures pour le recrutement de Cadres Supérieurs en Comptabilité Analytique (H/F) .</description>
+    </item>
+    <item>
+      <title>Recrutement Dakar Dem Dikk : Cadre Supérieur en Comptabilité Générale (Dakar – Session 2026/2027) — Dakar Dem Dikk (Dakar, Sénégal)</title>
+      <link>https://mouhac.github.io/door-waar/offres/dakar-dem-dikk-cadre-superieur-en-wp-concoursn-468069/</link>
+      <guid isPermaLink="true">https://mouhac.github.io/door-waar/offres/dakar-dem-dikk-cadre-superieur-en-wp-concoursn-468069/</guid>
+      <pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate>
+      <category>Concoursn</category>
+      <category>data-finance</category>
+      <description>Dakar Dem Dikk recrute un(e) Recrutement Dakar Dem Dikk : Cadre Supérieur en Comptabilité Générale (Dakar – Session 2026/2027) (basé à Dakar, Sénégal, CDI / CDD). Compétences clés repérées : Comptabilité SYSCOHADA, Audit &amp; Contrôle, Développement Web. Profil orienté compétences pratiques et expérience terrain bienvenu.</description>
+    </item>
+    <item>
+      <title>Recrutement Dakar Dem Dikk : 62 Techniciens en Mécanique Automobile (Dakar – Session 2026/2027) — Dakar Dem Dikk (Dakar, Sénégal)</title>
+      <link>https://mouhac.github.io/door-waar/offres/dakar-dem-dikk-62-techniciens-en-mecanique-wp-concoursn-468065/</link>
+      <guid isPermaLink="true">https://mouhac.github.io/door-waar/offres/dakar-dem-dikk-62-techniciens-en-mecanique-wp-concoursn-468065/</guid>
+      <pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate>
+      <category>Concoursn</category>
+      <category>btp-artisanat</category>
+      <description>Dans le cadre du renforcement de ses capacités de maintenance industrielle et du suivi technique de sa flotte de bus, la société nationale Dakar Dem Dikk lance un appel à candidatures pour le recrutement massif de 62 Techniciens en Mécanique Automobile (H/F) .</description>
+    </item>
+    <item>
+      <title>Lead Software Engineer (YDB Team) — Nebius (Europe)</title>
+      <link>https://mouhac.github.io/door-waar/offres/lead-software-engineer-ydb-team-jobicy-170804/</link>
+      <guid isPermaLink="true">https://mouhac.github.io/door-waar/offres/lead-software-engineer-ydb-team-jobicy-170804/</guid>
+      <pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate>
+      <category>Jobicy</category>
+      <category>tech-dev-ia</category>
+      <description>About Nebius : Nebius is leading a new era in cloud infrastructure for the global AI economy.</description>
+    </item>
+    <item>
+      <title>Lead, Technical Program Manager — StackAdapt (Canada)</title>
+      <link>https://mouhac.github.io/door-waar/offres/lead-technical-program-manager-jobicy-170802/</link>
+      <guid isPermaLink="true">https://mouhac.github.io/door-waar/offres/lead-technical-program-manager-jobicy-170802/</guid>
+      <pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate>
+      <category>Jobicy</category>
+      <category>services-polyvalent</category>
+      <description>StackAdapt is the leading technology company that empowers marketers to reach, engage, and convert audiences with precision.</description>
+    </item>
+    <item>
       <title>Associate Director, Customer Success — Spring Health (Remote (Remote))</title>
       <link>https://mouhac.github.io/door-waar/offres/associate-director-customer-success-arbeitnow-remote-associate-director/</link>
       <guid isPermaLink="true">https://mouhac.github.io/door-waar/offres/associate-director-customer-success-arbeitnow-remote-associate-director/</guid>
@@ -89,15 +179,6 @@
       <description>Bonjour, Nous recherchons une nounou sérieuse et de confiance pour s’occuper principalement de notre bébé, ainsi que de notre fille de 7 ans qui va déjà à l’école. Nous recherchons une personne ayant de l’expérience avec les bébés et dans le métier de nounou, sérieuse, propre, attentionnée et de confiance.</description>
     </item>
     <item>
-      <title>recherche femme de menage - sacre coeur 2 — Annonceur CoinAfrique (Sacré-Coeur, Dakar, Sénégal)</title>
-      <link>https://mouhac.github.io/door-waar/offres/recherche-femme-de-menage-sacre-coeur-2-coinafrique-live-6078564/</link>
-      <guid isPermaLink="true">https://mouhac.github.io/door-waar/offres/recherche-femme-de-menage-sacre-coeur-2-coinafrique-live-6078564/</guid>
-      <pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate>
-      <category>CoinAfrique</category>
-      <category>services-polyvalent</category>
-      <description>je recherche une femme de ménage sérieuse pour l&apos;entretien régulier d&apos;une résidence située à sacré-cœur 2 gestion de l&apos;entretien de la maison et de cuisine en cas de besoin.</description>
-    </item>
-    <item>
       <title>Aide restaurant — Annonceur CoinAfrique (Dakar Plateau, Dakar, Sénégal)</title>
       <link>https://mouhac.github.io/door-waar/offres/aide-restaurant-coinafrique-live-6103199/</link>
       <guid isPermaLink="true">https://mouhac.github.io/door-waar/offres/aide-restaurant-coinafrique-live-6103199/</guid>
@@ -106,6 +187,15 @@
       <category>restauration-alimentation</category>
       <category>services-polyvalent</category>
       <description>Recrutement d&apos;une aide polyvalente pour une gargote à fann, dakar. missions : aide à la cuisine. profil : sérieuse, propre et accueillante.</description>
+    </item>
+    <item>
+      <title>recherche femme de menage - sacre coeur 2 — Annonceur CoinAfrique (Sacré-Coeur, Dakar, Sénégal)</title>
+      <link>https://mouhac.github.io/door-waar/offres/recherche-femme-de-menage-sacre-coeur-2-coinafrique-live-6078564/</link>
+      <guid isPermaLink="true">https://mouhac.github.io/door-waar/offres/recherche-femme-de-menage-sacre-coeur-2-coinafrique-live-6078564/</guid>
+      <pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate>
+      <category>CoinAfrique</category>
+      <category>services-polyvalent</category>
+      <description>je recherche une femme de ménage sérieuse pour l&apos;entretien régulier d&apos;une résidence située à sacré-cœur 2 gestion de l&apos;entretien de la maison et de cuisine en cas de besoin.</description>
     </item>
     <item>
       <title>Offre d&apos;emploi - Agent commercial indépendant — Annonceur CoinAfrique (Dakar, Sénégal)</title>
@@ -135,6 +225,43 @@
       <description>Offre d’emploi internationale — russie triavenor group recrute des chauffeurs poids lourds et agents logistiques de chantier pour des projets en russie. candidatures ouvertes aux résidents du sénégal. chauffeurs : permis poids lourd valide + 1 an d’expérience minimum.</description>
     </item>
     <item>
+      <title>Principal Product Designer (AI Experience) — StackAdapt (Canada, USA)</title>
+      <link>https://mouhac.github.io/door-waar/offres/principal-product-designer-ai-experience-jobicy-170810/</link>
+      <guid isPermaLink="true">https://mouhac.github.io/door-waar/offres/principal-product-designer-ai-experience-jobicy-170810/</guid>
+      <pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate>
+      <category>Jobicy</category>
+      <category>marketing-media</category>
+      <category>tech-dev-ia</category>
+      <description>StackAdapt is the leading technology company that empowers marketers to reach, engage, and convert audiences with precision.</description>
+    </item>
+    <item>
+      <title>Principal Product Designer — StackAdapt (Canada, USA)</title>
+      <link>https://mouhac.github.io/door-waar/offres/principal-product-designer-jobicy-170806/</link>
+      <guid isPermaLink="true">https://mouhac.github.io/door-waar/offres/principal-product-designer-jobicy-170806/</guid>
+      <pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate>
+      <category>Jobicy</category>
+      <category>marketing-media</category>
+      <description>StackAdapt is the leading technology company that empowers marketers to reach, engage, and convert audiences with precision.</description>
+    </item>
+    <item>
+      <title>Freelance content creator — Entreprise via Senjob (Dakar, Sénégal)</title>
+      <link>https://mouhac.github.io/door-waar/offres/freelance-content-creator-senjob-live-165385/</link>
+      <guid isPermaLink="true">https://mouhac.github.io/door-waar/offres/freelance-content-creator-senjob-live-165385/</guid>
+      <pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate>
+      <category>Senjob</category>
+      <category>marketing-media</category>
+      <description>Entreprise via Senjob recrute un(e) Freelance content creator (basé à Dakar, Sénégal, Freelance / Prestation). Compétences clés repérées : Marketing, Social &amp; Créa. Profil orienté compétences pratiques et expérience terrain bienvenu.</description>
+    </item>
+    <item>
+      <title>Stagiaire en gestion immobilière (Real Estate Intern) — Entreprise via Senjob (Dakar, Sénégal)</title>
+      <link>https://mouhac.github.io/door-waar/offres/stagiaire-en-gestion-immobiliere-real-senjob-live-165434/</link>
+      <guid isPermaLink="true">https://mouhac.github.io/door-waar/offres/stagiaire-en-gestion-immobiliere-real-senjob-live-165434/</guid>
+      <pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate>
+      <category>Senjob</category>
+      <category>services-polyvalent</category>
+      <description>Présentation Nous sommes une entreprise indépendante de premier plan spécialisée dans les infrastructures de télécommunications, disposant de l’un des portefeuilles de tours de télécommunications les plus étendus en Afrique et au Moyen-Orient.</description>
+    </item>
+    <item>
       <title>Assistant (e) commercial — Annonceur CoinAfrique (Mermoz-Sacré Coeur, Dakar, Sénégal)</title>
       <link>https://mouhac.github.io/door-waar/offres/assistant-e-commercial-coinafrique-live-6126263/</link>
       <guid isPermaLink="true">https://mouhac.github.io/door-waar/offres/assistant-e-commercial-coinafrique-live-6126263/</guid>
@@ -153,6 +280,33 @@
       <description>Sk alu sarl est une entreprise spécialisée dans la menuiserie aluminium, pour renforcer notre équipe et soutenir notre croissance, nous recrutons un chargé d&apos;affaires menuiserie h/f.1. développement commercial gérer et développer un portefeuille clients (particuliers, promoteurs, entreprises, architectes).</description>
     </item>
     <item>
+      <title>Recrutement Dakar Dem Dikk : 269 Conducteurs (Dakar – Session 2026/2027) — Dakar Dem Dikk (Dakar, Sénégal)</title>
+      <link>https://mouhac.github.io/door-waar/offres/dakar-dem-dikk-269-conducteurs-wp-concoursn-468059/</link>
+      <guid isPermaLink="true">https://mouhac.github.io/door-waar/offres/dakar-dem-dikk-269-conducteurs-wp-concoursn-468059/</guid>
+      <pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate>
+      <category>Concoursn</category>
+      <category>transport-logistique</category>
+      <description>Dans le cadre du renforcement et de la modernisation de son réseau de transport urbain et interurbain, la société nationale Dakar Dem Dikk lance un appel à candidatures pour le recrutement massif de 269 Conducteurs de Bus (H/F) .</description>
+    </item>
+    <item>
+      <title>Senior Manager, Professional Services - EMEA — Chainguard (UK)</title>
+      <link>https://mouhac.github.io/door-waar/offres/senior-manager-professional-services-emea-jobicy-170809/</link>
+      <guid isPermaLink="true">https://mouhac.github.io/door-waar/offres/senior-manager-professional-services-emea-jobicy-170809/</guid>
+      <pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate>
+      <category>Jobicy</category>
+      <category>services-polyvalent</category>
+      <description>Chainguard is the trusted source for open source. By delivering hardened, secure, and production-ready builds of all the open source software engineers and AI agents rely on, Chainguard helps organizations build faster, stay compliant, and eliminate risk.</description>
+    </item>
+    <item>
+      <title>Senior Manager, Customer Success Management - EMEA/APJ — Chainguard (UK)</title>
+      <link>https://mouhac.github.io/door-waar/offres/senior-manager-customer-success-management-jobicy-170805/</link>
+      <guid isPermaLink="true">https://mouhac.github.io/door-waar/offres/senior-manager-customer-success-management-jobicy-170805/</guid>
+      <pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate>
+      <category>Jobicy</category>
+      <category>services-polyvalent</category>
+      <description>Chainguard is the trusted source for open source. By delivering hardened, secure, and production-ready builds of all the open source software engineers and AI agents rely on, Chainguard helps organizations build faster, stay compliant, and eliminate risk.</description>
+    </item>
+    <item>
       <title>Technical Support Engineer (APAC) — Lovable (Remote (Remote))</title>
       <link>https://mouhac.github.io/door-waar/offres/technical-support-engineer-apac-arbeitnow-remote-technical-support/</link>
       <guid isPermaLink="true">https://mouhac.github.io/door-waar/offres/technical-support-engineer-apac-arbeitnow-remote-technical-support/</guid>
@@ -160,6 +314,25 @@
       <category>Arbeitnow</category>
       <category>services-polyvalent</category>
       <description>TL;DR This role is for an experienced support professional who wants to work closer to product, customers and AI. Our AI agent already handles the first line. Your job is to make known issues smaller, ideally until they disappear, through better documentation, smarter workflows, product fixes and training our AI.</description>
+    </item>
+    <item>
+      <title>Cuisinier(e) – Animation d’ateliers de cuisine sénégalaise pour voyageurs (H/F) — Entreprise via Senjob (Dakar, Sénégal)</title>
+      <link>https://mouhac.github.io/door-waar/offres/cuisinier-e-animation-d-ateliers-de-cuisine-senjob-live-165498/</link>
+      <guid isPermaLink="true">https://mouhac.github.io/door-waar/offres/cuisinier-e-animation-d-ateliers-de-cuisine-senjob-live-165498/</guid>
+      <pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate>
+      <category>Senjob</category>
+      <category>restauration-alimentation</category>
+      <category>hotellerie-tourisme</category>
+      <description>Cuisinier(e) – Animation d’ateliers de cuisine sénégalaise pour voyageurs (H/F) — Offre publiée sur Senjob (Dakar, Sénégal).</description>
+    </item>
+    <item>
+      <title>Recrutement agent de nettoyage — Annonceur CoinAfrique (Mermoz-Sacré Coeur, Dakar, Sénégal)</title>
+      <link>https://mouhac.github.io/door-waar/offres/agent-de-nettoyage-coinafrique-live-6074713/</link>
+      <guid isPermaLink="true">https://mouhac.github.io/door-waar/offres/agent-de-nettoyage-coinafrique-live-6074713/</guid>
+      <pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate>
+      <category>CoinAfrique</category>
+      <category>services-polyvalent</category>
+      <description>Recherche d&apos;un agent de nettoyage pour une mission immédiate située à la liberté 1. le travail est prévu pour 6 jours par semaine à partir de 8h30. nous recherchons une personne sérieuse et dynamique dans le travail.</description>
     </item>
     <item>
       <title>Offre d&apos;emploi - chauffeur voiture manuelle — Annonceur CoinAfrique (Almadies, Dakar, Sénégal)</title>
@@ -198,15 +371,6 @@
       <description>Type d&apos;emploi contrat configuration du travail télécommande responsabilités votre mission _ exécution des commandes via la plate-forme ~rechercher de nouveaux partenaire. exigences et compétences maîtrise des réseau sociaux (whatsapp, facebook, tiktok...).</description>
     </item>
     <item>
-      <title>Offre d&apos;emploi - Technicien informatique (h/f), siège de dakar — Annonceur CoinAfrique (Almadies, Dakar, Sénégal)</title>
-      <link>https://mouhac.github.io/door-waar/offres/technicien-informatique-siege-de-dakar-coinafrique-live-6096607/</link>
-      <guid isPermaLink="true">https://mouhac.github.io/door-waar/offres/technicien-informatique-siege-de-dakar-coinafrique-live-6096607/</guid>
-      <pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate>
-      <category>CoinAfrique</category>
-      <category>tech-dev-ia</category>
-      <description>Rattaché(e) au responsable it sites afrique, vous assurez le support informatique de proximité et le bon fonctionnement des équipements et services it du siège de dakar, en lien avec l’équipe groupe.</description>
-    </item>
-    <item>
       <title>Chauffeur yango — Annonceur CoinAfrique (Medina, Dakar, Sénégal)</title>
       <link>https://mouhac.github.io/door-waar/offres/chauffeur-yango-coinafrique-live-6095056/</link>
       <guid isPermaLink="true">https://mouhac.github.io/door-waar/offres/chauffeur-yango-coinafrique-live-6095056/</guid>
@@ -216,13 +380,13 @@
       <description>nous proposons un salaire mais il est possible d&apos;opter pour un versement par jour. vous pouvez m&apos;envoyer un sms au 839487</description>
     </item>
     <item>
-      <title>Recrute femme enseignante qui maîtrise l&apos;anglais — Annonceur CoinAfrique (Ouest Foire, Dakar, Sénégal)</title>
-      <link>https://mouhac.github.io/door-waar/offres/recrute-femme-enseignante-qui-maitrise-l-coinafrique-live-6079939/</link>
-      <guid isPermaLink="true">https://mouhac.github.io/door-waar/offres/recrute-femme-enseignante-qui-maitrise-l-coinafrique-live-6079939/</guid>
+      <title>Offre d&apos;emploi - Technicien informatique (h/f), siège de dakar — Annonceur CoinAfrique (Almadies, Dakar, Sénégal)</title>
+      <link>https://mouhac.github.io/door-waar/offres/technicien-informatique-siege-de-dakar-coinafrique-live-6096607/</link>
+      <guid isPermaLink="true">https://mouhac.github.io/door-waar/offres/technicien-informatique-siege-de-dakar-coinafrique-live-6096607/</guid>
       <pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate>
       <category>CoinAfrique</category>
-      <category>education-formation</category>
-      <description>**amnacours recrute** nous recherchons une ** femme enseignante maîtrisant parfaitement l’anglais** pour dispenser des cours à domicile à un élève du primaire, dans le secteur **ouest-foire**. **profil recherché :** * être une enseignante * maîtriser parfaitement l’anglais.</description>
+      <category>tech-dev-ia</category>
+      <description>Rattaché(e) au responsable it sites afrique, vous assurez le support informatique de proximité et le bon fonctionnement des équipements et services it du siège de dakar, en lien avec l’équipe groupe.</description>
     </item>
     <item>
       <title>Offre d&apos;emploi - responsable marketing et communication — Annonceur CoinAfrique (Mermoz-Sacré Coeur, Dakar, Sénégal)</title>
@@ -234,13 +398,13 @@
       <description>Piloter les actions marketing et communication afin de renforcer la visibilité, l’acquisition, la pédagogie client et la cohérence de marque. le poste soutient la croissance en produisant des messages clairs, des supports commerciaux efficaces et des campagnes mesurables.</description>
     </item>
     <item>
-      <title>Recrutement agent de nettoyage — Annonceur CoinAfrique (Mermoz-Sacré Coeur, Dakar, Sénégal)</title>
-      <link>https://mouhac.github.io/door-waar/offres/agent-de-nettoyage-coinafrique-live-6074713/</link>
-      <guid isPermaLink="true">https://mouhac.github.io/door-waar/offres/agent-de-nettoyage-coinafrique-live-6074713/</guid>
+      <title>Recrute femme enseignante qui maîtrise l&apos;anglais — Annonceur CoinAfrique (Ouest Foire, Dakar, Sénégal)</title>
+      <link>https://mouhac.github.io/door-waar/offres/recrute-femme-enseignante-qui-maitrise-l-coinafrique-live-6079939/</link>
+      <guid isPermaLink="true">https://mouhac.github.io/door-waar/offres/recrute-femme-enseignante-qui-maitrise-l-coinafrique-live-6079939/</guid>
       <pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate>
       <category>CoinAfrique</category>
-      <category>services-polyvalent</category>
-      <description>Recherche d&apos;un agent de nettoyage pour une mission immédiate située à la liberté 1. le travail est prévu pour 6 jours par semaine à partir de 8h30. nous recherchons une personne sérieuse et dynamique dans le travail.</description>
+      <category>education-formation</category>
+      <description>**amnacours recrute** nous recherchons une ** femme enseignante maîtrisant parfaitement l’anglais** pour dispenser des cours à domicile à un élève du primaire, dans le secteur **ouest-foire**. **profil recherché :** * être une enseignante * maîtriser parfaitement l’anglais.</description>
     </item>
     <item>
       <title>Offre d&apos;emploi- Téléopérateur / téléopératrice b2b expérimenté(e) – marché suisse — Annonceur CoinAfrique (Ngor, Dakar, Sénégal)</title>
@@ -250,6 +414,15 @@
       <category>CoinAfrique</category>
       <category>commerce-vente</category>
       <description>Vous avez le sens du contact, une excellente aisance à l’oral et une véritable expérience commerciale en b2b ? rejoignez-nous et donnez un nouvel élan à votre carrière !</description>
+    </item>
+    <item>
+      <title>Emploi dame de ménage — Annonceur CoinAfrique (Fass, Dakar, Sénégal)</title>
+      <link>https://mouhac.github.io/door-waar/offres/emploi-dame-de-menage-coinafrique-live-6041406/</link>
+      <guid isPermaLink="true">https://mouhac.github.io/door-waar/offres/emploi-dame-de-menage-coinafrique-live-6041406/</guid>
+      <pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate>
+      <category>CoinAfrique</category>
+      <category>services-polyvalent</category>
+      <description>Besoin d’une femme de ménage pour nettoyage dans un appartement 1 fois / semaine fass canal 4 si intéressée, envoyez nom prénom et adresse par sms ou whatsapp</description>
     </item>
     <item>
       <title>Offre d&apos;emploi - Commerciale — Annonceur CoinAfrique (Medina, Dakar, Sénégal)</title>
@@ -262,13 +435,13 @@
       <description>Nous recherchons une personne dynamique, créative et motivée pour rejoindre notre équipe.</description>
     </item>
     <item>
-      <title>Emploi dame de ménage — Annonceur CoinAfrique (Fass, Dakar, Sénégal)</title>
-      <link>https://mouhac.github.io/door-waar/offres/emploi-dame-de-menage-coinafrique-live-6041406/</link>
-      <guid isPermaLink="true">https://mouhac.github.io/door-waar/offres/emploi-dame-de-menage-coinafrique-live-6041406/</guid>
+      <title>Offre d&apos;emploi- Agence de nettoyage recrute — Agence de nettoyage (Dakar, Sénégal)</title>
+      <link>https://mouhac.github.io/door-waar/offres/agence-de-nettoyage-recrute-coinafrique-live-5989216/</link>
+      <guid isPermaLink="true">https://mouhac.github.io/door-waar/offres/agence-de-nettoyage-recrute-coinafrique-live-5989216/</guid>
       <pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate>
       <category>CoinAfrique</category>
       <category>services-polyvalent</category>
-      <description>Besoin d’une femme de ménage pour nettoyage dans un appartement 1 fois / semaine fass canal 4 si intéressée, envoyez nom prénom et adresse par sms ou whatsapp</description>
+      <description>Agence de nettoyage recrute !!! nous recherchons des agents de nettoyage hommes et femmes très expérimentés, disponibles entièrement et immédiatement. salaire entre 80.000f et 90.000f.</description>
     </item>
     <item>
       <title>Offfre d&apos;emlplo - chauffeur vtc — Annonceur CoinAfrique (Almadies, Dakar, Sénégal)</title>
@@ -280,15 +453,6 @@
       <description>Nous sommes à la recherche de chauffeurs professionnels vtc travailleurs expérimentés dans le domaine et qui ont le sens de l’organisation</description>
     </item>
     <item>
-      <title>Offre d&apos;emploi- Agence de nettoyage recrute — Agence de nettoyage (Dakar, Sénégal)</title>
-      <link>https://mouhac.github.io/door-waar/offres/agence-de-nettoyage-recrute-coinafrique-live-5989216/</link>
-      <guid isPermaLink="true">https://mouhac.github.io/door-waar/offres/agence-de-nettoyage-recrute-coinafrique-live-5989216/</guid>
-      <pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate>
-      <category>CoinAfrique</category>
-      <category>services-polyvalent</category>
-      <description>Agence de nettoyage recrute !!! nous recherchons des agents de nettoyage hommes et femmes très expérimentés, disponibles entièrement et immédiatement. salaire entre 80.000f et 90.000f.</description>
-    </item>
-    <item>
       <title>Offre d&apos;emploi - Nettoyage rapide — Nettoyage rapide (Ouakam, Dakar, Sénégal)</title>
       <link>https://mouhac.github.io/door-waar/offres/nettoyage-rapide-coinafrique-live-5977274/</link>
       <guid isPermaLink="true">https://mouhac.github.io/door-waar/offres/nettoyage-rapide-coinafrique-live-5977274/</guid>
@@ -296,170 +460,6 @@
       <category>CoinAfrique</category>
       <category>services-polyvalent</category>
       <description>Nettoyage rapide recrute un(e) Offre d&apos;emploi - Nettoyage rapide (basé à Ouakam, Dakar, Sénégal, CDI / CDD). Compétences clés repérées : Maçonnerie / BTP. Profil orienté compétences pratiques et expérience terrain bienvenu.</description>
-    </item>
-    <item>
-      <title>Offre d’emploi - Femme de ménage — Femme de ménage (Point E, Dakar, Sénégal)</title>
-      <link>https://mouhac.github.io/door-waar/offres/femme-de-menage-coinafrique-live-5962505/</link>
-      <guid isPermaLink="true">https://mouhac.github.io/door-waar/offres/femme-de-menage-coinafrique-live-5962505/</guid>
-      <pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate>
-      <category>CoinAfrique</category>
-      <category>services-polyvalent</category>
-      <description>Je recherche une femme de ménage en toute urgence pour un supermarché de préférence chrétienne merci de me contacter</description>
-    </item>
-    <item>
-      <title>community manager — Annonceur CoinAfrique (Medina, Dakar, Sénégal)</title>
-      <link>https://mouhac.github.io/door-waar/offres/community-manager-coinafrique-live-5947984/</link>
-      <guid isPermaLink="true">https://mouhac.github.io/door-waar/offres/community-manager-coinafrique-live-5947984/</guid>
-      <pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate>
-      <category>CoinAfrique</category>
-      <category>marketing-media</category>
-      <category>commerce-vente</category>
-      <description>Nous recherchons une personne dynamique, créative et motivée pour rejoindre notre équipe.</description>
-    </item>
-    <item>
-      <title>Offre d&apos;emploi et de partenariat — Annonceur CoinAfrique (Dakar, Sénégal)</title>
-      <link>https://mouhac.github.io/door-waar/offres/et-de-partenariat-coinafrique-live-6125338/</link>
-      <guid isPermaLink="true">https://mouhac.github.io/door-waar/offres/et-de-partenariat-coinafrique-live-6125338/</guid>
-      <pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate>
-      <category>CoinAfrique</category>
-      <category>services-polyvalent</category>
-      <description>un groupe belge, recherche un partenaire sérieux, crédible avec qui nouer un partenariat d’affaires fructueux et durable. l’objectif de cette collaboration est d&apos;investir dans des projets rentables, financer des porteurs de projets de développement, notamment dans différents secteurs d’activité.</description>
-    </item>
-    <item>
-      <title>Offre d&apos;emploi - chauffeur yangoo — Annonceur CoinAfrique (Point E, Dakar, Sénégal)</title>
-      <link>https://mouhac.github.io/door-waar/offres/chauffeur-yangoo-coinafrique-live-6117747/</link>
-      <guid isPermaLink="true">https://mouhac.github.io/door-waar/offres/chauffeur-yangoo-coinafrique-live-6117747/</guid>
-      <pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate>
-      <category>CoinAfrique</category>
-      <category>transport-logistique</category>
-      <description>Bonjour chauffeur yango véhicule disponible 19000 la journée véhicule gasoil 30ans minium</description>
-    </item>
-    <item>
-      <title>Offre de partenariat — Annonceur CoinAfrique (Diamniadio, Sénégal)</title>
-      <link>https://mouhac.github.io/door-waar/offres/offre-de-partenariat-coinafrique-live-6115850/</link>
-      <guid isPermaLink="true">https://mouhac.github.io/door-waar/offres/offre-de-partenariat-coinafrique-live-6115850/</guid>
-      <pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate>
-      <category>CoinAfrique</category>
-      <category>services-polyvalent</category>
-      <description>Un groupe belge, recherche un partenaire sérieux, crédible avec qui nouer un partenariat gagnant-gagnant, fructueux et durable. l’objectif de cette collaboration est d&apos;investir dans des projets rentables, financer des apporteurs de projets de développement, notamment dans différents secteurs d’activité.</description>
-    </item>
-    <item>
-      <title>Offre d&apos;emploi - Assistante agence de recrutement et placement de personnel — Agence Dakar Terminus (Ngor, Dakar, Sénégal)</title>
-      <link>https://mouhac.github.io/door-waar/offres/assistante-agence-de-recrutement-et-coinafrique-live-6068872/</link>
-      <guid isPermaLink="true">https://mouhac.github.io/door-waar/offres/assistante-agence-de-recrutement-et-coinafrique-live-6068872/</guid>
-      <pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate>
-      <category>CoinAfrique</category>
-      <category>services-polyvalent</category>
-      <description>Offre d&apos;emploi – assistant(e) agence de recrutement agence dakar terminus recrute un(e) assistant(e) pour gérer la communication et l&apos;organisation des candidatures.</description>
-    </item>
-    <item>
-      <title>Agent immobilier — Annonceur CoinAfrique (Keur Massar, Sénégal)</title>
-      <link>https://mouhac.github.io/door-waar/offres/agent-immobilier-coinafrique-live-6056797/</link>
-      <guid isPermaLink="true">https://mouhac.github.io/door-waar/offres/agent-immobilier-coinafrique-live-6056797/</guid>
-      <pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate>
-      <category>CoinAfrique</category>
-      <category>services-polyvalent</category>
-      <description>Nous recrutons un agent immobilier homme ou femme dynamique à keur massar. les demandes sont recevables par messages whatsapp.</description>
-    </item>
-    <item>
-      <title>Offre d&apos;emploi - commerciaux terrains expérimentés! — Annonceur CoinAfrique (Mariste, Dakar, Sénégal)</title>
-      <link>https://mouhac.github.io/door-waar/offres/commerciaux-terrains-experimentes-coinafrique-live-6034505/</link>
-      <guid isPermaLink="true">https://mouhac.github.io/door-waar/offres/commerciaux-terrains-experimentes-coinafrique-live-6034505/</guid>
-      <pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate>
-      <category>CoinAfrique</category>
-      <category>services-polyvalent</category>
-      <description>Nous recrutons urgemment des commerciaux de terrain très expérimentés et motivés pour vendre sur le terrain dans toutes les boutiques, agences, salons, ecoles, restaurants, tous les commerces, les cartes de partenariat pour le concert caritatif de la journée de l&apos;humanisme édition 2026!</description>
-    </item>
-    <item>
-      <title>Recrutement télévendeur centre d&apos;appel — Annonceur CoinAfrique (Dakar, Sénégal)</title>
-      <link>https://mouhac.github.io/door-waar/offres/televendeur-centre-d-appel-coinafrique-live-5988312/</link>
-      <guid isPermaLink="true">https://mouhac.github.io/door-waar/offres/televendeur-centre-d-appel-coinafrique-live-5988312/</guid>
-      <pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate>
-      <category>CoinAfrique</category>
-      <category>services-polyvalent</category>
-      <description>Recrutement - télévendeurs en énergie nous recrutons des télévendeurs en énergie motivés et dynamiques. vos missions : contacter des prospects par téléphone. présenter nos offres d&apos;électricité et de gaz.</description>
-    </item>
-    <item>
-      <title>Offre d&apos;emploi - Télévendeur — Télévendeur (Dakar, Sénégal)</title>
-      <link>https://mouhac.github.io/door-waar/offres/televendeur-coinafrique-live-5936137/</link>
-      <guid isPermaLink="true">https://mouhac.github.io/door-waar/offres/televendeur-coinafrique-live-5936137/</guid>
-      <pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate>
-      <category>CoinAfrique</category>
-      <category>services-polyvalent</category>
-      <description>Centre d&apos;appel cherche des télévendeurs expérimentés fai pour des offres abonnements téléphoniques free en france sans experience s&apos;abstenir svp</description>
-    </item>
-    <item>
-      <title>Vendeuse en ligne — Annonceur CoinAfrique (Point E, Dakar, Sénégal)</title>
-      <link>https://mouhac.github.io/door-waar/offres/vendeuse-en-ligne-coinafrique-live-5933502/</link>
-      <guid isPermaLink="true">https://mouhac.github.io/door-waar/offres/vendeuse-en-ligne-coinafrique-live-5933502/</guid>
-      <pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate>
-      <category>CoinAfrique</category>
-      <category>commerce-vente</category>
-      <description>Le supermarché g&amp;m recherche une fille qui peut faire des live à la boutique de 10h à 18h avec une pause</description>
-    </item>
-    <item>
-      <title>Werkstudent Growth &amp; Development Fitness (m/w/d) — Zirkla GmbH (Berlin (Remote))</title>
-      <link>https://mouhac.github.io/door-waar/offres/werkstudent-growth-development-fitness-m-w-d-arbeitnow-werkstudent-growth/</link>
-      <guid isPermaLink="true">https://mouhac.github.io/door-waar/offres/werkstudent-growth-development-fitness-m-w-d-arbeitnow-werkstudent-growth/</guid>
-      <pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate>
-      <category>Arbeitnow</category>
-      <category>services-polyvalent</category>
-      <description>Deine Mission: Gewinne die ersten 100 Coaches für unsere App. Zirkla ist eine App, in der Coaches ihre Coachees persönlich begleiten. Wir starten jetzt und suchen Menschen, die von Anfang an mitgestalten wollen.</description>
-    </item>
-    <item>
-      <title>Senior Forward-Deployed Engineer, Digital &amp; AI Sovereignty — Tailscale (Canada, UK, USA)</title>
-      <link>https://mouhac.github.io/door-waar/offres/senior-forward-deployed-engineer-digital-ai-jobicy-170426/</link>
-      <guid isPermaLink="true">https://mouhac.github.io/door-waar/offres/senior-forward-deployed-engineer-digital-ai-jobicy-170426/</guid>
-      <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
-      <category>Jobicy</category>
-      <category>tech-dev-ia</category>
-      <description>Thank you for considering Tailscale . If this job description resonates with you, please apply. Frequently cited statistics show that people who identify with historically marginalized groups are likely to apply to jobs only if they meet 100% of the qualifications.</description>
-    </item>
-    <item>
-      <title>Ambassade des États-Unis à Dakar recrute 01 Spécialiste commercial(e) — Ambassade des États-Unis à Dakar (Dakar, Sénégal / Télétravail)</title>
-      <link>https://mouhac.github.io/door-waar/offres/ambassade-des-etats-unis-a-dakar-recrute-01-wp-concoursn-467990/</link>
-      <guid isPermaLink="true">https://mouhac.github.io/door-waar/offres/ambassade-des-etats-unis-a-dakar-recrute-01-wp-concoursn-467990/</guid>
-      <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
-      <category>Concoursn</category>
-      <category>commerce-vente</category>
-      <description>Ambassade des États-Unis à Dakar recrute un(e) Ambassade des États-Unis à Dakar recrute 01 Spécialiste commercial(e) (en 100% télétravail, CDI / CDD). Compétences clés repérées : Vente &amp; Conseil. Profil orienté compétences pratiques et expérience terrain bienvenu.</description>
-    </item>
-    <item>
-      <title>Recrutement ARESS Sénégal : Manager de Centrale (Dakar – Session 2026/2027) — ARESS Sénégal (Dakar, Sénégal)</title>
-      <link>https://mouhac.github.io/door-waar/offres/aress-senegal-manager-de-centrale-wp-concoursn-468042/</link>
-      <guid isPermaLink="true">https://mouhac.github.io/door-waar/offres/aress-senegal-manager-de-centrale-wp-concoursn-468042/</guid>
-      <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
-      <category>Concoursn</category>
-      <category>commerce-vente</category>
-      <description>La société ARESS Sénégal , acteur majeur dans le secteur des solutions d&apos;énergie solaire, recrute son/sa futur(e) Manager de Centrale (H/F) pour piloter et animer son point de vente basé à Dakar.</description>
-    </item>
-    <item>
-      <title>Recrutement Mandarine Ecolodge : Aides de Cuisine (Toubab Dialaw – Session 2026/2027) — Mandarine Ecolodge (Dakar, Sénégal)</title>
-      <link>https://mouhac.github.io/door-waar/offres/mandarine-ecolodge-aides-de-cuisine-toubab-wp-concoursn-468021/</link>
-      <guid isPermaLink="true">https://mouhac.github.io/door-waar/offres/mandarine-ecolodge-aides-de-cuisine-toubab-wp-concoursn-468021/</guid>
-      <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
-      <category>Concoursn</category>
-      <category>restauration-alimentation</category>
-      <description>Dans le cadre du renforcement de son pôle Restauration, l&apos;établissement touristique Mandarine Ecolodge , situé à Toubab Dialaw , recrute des Aides de Cuisine (H/F) en Contrat à Durée Déterminée ( CDD ).</description>
-    </item>
-    <item>
-      <title>Recrutement Mandarine Ecolodge : Postes Hôtellerie &amp; Restauration (Toubab Dialaw – Session 2026/2027) — Mandarine Ecolodge (Dakar, Sénégal)</title>
-      <link>https://mouhac.github.io/door-waar/offres/mandarine-ecolodge-postes-hotellerie-wp-concoursn-468019/</link>
-      <guid isPermaLink="true">https://mouhac.github.io/door-waar/offres/mandarine-ecolodge-postes-hotellerie-wp-concoursn-468019/</guid>
-      <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
-      <category>Concoursn</category>
-      <category>hotellerie-tourisme</category>
-      <category>restauration-alimentation</category>
-      <description>Dans le cadre du renforcement de ses équipes et du développement de ses activités, l&apos;établissement touristique Mandarine Ecolodge , situé à Toubab Dialaw , lance une campagne de recrutement pour pourvoir plusieurs postes dans le secteur de l&apos;hôtellerie et de la restauration.</description>
-    </item>
-    <item>
-      <title>Recrutement Prytanée Militaire de Saint-Louis : 04 Professeurs (Maths, Allemand, Informatique, Robotique &amp; IA – Session 2026) — Entreprise via Concoursn (Dakar, Sénégal)</title>
-      <link>https://mouhac.github.io/door-waar/offres/prytanee-militaire-de-saint-louis-04-wp-concoursn-467987/</link>
-      <guid isPermaLink="true">https://mouhac.github.io/door-waar/offres/prytanee-militaire-de-saint-louis-04-wp-concoursn-467987/</guid>
-      <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
-      <category>Concoursn</category>
-      <category>tech-dev-ia</category>
-      <description>En application de l&apos;article 5 du décret n°2021-826 du 15 juin 2021 portant statut du Prytanée Militaire Charles NTCHORERE (PMS) de Saint-Louis , l&apos; Inspection d&apos;Académie de Saint-Louis lance un appel à candidature pour le recrutement de quatre (04) professeurs d&apos;enseignement secondaire ou moyen .</description>
     </item>
   </channel>
 </rss>
