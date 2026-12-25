@@ -13,13 +13,13 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://mouhac.github.io/door-waar/offres/stage-remunere-coinafrique-live-5965674/</loc>
+    <loc>https://mouhac.github.io/door-waar/offres/offre-de-stages-coinafrique-live-5966983/</loc>
     <lastmod>2026-12-25</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://mouhac.github.io/door-waar/offres/offre-de-stages-coinafrique-live-5966983/</loc>
+    <loc>https://mouhac.github.io/door-waar/offres/stage-remunere-coinafrique-live-5965674/</loc>
     <lastmod>2026-12-25</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
@@ -27,6 +27,12 @@
   <url>
     <loc>https://mouhac.github.io/door-waar/offres/software-engineer-digital-operations-jobicy-170997/</loc>
     <lastmod>2026-12-24</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://mouhac.github.io/door-waar/offres/sos-mediterranee-recruits-01-protection-wp-concoursn-468227/</loc>
+    <lastmod>2026-12-25</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -73,13 +79,13 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://mouhac.github.io/door-waar/offres/principal-product-marketing-manager-jobicy-170814/</loc>
+    <loc>https://mouhac.github.io/door-waar/offres/manager-customer-analytics-sales-marketing-jobicy-170926/</loc>
     <lastmod>2026-12-23</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://mouhac.github.io/door-waar/offres/manager-customer-analytics-sales-marketing-jobicy-170926/</loc>
+    <loc>https://mouhac.github.io/door-waar/offres/principal-product-marketing-manager-jobicy-170814/</loc>
     <lastmod>2026-12-23</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
@@ -103,18 +109,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://mouhac.github.io/door-waar/offres/ai-engineer-m-w-d-arbeitnow-remote-ai-engineer-berlin/</loc>
-    <lastmod>2026-12-23</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://mouhac.github.io/door-waar/offres/open-society-recrute-01-conseiller-ere-wp-concoursn-468079/</loc>
-    <lastmod>2026-12-23</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://mouhac.github.io/door-waar/offres/senior-forward-deployed-engineer-digital-ai-jobicy-170426/</loc>
     <lastmod>2026-12-22</lastmod>
     <changefreq>weekly</changefreq>
@@ -123,6 +117,18 @@
   <url>
     <loc>https://mouhac.github.io/door-waar/offres/ambassade-des-etats-unis-a-dakar-recrute-01-wp-concoursn-467990/</loc>
     <lastmod>2026-12-22</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://mouhac.github.io/door-waar/offres/ai-engineer-m-w-d-arbeitnow-remote-ai-engineer-berlin/</loc>
+    <lastmod>2026-12-23</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://mouhac.github.io/door-waar/offres/open-society-recrute-01-conseiller-ere-wp-concoursn-468079/</loc>
+    <lastmod>2026-12-23</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -151,19 +157,61 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://mouhac.github.io/door-waar/offres/dpmie-recrute-01-maitre-de-maison-employe-wp-concoursn-468230/</loc>
+    <lastmod>2026-12-25</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://mouhac.github.io/door-waar/offres/mdm-recrute-01-adjoint-au-coordinateur-wp-concoursn-468228/</loc>
+    <lastmod>2026-12-25</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://mouhac.github.io/door-waar/offres/e-rights-2-0-recruits-01-communication-wp-concoursn-468221/</loc>
+    <lastmod>2026-12-25</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://mouhac.github.io/door-waar/offres/uws-madagascar-recruits-01-finance-manager-wp-concoursn-468215/</loc>
     <lastmod>2026-12-24</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://mouhac.github.io/door-waar/offres/senior-architect-enterprise-agentic-arbeitnow-remote-senior-architect/</loc>
-    <lastmod>2026-12-24</lastmod>
+    <loc>https://mouhac.github.io/door-waar/offres/lead-sales-engineer-jobicy-171469/</loc>
+    <lastmod>2026-12-25</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://mouhac.github.io/door-waar/offres/social-lead-arbeitnow-remote-social-lead-330062/</loc>
+    <loc>https://mouhac.github.io/door-waar/offres/certified-medical-assistant-temp-jobicy-171468/</loc>
+    <lastmod>2026-12-25</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://mouhac.github.io/door-waar/offres/senior-solutions-engineer-jobicy-171467/</loc>
+    <lastmod>2026-12-25</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://mouhac.github.io/door-waar/offres/endear-product-manager-arbeitnow-remote-endear-product-manager/</loc>
+    <lastmod>2026-12-25</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://mouhac.github.io/door-waar/offres/junior-campaign-manager-influencer-arbeitnow-remote-junior-campaign/</loc>
+    <lastmod>2026-12-25</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://mouhac.github.io/door-waar/offres/senior-architect-enterprise-agentic-arbeitnow-remote-senior-architect/</loc>
     <lastmod>2026-12-24</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
@@ -181,6 +229,12 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://mouhac.github.io/door-waar/offres/senior-software-engineer-javascript-ad-tech-jobicy-171105/</loc>
+    <lastmod>2026-12-24</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://mouhac.github.io/door-waar/offres/platform-devops-sre-engineer-arbeitnow-remote-platform-devops-sre/</loc>
     <lastmod>2026-12-24</lastmod>
     <changefreq>weekly</changefreq>
@@ -193,19 +247,7 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://mouhac.github.io/door-waar/offres/senior-software-engineer-javascript-ad-tech-jobicy-171105/</loc>
-    <lastmod>2026-12-24</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://mouhac.github.io/door-waar/offres/senior-security-engineer-threat-jobicy-170994/</loc>
-    <lastmod>2026-12-24</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://mouhac.github.io/door-waar/offres/senior-security-engineer-threat-jobicy-170998/</loc>
     <lastmod>2026-12-24</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
@@ -217,13 +259,25 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://mouhac.github.io/door-waar/offres/staff-ai-software-engineer-arbeitnow-remote-staff-ai-software/</loc>
+    <loc>https://mouhac.github.io/door-waar/offres/social-lead-arbeitnow-remote-social-lead-330062/</loc>
+    <lastmod>2026-12-24</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://mouhac.github.io/door-waar/offres/senior-security-engineer-threat-jobicy-170998/</loc>
     <lastmod>2026-12-24</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://mouhac.github.io/door-waar/offres/senior-product-marketing-manager-f-m-d-arbeitnow-senior-product-marketing/</loc>
+    <lastmod>2026-12-24</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://mouhac.github.io/door-waar/offres/staff-ai-software-engineer-arbeitnow-remote-staff-ai-software/</loc>
     <lastmod>2026-12-24</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
@@ -241,12 +295,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://mouhac.github.io/door-waar/offres/senoptic-lead-responsable-gestion-de-l-wp-concoursn-468087/</loc>
-    <lastmod>2026-12-23</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://mouhac.github.io/door-waar/offres/dakar-dem-dikk-02-infirmiers-d-etat-wp-concoursn-468063/</loc>
     <lastmod>2026-12-23</lastmod>
     <changefreq>weekly</changefreq>
@@ -259,8 +307,8 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://mouhac.github.io/door-waar/offres/ong-recruits-01-teaching-in-primary-school-wp-concoursn-468106/</loc>
-    <lastmod>2026-12-23</lastmod>
+    <loc>https://mouhac.github.io/door-waar/offres/mandarine-ecolodge-aides-de-cuisine-toubab-wp-concoursn-468021/</loc>
+    <lastmod>2026-12-22</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -271,25 +319,31 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://mouhac.github.io/door-waar/offres/mandarine-ecolodge-aides-de-cuisine-toubab-wp-concoursn-468021/</loc>
-    <lastmod>2026-12-22</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://mouhac.github.io/door-waar/offres/prytanee-militaire-de-saint-louis-04-wp-concoursn-467987/</loc>
     <lastmod>2026-12-22</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://mouhac.github.io/door-waar/offres/aress-senegal-manager-de-centrale-wp-concoursn-468042/</loc>
+    <loc>https://mouhac.github.io/door-waar/offres/mandarine-ecolodge-postes-hotellerie-wp-concoursn-468019/</loc>
     <lastmod>2026-12-22</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://mouhac.github.io/door-waar/offres/mandarine-ecolodge-postes-hotellerie-wp-concoursn-468019/</loc>
+    <loc>https://mouhac.github.io/door-waar/offres/senoptic-lead-responsable-gestion-de-l-wp-concoursn-468087/</loc>
+    <lastmod>2026-12-23</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://mouhac.github.io/door-waar/offres/ong-recruits-01-teaching-in-primary-school-wp-concoursn-468106/</loc>
+    <lastmod>2026-12-23</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://mouhac.github.io/door-waar/offres/aress-senegal-manager-de-centrale-wp-concoursn-468042/</loc>
     <lastmod>2026-12-22</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
@@ -331,19 +385,31 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://mouhac.github.io/door-waar/offres/dpmie-recrute-01-intervenant-social-socio-wp-concoursn-468220/</loc>
+    <lastmod>2026-12-25</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://mouhac.github.io/door-waar/offres/unicef-recrute-01-charge-e-des-relations-wp-concoursn-468218/</loc>
+    <lastmod>2026-12-25</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://mouhac.github.io/door-waar/offres/grdr-recrute-01-charge-de-projet-wp-concoursn-468178/</loc>
     <lastmod>2026-12-24</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://mouhac.github.io/door-waar/offres/technical-fashion-designer-jobicy-171331/</loc>
+    <loc>https://mouhac.github.io/door-waar/offres/staff-data-engineer-jobicy-171465/</loc>
     <lastmod>2026-12-25</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://mouhac.github.io/door-waar/offres/product-development-associate-fashion-jobicy-171321/</loc>
+    <loc>https://mouhac.github.io/door-waar/offres/regional-sales-director-west-jobicy-171462/</loc>
     <lastmod>2026-12-25</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
@@ -355,8 +421,20 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://mouhac.github.io/door-waar/offres/technical-fashion-designer-jobicy-171331/</loc>
+    <lastmod>2026-12-25</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://mouhac.github.io/door-waar/offres/associate-technical-architect-ai-agents-jobicy-171104/</loc>
     <lastmod>2026-12-24</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://mouhac.github.io/door-waar/offres/product-development-associate-fashion-jobicy-171321/</loc>
+    <lastmod>2026-12-25</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -374,12 +452,6 @@
   </url>
   <url>
     <loc>https://mouhac.github.io/door-waar/offres/senior-product-designer-jobicy-170298/</loc>
-    <lastmod>2026-12-21</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://mouhac.github.io/door-waar/offres/crf-recrute-01-educateur-technique-wp-concoursn-467973/</loc>
     <lastmod>2026-12-21</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
@@ -415,7 +487,7 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://mouhac.github.io/door-waar/offres/hi-recruits-01-global-specialiste-wp-concoursn-468123/</loc>
+    <loc>https://mouhac.github.io/door-waar/offres/lead-software-engineer-ydb-team-jobicy-170804/</loc>
     <lastmod>2026-12-23</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
@@ -427,20 +499,14 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://mouhac.github.io/door-waar/offres/lead-software-engineer-ydb-team-jobicy-170804/</loc>
-    <lastmod>2026-12-23</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://mouhac.github.io/door-waar/offres/unhcr-recrute-01-charge-e-des-moyens-de-wp-concoursn-468081/</loc>
     <lastmod>2026-12-23</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://mouhac.github.io/door-waar/offres/lead-technical-program-manager-jobicy-170802/</loc>
-    <lastmod>2026-12-23</lastmod>
+    <loc>https://mouhac.github.io/door-waar/offres/crf-recrute-01-educateur-technique-wp-concoursn-467973/</loc>
+    <lastmod>2026-12-21</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -451,7 +517,7 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://mouhac.github.io/door-waar/offres/dakar-dem-dikk-cadre-superieur-en-wp-concoursn-468071/</loc>
+    <loc>https://mouhac.github.io/door-waar/offres/lead-technical-program-manager-jobicy-170802/</loc>
     <lastmod>2026-12-23</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
@@ -469,8 +535,20 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://mouhac.github.io/door-waar/offres/hi-recruits-01-global-specialiste-wp-concoursn-468123/</loc>
+    <lastmod>2026-12-23</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://mouhac.github.io/door-waar/offres/dakar-dem-dikk-62-techniciens-en-mecanique-wp-concoursn-468065/</loc>
     <lastmod>2026-12-23</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://mouhac.github.io/door-waar/offres/digital-marketing-channel-manager-social-jobicy-170179/</loc>
+    <lastmod>2026-12-20</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -487,31 +565,13 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://mouhac.github.io/door-waar/offres/digital-marketing-channel-manager-social-jobicy-170179/</loc>
-    <lastmod>2026-12-20</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://mouhac.github.io/door-waar/offres/staff-data-scientist-seo-aeo-jobicy-170177/</loc>
     <lastmod>2026-12-20</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://mouhac.github.io/door-waar/offres/paid-media-specialist-brazil-jobicy-170505/</loc>
-    <lastmod>2026-12-22</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://mouhac.github.io/door-waar/offres/product-operations-manager-jobicy-170499/</loc>
-    <lastmod>2026-12-22</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://mouhac.github.io/door-waar/offres/engineering-director-jobicy-170511/</loc>
     <lastmod>2026-12-22</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
@@ -523,19 +583,31 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://mouhac.github.io/door-waar/offres/digital-marketing-manager-emerging-channels-jobicy-170181/</loc>
-    <lastmod>2026-12-20</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://mouhac.github.io/door-waar/offres/senior-digital-marketing-channel-manager-jobicy-170183/</loc>
     <lastmod>2026-12-20</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://mouhac.github.io/door-waar/offres/digital-marketing-manager-emerging-channels-jobicy-170181/</loc>
+    <lastmod>2026-12-20</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://mouhac.github.io/door-waar/offres/paid-media-specialist-brazil-jobicy-170505/</loc>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://mouhac.github.io/door-waar/offres/director-ai-solutions-sales-jobicy-170427/</loc>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://mouhac.github.io/door-waar/offres/engineering-director-jobicy-170511/</loc>
     <lastmod>2026-12-22</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
@@ -553,7 +625,13 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://mouhac.github.io/door-waar/offres/senior-cloud-software-engineer-m-w-d-arbeitnow-remote-senior-cloud-software/</loc>
+    <loc>https://mouhac.github.io/door-waar/offres/dakar-dem-dikk-cadre-superieur-en-wp-concoursn-468071/</loc>
+    <lastmod>2026-12-23</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://mouhac.github.io/door-waar/offres/marketing-manager-m-w-d-performance-arbeitnow-marketing-manager-performance/</loc>
     <lastmod>2026-12-22</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
@@ -565,25 +643,13 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://mouhac.github.io/door-waar/offres/marketing-manager-m-w-d-performance-arbeitnow-marketing-manager-performance/</loc>
-    <lastmod>2026-12-22</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://mouhac.github.io/door-waar/offres/coperes-consultant-cabinet-etude-etat-des-wp-concoursn-468044/</loc>
     <lastmod>2026-12-22</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://mouhac.github.io/door-waar/offres/hi-recruits-01-emergency-humanitarian-wp-concoursn-467893/</loc>
-    <lastmod>2026-12-19</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://mouhac.github.io/door-waar/offres/senoptic-referent-cmdb-et-apm-servicenow-wp-concoursn-468031/</loc>
+    <loc>https://mouhac.github.io/door-waar/offres/senior-cloud-software-engineer-m-w-d-arbeitnow-remote-senior-cloud-software/</loc>
     <lastmod>2026-12-22</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
@@ -595,8 +661,32 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://mouhac.github.io/door-waar/offres/senoptic-referent-cmdb-et-apm-servicenow-wp-concoursn-468031/</loc>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://mouhac.github.io/door-waar/offres/impact-recrute-01-charge-e-de-finance-pour-wp-concoursn-467796/</loc>
     <lastmod>2026-12-18</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://mouhac.github.io/door-waar/offres/hi-recruits-01-emergency-humanitarian-wp-concoursn-467893/</loc>
+    <lastmod>2026-12-19</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://mouhac.github.io/door-waar/offres/freelance-content-creator-senjob-live-165385/</loc>
+    <lastmod>2026-12-25</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://mouhac.github.io/door-waar/offres/stagiaire-en-gestion-immobiliere-real-senjob-live-165434/</loc>
+    <lastmod>2026-12-25</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -608,6 +698,12 @@
   </url>
   <url>
     <loc>https://mouhac.github.io/door-waar/offres/charge-d-affaires-menuiserie-coinafrique-live-6033367/</loc>
+    <lastmod>2026-12-25</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://mouhac.github.io/door-waar/offres/uws-madagascar-recruits-01-fundraising-wp-concoursn-468216/</loc>
     <lastmod>2026-12-25</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
@@ -631,7 +727,7 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://mouhac.github.io/door-waar/offres/corpsafrica-recrute-01-directeur-adjoint-wp-concoursn-468161/</loc>
+    <loc>https://mouhac.github.io/door-waar/offres/strategic-account-manager-public-sector-m-w-arbeitnow-remote-strategic-account/</loc>
     <lastmod>2026-12-24</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
@@ -649,25 +745,19 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://mouhac.github.io/door-waar/offres/strategic-account-manager-public-sector-m-w-arbeitnow-remote-strategic-account/</loc>
-    <lastmod>2026-12-24</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://mouhac.github.io/door-waar/offres/lead-creative-jobicy-171268/</loc>
     <lastmod>2026-12-24</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://mouhac.github.io/door-waar/offres/embedded-devices-software-solution-sales-jobicy-171271/</loc>
+    <loc>https://mouhac.github.io/door-waar/offres/senior-account-executive-jobicy-171267/</loc>
     <lastmod>2026-12-24</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://mouhac.github.io/door-waar/offres/senior-account-executive-jobicy-171267/</loc>
+    <loc>https://mouhac.github.io/door-waar/offres/embedded-devices-software-solution-sales-jobicy-171271/</loc>
     <lastmod>2026-12-24</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
@@ -691,26 +781,8 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://mouhac.github.io/door-waar/offres/freelance-content-creator-senjob-live-165385/</loc>
+    <loc>https://mouhac.github.io/door-waar/offres/corpsafrica-recrute-01-directeur-adjoint-wp-concoursn-468161/</loc>
     <lastmod>2026-12-24</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://mouhac.github.io/door-waar/offres/stagiaire-en-gestion-immobiliere-real-senjob-live-165434/</loc>
-    <lastmod>2026-12-24</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://mouhac.github.io/door-waar/offres/sicpa-senegal-sa-chauffeur-administratif-wp-concoursn-467916/</loc>
-    <lastmod>2026-12-21</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://mouhac.github.io/door-waar/offres/restaurant-a-dakar-barmans-barmaids-sacre-c-wp-concoursn-467902/</loc>
-    <lastmod>2026-12-21</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -721,19 +793,13 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://mouhac.github.io/door-waar/offres/sicpa-senegal-sa-chauffeur-administratif-wp-concoursn-467916/</loc>
+    <lastmod>2026-12-21</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://mouhac.github.io/door-waar/offres/seneasy-partenaire-culinaire-animateur-wp-concoursn-467912/</loc>
-    <lastmod>2026-12-21</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://mouhac.github.io/door-waar/offres/globefine-chauffeurs-vtc-flotte-de-transport-wp-concoursn-467909/</loc>
-    <lastmod>2026-12-21</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://mouhac.github.io/door-waar/offres/anpej-500-conseillers-commerciaux-terrain-wp-concoursn-467954/</loc>
     <lastmod>2026-12-21</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
@@ -745,8 +811,8 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://mouhac.github.io/door-waar/offres/senior-product-engineer-ai-m-f-d-remote-arbeitnow-senior-product-engineer-ai/</loc>
-    <lastmod>2026-12-23</lastmod>
+    <loc>https://mouhac.github.io/door-waar/offres/anpej-500-conseillers-commerciaux-terrain-wp-concoursn-467954/</loc>
+    <lastmod>2026-12-21</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -757,13 +823,13 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://mouhac.github.io/door-waar/offres/intersos-recrute-01-responsable-de-wp-concoursn-468136/</loc>
+    <loc>https://mouhac.github.io/door-waar/offres/senior-product-engineer-ai-m-f-d-remote-arbeitnow-senior-product-engineer-ai/</loc>
     <lastmod>2026-12-23</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://mouhac.github.io/door-waar/offres/acted-recrute-01-volontaire-finance-pays-wp-concoursn-468133/</loc>
+    <loc>https://mouhac.github.io/door-waar/offres/intersos-recrute-01-responsable-de-wp-concoursn-468136/</loc>
     <lastmod>2026-12-23</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
@@ -781,7 +847,7 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://mouhac.github.io/door-waar/offres/acted-paris-recrute-01-charge-de-wp-concoursn-468111/</loc>
+    <loc>https://mouhac.github.io/door-waar/offres/acted-recrute-01-volontaire-finance-pays-wp-concoursn-468133/</loc>
     <lastmod>2026-12-23</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
@@ -799,8 +865,26 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://mouhac.github.io/door-waar/offres/acted-paris-recrute-01-charge-de-wp-concoursn-468111/</loc>
+    <lastmod>2026-12-23</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://mouhac.github.io/door-waar/offres/restaurant-a-dakar-barmans-barmaids-sacre-c-wp-concoursn-467902/</loc>
+    <lastmod>2026-12-21</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://mouhac.github.io/door-waar/offres/adn-corp-consultant-odoo-technique-wp-concoursn-467829/</loc>
     <lastmod>2026-12-18</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://mouhac.github.io/door-waar/offres/globefine-chauffeurs-vtc-flotte-de-transport-wp-concoursn-467909/</loc>
+    <lastmod>2026-12-21</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -812,12 +896,6 @@
   </url>
   <url>
     <loc>https://mouhac.github.io/door-waar/offres/afd-responsable-de-communication-regionale-wp-concoursn-467831/</loc>
-    <lastmod>2026-12-18</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://mouhac.github.io/door-waar/offres/netsysteme-informatique-02-techniciens-wp-concoursn-467861/</loc>
     <lastmod>2026-12-18</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
@@ -835,13 +913,13 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://mouhac.github.io/door-waar/offres/sinotec-senegal-chauffeurs-vtc-flotte-de-wp-concoursn-467819/</loc>
+    <loc>https://mouhac.github.io/door-waar/offres/allianz-movenow-dakar-10-coachs-et-wp-concoursn-467833/</loc>
     <lastmod>2026-12-18</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://mouhac.github.io/door-waar/offres/allianz-movenow-dakar-10-coachs-et-wp-concoursn-467833/</loc>
+    <loc>https://mouhac.github.io/door-waar/offres/sinotec-senegal-chauffeurs-vtc-flotte-de-wp-concoursn-467819/</loc>
     <lastmod>2026-12-18</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
@@ -853,7 +931,13 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://mouhac.github.io/door-waar/offres/chauffeur-voiture-manuelle-coinafrique-live-6135690/</loc>
+    <loc>https://mouhac.github.io/door-waar/offres/netsysteme-informatique-02-techniciens-wp-concoursn-467861/</loc>
+    <lastmod>2026-12-18</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://mouhac.github.io/door-waar/offres/agent-de-nettoyage-coinafrique-live-6074713/</loc>
     <lastmod>2026-12-25</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
@@ -865,13 +949,13 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://mouhac.github.io/door-waar/offres/gerante-boutique-apres-midi-coinafrique-live-6113896/</loc>
+    <loc>https://mouhac.github.io/door-waar/offres/chauffeur-voiture-manuelle-coinafrique-live-6135690/</loc>
     <lastmod>2026-12-25</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://mouhac.github.io/door-waar/offres/de-commerciaux-pour-tele-travail-coinafrique-live-6102018/</loc>
+    <loc>https://mouhac.github.io/door-waar/offres/gerante-boutique-apres-midi-coinafrique-live-6113896/</loc>
     <lastmod>2026-12-25</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
@@ -889,7 +973,7 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://mouhac.github.io/door-waar/offres/responsable-marketing-et-communication-coinafrique-live-6080504/</loc>
+    <loc>https://mouhac.github.io/door-waar/offres/de-commerciaux-pour-tele-travail-coinafrique-live-6102018/</loc>
     <lastmod>2026-12-25</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
@@ -901,7 +985,7 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://mouhac.github.io/door-waar/offres/agent-de-nettoyage-coinafrique-live-6074713/</loc>
+    <loc>https://mouhac.github.io/door-waar/offres/responsable-marketing-et-communication-coinafrique-live-6080504/</loc>
     <lastmod>2026-12-25</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
@@ -985,13 +1069,19 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://mouhac.github.io/door-waar/offres/marketing-manager-spain-jobicy-171329/</loc>
+    <loc>https://mouhac.github.io/door-waar/offres/client-growth-success-senior-manager-jobicy-171471/</loc>
     <lastmod>2026-12-25</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://mouhac.github.io/door-waar/offres/marketing-manager-germany-jobicy-171324/</loc>
+    <loc>https://mouhac.github.io/door-waar/offres/contracts-manager-jobicy-171464/</loc>
+    <lastmod>2026-12-25</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://mouhac.github.io/door-waar/offres/bilingual-member-services-representative-jobicy-171463/</loc>
     <lastmod>2026-12-25</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
@@ -1003,8 +1093,14 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://mouhac.github.io/door-waar/offres/grazeina-group-chauffeur-van-semi-wp-concoursn-467715/</loc>
-    <lastmod>2026-12-17</lastmod>
+    <loc>https://mouhac.github.io/door-waar/offres/marketing-manager-spain-jobicy-171329/</loc>
+    <lastmod>2026-12-25</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://mouhac.github.io/door-waar/offres/marketing-manager-germany-jobicy-171324/</loc>
+    <lastmod>2026-12-25</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -1063,14 +1159,14 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://mouhac.github.io/door-waar/offres/test-automation-engineer-with-devops-skills-arbeitnow-remote-test-automation/</loc>
-    <lastmod>2026-12-24</lastmod>
+    <loc>https://mouhac.github.io/door-waar/offres/grazeina-group-chauffeur-van-semi-wp-concoursn-467715/</loc>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://mouhac.github.io/door-waar/offres/ecpat-360-recrute-01-stagiaire-saf-rh-wp-concoursn-467673/</loc>
-    <lastmod>2026-12-16</lastmod>
+    <loc>https://mouhac.github.io/door-waar/offres/test-automation-engineer-with-devops-skills-arbeitnow-remote-test-automation/</loc>
+    <lastmod>2026-12-24</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -1087,12 +1183,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://mouhac.github.io/door-waar/offres/teranga-semences-recrute-01-magasinier-wp-concoursn-467542/</loc>
-    <lastmod>2026-12-15</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://mouhac.github.io/door-waar/offres/sitetvs1-teranga-createurs-de-videos-ugc-wp-concoursn-467467/</loc>
     <lastmod>2026-12-14</lastmod>
     <changefreq>weekly</changefreq>
@@ -1101,6 +1191,18 @@
   <url>
     <loc>https://mouhac.github.io/door-waar/offres/rh-recrute-01-charge-e-d-animation-reseau-wp-concoursn-467519/</loc>
     <lastmod>2026-12-14</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://mouhac.github.io/door-waar/offres/ecpat-360-recrute-01-stagiaire-saf-rh-wp-concoursn-467673/</loc>
+    <lastmod>2026-12-16</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://mouhac.github.io/door-waar/offres/teranga-semences-recrute-01-magasinier-wp-concoursn-467542/</loc>
+    <lastmod>2026-12-15</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -1177,25 +1279,7 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://mouhac.github.io/door-waar/offres/tgh-recrute-01-directeur-directrice-des-wp-concoursn-467959/</loc>
-    <lastmod>2026-12-21</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://mouhac.github.io/door-waar/offres/redfox-executive-recrute-01-responsable-de-wp-concoursn-467938/</loc>
-    <lastmod>2026-12-21</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://mouhac.github.io/door-waar/offres/michael-page-membre-du-conseil-d-wp-concoursn-467944/</loc>
-    <lastmod>2026-12-21</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://mouhac.github.io/door-waar/offres/ikd-holding-assistant-e-de-gestion-et-d-wp-concoursn-467900/</loc>
     <lastmod>2026-12-21</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
@@ -1209,6 +1293,12 @@
   <url>
     <loc>https://mouhac.github.io/door-waar/offres/senior-customer-success-manager-in-50-100-arbeitnow-senior-customer-success/</loc>
     <lastmod>2026-12-23</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://mouhac.github.io/door-waar/offres/michael-page-membre-du-conseil-d-wp-concoursn-467944/</loc>
+    <lastmod>2026-12-21</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -1237,13 +1327,13 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://mouhac.github.io/door-waar/offres/cefi-dakar-charge-e-administratif-ve-ecr-wp-concoursn-468089/</loc>
+    <loc>https://mouhac.github.io/door-waar/offres/technical-support-engineer-apac-arbeitnow-remote-technical-support/</loc>
     <lastmod>2026-12-23</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://mouhac.github.io/door-waar/offres/technical-support-engineer-apac-arbeitnow-remote-technical-support/</loc>
+    <loc>https://mouhac.github.io/door-waar/offres/cefi-dakar-charge-e-administratif-ve-ecr-wp-concoursn-468089/</loc>
     <lastmod>2026-12-23</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
@@ -1261,14 +1351,8 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://mouhac.github.io/door-waar/offres/senoptic-charge-e-de-gestion-de-l-wp-concoursn-468085/</loc>
-    <lastmod>2026-12-23</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://mouhac.github.io/door-waar/offres/stage-commercial-business-developer-jobspy-linkedin-7171384/</loc>
-    <lastmod>2026-12-23</lastmod>
+    <loc>https://mouhac.github.io/door-waar/offres/tgh-recrute-01-directeur-directrice-des-wp-concoursn-467959/</loc>
+    <lastmod>2026-12-21</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -1291,13 +1375,19 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://mouhac.github.io/door-waar/offres/head-of-verticals-client-partners-jobicy-170115/</loc>
+    <loc>https://mouhac.github.io/door-waar/offres/applied-ai-architect-jobicy-170116/</loc>
     <lastmod>2026-12-20</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://mouhac.github.io/door-waar/offres/applied-ai-architect-jobicy-170116/</loc>
+    <loc>https://mouhac.github.io/door-waar/offres/senoptic-charge-e-de-gestion-de-l-wp-concoursn-468085/</loc>
+    <lastmod>2026-12-23</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://mouhac.github.io/door-waar/offres/head-of-verticals-client-partners-jobicy-170115/</loc>
     <lastmod>2026-12-20</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
@@ -1315,18 +1405,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://mouhac.github.io/door-waar/offres/incident-response-lead-arbeitnow-remote-incident-response-lead/</loc>
-    <lastmod>2026-12-24</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://mouhac.github.io/door-waar/offres/staff-security-engineer-appsec-arbeitnow-remote-staff-security/</loc>
-    <lastmod>2026-12-20</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://mouhac.github.io/door-waar/offres/project-coordinator-jobicy-170502/</loc>
     <lastmod>2026-12-22</lastmod>
     <changefreq>weekly</changefreq>
@@ -1339,8 +1417,8 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://mouhac.github.io/door-waar/offres/content-marketing-manager-content-creator-m-arbeitnow-content-marketing-manager/</loc>
-    <lastmod>2026-12-20</lastmod>
+    <loc>https://mouhac.github.io/door-waar/offres/incident-response-lead-arbeitnow-remote-incident-response-lead/</loc>
+    <lastmod>2026-12-24</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -1351,14 +1429,20 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://mouhac.github.io/door-waar/offres/senior-product-builder-hub-arbeitnow-remote-senior-product-builder/</loc>
+    <loc>https://mouhac.github.io/door-waar/offres/stage-commercial-business-developer-jobspy-linkedin-7171384/</loc>
+    <lastmod>2026-12-23</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://mouhac.github.io/door-waar/offres/content-marketing-manager-content-creator-m-arbeitnow-content-marketing-manager/</loc>
     <lastmod>2026-12-20</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://mouhac.github.io/door-waar/offres/staff-security-engineer-agentic-arbeitnow-remote-staff-security/</loc>
-    <lastmod>2026-12-20</lastmod>
+    <loc>https://mouhac.github.io/door-waar/offres/ikd-holding-assistant-e-de-gestion-et-d-wp-concoursn-467900/</loc>
+    <lastmod>2026-12-21</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -1369,14 +1453,14 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://mouhac.github.io/door-waar/offres/financial-services-specialist-m-w-d-arbeitnow-financial-services-specialist/</loc>
-    <lastmod>2026-12-22</lastmod>
+    <loc>https://mouhac.github.io/door-waar/offres/senior-business-development-manager-jobicy-169954/</loc>
+    <lastmod>2026-12-19</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://mouhac.github.io/door-waar/offres/senior-business-development-manager-jobicy-169954/</loc>
-    <lastmod>2026-12-19</lastmod>
+    <loc>https://mouhac.github.io/door-waar/offres/staff-security-engineer-appsec-arbeitnow-remote-staff-security/</loc>
+    <lastmod>2026-12-20</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -1387,14 +1471,8 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://mouhac.github.io/door-waar/offres/mandarine-ecolodge-managers-en-hotellerie-wp-concoursn-468029/</loc>
+    <loc>https://mouhac.github.io/door-waar/offres/financial-services-specialist-m-w-d-arbeitnow-financial-services-specialist/</loc>
     <lastmod>2026-12-22</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://mouhac.github.io/door-waar/offres/enseignant-coinafrique-live-5743156/</loc>
-    <lastmod>2026-12-20</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -1411,13 +1489,19 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://mouhac.github.io/door-waar/offres/mandarine-ecolodge-personnel-de-wp-concoursn-468025/</loc>
-    <lastmod>2026-12-22</lastmod>
+    <loc>https://mouhac.github.io/door-waar/offres/senior-product-builder-hub-arbeitnow-remote-senior-product-builder/</loc>
+    <lastmod>2026-12-20</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://mouhac.github.io/door-waar/offres/mandarine-ecolodge-femmes-et-valets-de-wp-concoursn-468023/</loc>
+    <loc>https://mouhac.github.io/door-waar/offres/staff-security-engineer-agentic-arbeitnow-remote-staff-security/</loc>
+    <lastmod>2026-12-20</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://mouhac.github.io/door-waar/offres/mandarine-ecolodge-managers-en-hotellerie-wp-concoursn-468029/</loc>
     <lastmod>2026-12-22</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
@@ -1437,12 +1521,6 @@
   <url>
     <loc>https://mouhac.github.io/door-waar/offres/senior-engineering-manager-data-ai-jobicy-169893/</loc>
     <lastmod>2026-12-18</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://mouhac.github.io/door-waar/offres/senoptic-analyste-gouvernance-de-la-wp-concoursn-468011/</loc>
-    <lastmod>2026-12-22</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -1477,8 +1555,14 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://mouhac.github.io/door-waar/offres/un-etablissement-de-restauration-et-sportif-wp-concoursn-468015/</loc>
+    <loc>https://mouhac.github.io/door-waar/offres/mandarine-ecolodge-personnel-de-wp-concoursn-468025/</loc>
     <lastmod>2026-12-22</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://mouhac.github.io/door-waar/offres/enseignant-coinafrique-live-5743156/</loc>
+    <lastmod>2026-12-20</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -1507,8 +1591,8 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://mouhac.github.io/door-waar/offres/customer-success-manager-jobicy-169743/</loc>
-    <lastmod>2026-12-18</lastmod>
+    <loc>https://mouhac.github.io/door-waar/offres/mandarine-ecolodge-femmes-et-valets-de-wp-concoursn-468023/</loc>
+    <lastmod>2026-12-22</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -1519,14 +1603,26 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://mouhac.github.io/door-waar/offres/mandarine-ecolodge-responsables-d-accueil-wp-concoursn-468027/</loc>
+    <loc>https://mouhac.github.io/door-waar/offres/customer-success-manager-jobicy-169743/</loc>
+    <lastmod>2026-12-18</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://mouhac.github.io/door-waar/offres/senoptic-analyste-gouvernance-de-la-wp-concoursn-468011/</loc>
     <lastmod>2026-12-22</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://mouhac.github.io/door-waar/offres/ong-recrute-01-meal-officer-base-ambahikily-wp-concoursn-467889/</loc>
-    <lastmod>2026-12-19</lastmod>
+    <loc>https://mouhac.github.io/door-waar/offres/un-etablissement-de-restauration-et-sportif-wp-concoursn-468015/</loc>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://mouhac.github.io/door-waar/offres/mandarine-ecolodge-responsables-d-accueil-wp-concoursn-468027/</loc>
+    <lastmod>2026-12-22</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -1537,25 +1633,7 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://mouhac.github.io/door-waar/offres/hi-recrute-01-rehabilitation-specialist-wp-concoursn-467866/</loc>
-    <lastmod>2026-12-18</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://mouhac.github.io/door-waar/offres/mdm-recrute-01-psychologue-clinicien-ne-wp-concoursn-467885/</loc>
-    <lastmod>2026-12-18</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://mouhac.github.io/door-waar/offres/residence-les-embruns-recrute-01-medecin-wp-concoursn-467870/</loc>
-    <lastmod>2026-12-18</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://mouhac.github.io/door-waar/offres/iecd-recrute-01-stagiaire-assistant-e-suivi-wp-concoursn-467801/</loc>
     <lastmod>2026-12-18</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
@@ -1573,7 +1651,13 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://mouhac.github.io/door-waar/offres/hi-recruits-01-armed-violence-reduction-wp-concoursn-467789/</loc>
+    <loc>https://mouhac.github.io/door-waar/offres/ong-recrute-01-meal-officer-base-ambahikily-wp-concoursn-467889/</loc>
+    <lastmod>2026-12-19</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://mouhac.github.io/door-waar/offres/hi-recrute-01-rehabilitation-specialist-wp-concoursn-467866/</loc>
     <lastmod>2026-12-18</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
@@ -1591,13 +1675,43 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://mouhac.github.io/door-waar/offres/acina-recrute-01-responsable-administratif-wp-concoursn-468210/</loc>
-    <lastmod>2026-12-24</lastmod>
+    <loc>https://mouhac.github.io/door-waar/offres/mdm-recrute-01-psychologue-clinicien-ne-wp-concoursn-467885/</loc>
+    <lastmod>2026-12-18</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://mouhac.github.io/door-waar/offres/iecd-recrute-01-stagiaire-assistant-e-suivi-wp-concoursn-467801/</loc>
+    <lastmod>2026-12-18</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://mouhac.github.io/door-waar/offres/hi-recruits-01-armed-violence-reduction-wp-concoursn-467789/</loc>
+    <lastmod>2026-12-18</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://mouhac.github.io/door-waar/offres/charge-administratif-etudes-conceptions-et-senjob-live-165548/</loc>
+    <lastmod>2026-12-25</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://mouhac.github.io/door-waar/offres/agent-de-securite-senjob-live-165345/</loc>
+    <lastmod>2026-12-14</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://mouhac.github.io/door-waar/offres/appel-a-candidatures-men-selection-de-wp-concoursn-468206/</loc>
+    <lastmod>2026-12-24</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://mouhac.github.io/door-waar/offres/acina-recrute-01-responsable-administratif-wp-concoursn-468210/</loc>
     <lastmod>2026-12-24</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
@@ -1615,31 +1729,13 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://mouhac.github.io/door-waar/offres/clinton-health-access-initiative-chai-wp-concoursn-468162/</loc>
-    <lastmod>2026-12-24</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://mouhac.github.io/door-waar/offres/tech-lead-full-stack-rails-engineer-remotive-2069746/</loc>
     <lastmod>2026-12-14</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://mouhac.github.io/door-waar/offres/agent-de-securite-senjob-live-165345/</loc>
-    <lastmod>2026-12-14</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://mouhac.github.io/door-waar/offres/salesforce-administrator-jobicy-169515/</loc>
-    <lastmod>2026-12-17</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://mouhac.github.io/door-waar/offres/avsf-recrute-01-etudiant-e-assistant-e-wp-concoursn-467772/</loc>
     <lastmod>2026-12-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
@@ -1657,14 +1753,8 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://mouhac.github.io/door-waar/offres/crf-recrute-01-infirmier-ere-mecs-mna-wp-concoursn-467683/</loc>
-    <lastmod>2026-12-16</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://mouhac.github.io/door-waar/offres/france-terre-d-asile-recrute-01-agent-wp-concoursn-467596/</loc>
-    <lastmod>2026-12-15</lastmod>
+    <loc>https://mouhac.github.io/door-waar/offres/clinton-health-access-initiative-chai-wp-concoursn-468162/</loc>
+    <lastmod>2026-12-24</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -1675,25 +1765,49 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://mouhac.github.io/door-waar/offres/france-terre-d-asile-recrute-01-intervenant-wp-concoursn-467452/</loc>
-    <lastmod>2026-12-12</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://mouhac.github.io/door-waar/offres/mdm-recrute-01-finance-coordinator-f-m-wp-concoursn-467607/</loc>
     <lastmod>2026-12-15</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://mouhac.github.io/door-waar/offres/france-terre-d-asile-recrute-01-intervenant-wp-concoursn-467601/</loc>
-    <lastmod>2026-12-15</lastmod>
+    <loc>https://mouhac.github.io/door-waar/offres/avsf-recrute-01-etudiant-e-assistant-e-wp-concoursn-467772/</loc>
+    <lastmod>2026-12-17</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://mouhac.github.io/door-waar/offres/crf-recrute-01-infirmier-ere-mecs-mna-wp-concoursn-467683/</loc>
+    <lastmod>2026-12-16</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://mouhac.github.io/door-waar/offres/teranga-semences-recrute-01-technico-wp-concoursn-467539/</loc>
+    <lastmod>2026-12-15</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://mouhac.github.io/door-waar/offres/france-terre-d-asile-recrute-01-agent-wp-concoursn-467596/</loc>
+    <lastmod>2026-12-15</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://mouhac.github.io/door-waar/offres/cuisinier-professionnel-senjob-live-165211/</loc>
+    <lastmod>2026-12-14</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://mouhac.github.io/door-waar/offres/france-terre-d-asile-recrute-01-intervenant-wp-concoursn-467452/</loc>
+    <lastmod>2026-12-12</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://mouhac.github.io/door-waar/offres/france-terre-d-asile-recrute-01-intervenant-wp-concoursn-467601/</loc>
     <lastmod>2026-12-15</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
@@ -1707,12 +1821,6 @@
   <url>
     <loc>https://mouhac.github.io/door-waar/offres/crf-recrute-01-formateur-x-wp-concoursn-467446/</loc>
     <lastmod>2026-12-12</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://mouhac.github.io/door-waar/offres/cuisinier-professionnel-senjob-live-165211/</loc>
-    <lastmod>2026-12-14</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -1753,18 +1861,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://mouhac.github.io/door-waar/offres/apprentis-d-auteuil-recrute-01-educateur-wp-concoursn-467968/</loc>
-    <lastmod>2026-12-21</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://mouhac.github.io/door-waar/offres/dcpp-recrute-01-charge-action-plaidoyer-wp-concoursn-467966/</loc>
-    <lastmod>2026-12-21</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://mouhac.github.io/door-waar/offres/haier-recrute-01-responsable-du-service-wp-concoursn-467914/</loc>
     <lastmod>2026-12-21</lastmod>
     <changefreq>weekly</changefreq>
@@ -1777,20 +1873,14 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://mouhac.github.io/door-waar/offres/nrc-recruits-01-country-director-dr-congo-wp-concoursn-467962/</loc>
-    <lastmod>2026-12-21</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://mouhac.github.io/door-waar/offres/apprentis-d-auteuil-recrute-01-educateur-wp-concoursn-467971/</loc>
-    <lastmod>2026-12-21</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://mouhac.github.io/door-waar/offres/ai-cad-cam-iot-engineer-tinkerer-cnc-junior-arbeitnow-remote-ai-cad-cam-iot/</loc>
     <lastmod>2026-12-23</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://mouhac.github.io/door-waar/offres/nrc-recruits-01-country-director-dr-congo-wp-concoursn-467962/</loc>
+    <lastmod>2026-12-21</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -1807,13 +1897,13 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://mouhac.github.io/door-waar/offres/research-engineer-pre-training-jobicy-170928/</loc>
+    <loc>https://mouhac.github.io/door-waar/offres/research-engineer-data-and-evaluation-jobicy-170921/</loc>
     <lastmod>2026-12-23</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://mouhac.github.io/door-waar/offres/research-engineer-data-and-evaluation-jobicy-170921/</loc>
+    <loc>https://mouhac.github.io/door-waar/offres/research-engineer-pre-training-jobicy-170928/</loc>
     <lastmod>2026-12-23</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
@@ -1837,13 +1927,13 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://mouhac.github.io/door-waar/offres/process-automation-specialist-jobicy-170812/</loc>
-    <lastmod>2026-12-23</lastmod>
+    <loc>https://mouhac.github.io/door-waar/offres/apprentis-d-auteuil-recrute-01-educateur-wp-concoursn-467968/</loc>
+    <lastmod>2026-12-21</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://mouhac.github.io/door-waar/offres/mdm-recrute-01-responsable-evenements-saint-wp-concoursn-468130/</loc>
+    <loc>https://mouhac.github.io/door-waar/offres/process-automation-specialist-jobicy-170812/</loc>
     <lastmod>2026-12-23</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
@@ -1861,7 +1951,13 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://mouhac.github.io/door-waar/offres/acted-republique-centrafricaine-recrute-01-wp-concoursn-468131/</loc>
+    <loc>https://mouhac.github.io/door-waar/offres/dcpp-recrute-01-charge-action-plaidoyer-wp-concoursn-467966/</loc>
+    <lastmod>2026-12-21</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://mouhac.github.io/door-waar/offres/mdm-recrute-01-responsable-evenements-saint-wp-concoursn-468130/</loc>
     <lastmod>2026-12-23</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
@@ -1873,25 +1969,13 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://mouhac.github.io/door-waar/offres/acted-republique-centrafricaine-recrute-01-wp-concoursn-468131/</loc>
+    <lastmod>2026-12-23</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://mouhac.github.io/door-waar/offres/mdm-recruits-01-logistics-coordinator-f-m-wp-concoursn-468128/</loc>
-    <lastmod>2026-12-23</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://mouhac.github.io/door-waar/offres/auditeur-interne-senior-referent-reseau-jobspy-linkedin-7796981/</loc>
-    <lastmod>2026-12-23</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://mouhac.github.io/door-waar/offres/assistant-e-rh-et-finance-sen-jobspy-linkedin-2280316/</loc>
-    <lastmod>2026-12-23</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://mouhac.github.io/door-waar/offres/cuisinier-e-animation-d-ateliers-de-cuisine-senjob-live-165498/</loc>
     <lastmod>2026-12-23</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
@@ -1905,6 +1989,12 @@
   <url>
     <loc>https://mouhac.github.io/door-waar/offres/brand-designer-marketing-contract-jobicy-170194/</loc>
     <lastmod>2026-12-20</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://mouhac.github.io/door-waar/offres/apprentis-d-auteuil-recrute-01-educateur-wp-concoursn-467971/</loc>
+    <lastmod>2026-12-21</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -1927,8 +2017,20 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://mouhac.github.io/door-waar/offres/boulanger-avec-minimum-3-ans-d-experience-coinafrique-live-5778224/</loc>
-    <lastmod>2026-12-20</lastmod>
+    <loc>https://mouhac.github.io/door-waar/offres/auditeur-interne-senior-referent-reseau-jobspy-linkedin-7796981/</loc>
+    <lastmod>2026-12-23</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://mouhac.github.io/door-waar/offres/cuisinier-e-animation-d-ateliers-de-cuisine-senjob-live-165498/</loc>
+    <lastmod>2026-12-23</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://mouhac.github.io/door-waar/offres/assistant-e-rh-et-finance-sen-jobspy-linkedin-2280316/</loc>
+    <lastmod>2026-12-23</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -1939,7 +2041,7 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://mouhac.github.io/door-waar/offres/menage-et-nounou-coinafrique-live-5754506/</loc>
+    <loc>https://mouhac.github.io/door-waar/offres/boulanger-avec-minimum-3-ans-d-experience-coinafrique-live-5778224/</loc>
     <lastmod>2026-12-20</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
@@ -1951,43 +2053,31 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://mouhac.github.io/door-waar/offres/cuisine-menage-et-linge-coinafrique-live-5742370/</loc>
-    <lastmod>2026-12-20</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://mouhac.github.io/door-waar/offres/offre-d-emplo-menage-repassage-habits-d-un-coinafrique-live-5778216/</loc>
-    <lastmod>2026-12-20</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://mouhac.github.io/door-waar/offres/commerciaux-terrains-coinafrique-live-5584336/</loc>
-    <lastmod>2026-12-20</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://mouhac.github.io/door-waar/offres/senior-java-test-automation-engineer-m-f-d-jobicy-170504/</loc>
     <lastmod>2026-12-22</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://mouhac.github.io/door-waar/offres/technical-account-manager-i-jobicy-170432/</loc>
-    <lastmod>2026-12-22</lastmod>
+    <loc>https://mouhac.github.io/door-waar/offres/cuisine-menage-et-linge-coinafrique-live-5742370/</loc>
+    <lastmod>2026-12-20</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://mouhac.github.io/door-waar/offres/boucher-experimente-coinafrique-live-5736828/</loc>
+    <loc>https://mouhac.github.io/door-waar/offres/menage-et-nounou-coinafrique-live-5754506/</loc>
     <lastmod>2026-12-20</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://mouhac.github.io/door-waar/offres/sales-engineer-iii-jobicy-170424/</loc>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://mouhac.github.io/door-waar/offres/technical-account-manager-i-jobicy-170432/</loc>
     <lastmod>2026-12-22</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
@@ -2011,7 +2101,7 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://mouhac.github.io/door-waar/offres/agent-analyste-aml-coinafrique-live-5753024/</loc>
+    <loc>https://mouhac.github.io/door-waar/offres/offre-d-emplo-menage-repassage-habits-d-un-coinafrique-live-5778216/</loc>
     <lastmod>2026-12-20</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
@@ -2035,6 +2125,12 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://mouhac.github.io/door-waar/offres/commerciaux-terrains-coinafrique-live-5584336/</loc>
+    <lastmod>2026-12-20</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://mouhac.github.io/door-waar/offres/enterprise-account-executive-emea-arbeitnow-remote-enterprise-account/</loc>
     <lastmod>2026-12-22</lastmod>
     <changefreq>weekly</changefreq>
@@ -2043,18 +2139,6 @@
   <url>
     <loc>https://mouhac.github.io/door-waar/offres/senior-data-engineer-modern-data-platform-arbeitnow-senior-data-engineer-modern/</loc>
     <lastmod>2026-12-22</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://mouhac.github.io/door-waar/offres/secretaire-experimentee-coinafrique-live-5736707/</loc>
-    <lastmod>2026-12-20</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://mouhac.github.io/door-waar/offres/nettoyage-et-cuisine-coinafrique-live-5742237/</loc>
-    <lastmod>2026-12-20</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -2071,14 +2155,14 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://mouhac.github.io/door-waar/offres/assistante-commerciale-experimentee-coinafrique-live-5600349/</loc>
+    <loc>https://mouhac.github.io/door-waar/offres/boucher-experimente-coinafrique-live-5736828/</loc>
     <lastmod>2026-12-20</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://mouhac.github.io/door-waar/offres/senior-software-engineer-mobile-jobicy-170043/</loc>
-    <lastmod>2026-12-19</lastmod>
+    <loc>https://mouhac.github.io/door-waar/offres/agent-analyste-aml-coinafrique-live-5753024/</loc>
+    <lastmod>2026-12-20</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -2089,8 +2173,8 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://mouhac.github.io/door-waar/offres/cauridor-recrute-01-responsable-senior-du-wp-concoursn-468050/</loc>
-    <lastmod>2026-12-22</lastmod>
+    <loc>https://mouhac.github.io/door-waar/offres/senior-software-engineer-mobile-jobicy-170043/</loc>
+    <lastmod>2026-12-19</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -2107,8 +2191,26 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://mouhac.github.io/door-waar/offres/principal-data-analyst-jobicy-169750/</loc>
-    <lastmod>2026-12-18</lastmod>
+    <loc>https://mouhac.github.io/door-waar/offres/nettoyage-et-cuisine-coinafrique-live-5742237/</loc>
+    <lastmod>2026-12-20</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://mouhac.github.io/door-waar/offres/secretaire-experimentee-coinafrique-live-5736707/</loc>
+    <lastmod>2026-12-20</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://mouhac.github.io/door-waar/offres/assistante-commerciale-experimentee-coinafrique-live-5600349/</loc>
+    <lastmod>2026-12-20</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://mouhac.github.io/door-waar/offres/cauridor-recrute-01-responsable-senior-du-wp-concoursn-468050/</loc>
+    <lastmod>2026-12-22</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -2121,6 +2223,12 @@
   <url>
     <loc>https://mouhac.github.io/door-waar/offres/cauridor-recrute-01-directeur-trice-de-la-wp-concoursn-468048/</loc>
     <lastmod>2026-12-22</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://mouhac.github.io/door-waar/offres/principal-data-analyst-jobicy-169750/</loc>
+    <lastmod>2026-12-18</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -2149,14 +2257,14 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://mouhac.github.io/door-waar/offres/msf-recrute-01-charge-e-rh-talent-wp-concoursn-467887/</loc>
-    <lastmod>2026-12-19</lastmod>
+    <loc>https://mouhac.github.io/door-waar/offres/bibliotheques-sans-frontieres-bsf-wp-concoursn-467804/</loc>
+    <lastmod>2026-12-18</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://mouhac.github.io/door-waar/offres/bibliotheques-sans-frontieres-bsf-wp-concoursn-467804/</loc>
-    <lastmod>2026-12-18</lastmod>
+    <loc>https://mouhac.github.io/door-waar/offres/msf-recrute-01-charge-e-rh-talent-wp-concoursn-467887/</loc>
+    <lastmod>2026-12-19</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -2167,19 +2275,103 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://mouhac.github.io/door-waar/offres/comptable-senior-senior-accountant-senjob-live-165534/</loc>
+    <lastmod>2026-12-25</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://mouhac.github.io/door-waar/offres/receptionniste-spa-senjob-live-165547/</loc>
+    <lastmod>2026-12-25</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://mouhac.github.io/door-waar/offres/cadre-superieur-en-comptabilite-generale-senjob-live-165556/</loc>
+    <lastmod>2026-12-25</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://mouhac.github.io/door-waar/offres/jardinier-confirme-technicien-horticole-senjob-live-165523/</loc>
+    <lastmod>2026-12-25</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://mouhac.github.io/door-waar/offres/chef-comptable-senjob-live-165533/</loc>
+    <lastmod>2026-12-25</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://mouhac.github.io/door-waar/offres/cadre-superieur-en-informatique-senjob-live-165554/</loc>
+    <lastmod>2026-12-25</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://mouhac.github.io/door-waar/offres/cadre-superieur-en-comptabilite-analytique-senjob-live-165555/</loc>
+    <lastmod>2026-12-25</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://mouhac.github.io/door-waar/offres/managers-en-hotellerie-senjob-live-165530/</loc>
+    <lastmod>2026-12-25</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://mouhac.github.io/door-waar/offres/specialiste-en-gestion-de-projets-senjob-live-165506/</loc>
+    <lastmod>2026-12-25</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://mouhac.github.io/door-waar/offres/directeur-trice-de-la-planification-et-de-l-senjob-live-165535/</loc>
+    <lastmod>2026-12-25</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://mouhac.github.io/door-waar/offres/personnel-de-restauration-senjob-live-165528/</loc>
+    <lastmod>2026-12-25</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://mouhac.github.io/door-waar/offres/manager-hse-senjob-live-165414/</loc>
+    <lastmod>2026-12-25</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://mouhac.github.io/door-waar/offres/responsables-d-accueil-senjob-live-165529/</loc>
+    <lastmod>2026-12-25</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://mouhac.github.io/door-waar/offres/social-network-marketing-manager-senjob-live-165539/</loc>
+    <lastmod>2026-12-25</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://mouhac.github.io/door-waar/offres/et-de-partenariat-coinafrique-live-6125338/</loc>
     <lastmod>2026-12-25</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://mouhac.github.io/door-waar/offres/offre-de-partenariat-coinafrique-live-6115850/</loc>
+    <loc>https://mouhac.github.io/door-waar/offres/chauffeur-yangoo-coinafrique-live-6117747/</loc>
     <lastmod>2026-12-25</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://mouhac.github.io/door-waar/offres/chauffeur-yangoo-coinafrique-live-6117747/</loc>
+    <loc>https://mouhac.github.io/door-waar/offres/offre-de-partenariat-coinafrique-live-6115850/</loc>
     <lastmod>2026-12-25</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
@@ -2233,37 +2425,13 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://mouhac.github.io/door-waar/offres/corpsafrica-recrute-01-assistant-executif-wp-concoursn-468158/</loc>
-    <lastmod>2026-12-24</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://mouhac.github.io/door-waar/offres/wave-recrute-01-superviseur-territorial-wp-concoursn-468151/</loc>
-    <lastmod>2026-12-24</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://mouhac.github.io/door-waar/offres/sales-manager-apac-jobicy-171332/</loc>
+    <loc>https://mouhac.github.io/door-waar/offres/director-of-workforce-transformation-jobicy-171470/</loc>
     <lastmod>2026-12-25</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://mouhac.github.io/door-waar/offres/senior-growth-engineer-acquisitions-jobicy-171326/</loc>
-    <lastmod>2026-12-25</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://mouhac.github.io/door-waar/offres/product-director-jobicy-171322/</loc>
-    <lastmod>2026-12-25</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://mouhac.github.io/door-waar/offres/senior-solutions-analyst-performance-jobicy-171323/</loc>
+    <loc>https://mouhac.github.io/door-waar/offres/business-analyst-workforce-development-jobicy-171466/</loc>
     <lastmod>2026-12-25</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
@@ -2287,19 +2455,43 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://mouhac.github.io/door-waar/offres/ong-raes-conseiller-technique-centre-de-wp-concoursn-467744/</loc>
-    <lastmod>2026-12-17</lastmod>
+    <loc>https://mouhac.github.io/door-waar/offres/senior-growth-engineer-acquisitions-jobicy-171326/</loc>
+    <lastmod>2026-12-25</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://mouhac.github.io/door-waar/offres/sales-manager-apac-jobicy-171332/</loc>
+    <lastmod>2026-12-25</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://mouhac.github.io/door-waar/offres/product-director-jobicy-171322/</loc>
+    <lastmod>2026-12-25</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://mouhac.github.io/door-waar/offres/senior-solutions-analyst-performance-jobicy-171323/</loc>
+    <lastmod>2026-12-25</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://mouhac.github.io/door-waar/offres/corpsafrica-recrute-01-assistant-executif-wp-concoursn-468158/</loc>
+    <lastmod>2026-12-24</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://mouhac.github.io/door-waar/offres/wave-recrute-01-superviseur-territorial-wp-concoursn-468151/</loc>
+    <lastmod>2026-12-24</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://mouhac.github.io/door-waar/offres/atd-quart-monde-recrute-01-stagiaire-charge-wp-concoursn-467780/</loc>
-    <lastmod>2026-12-17</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://mouhac.github.io/door-waar/offres/lateef-entreprise-machiniste-specialise-wp-concoursn-467740/</loc>
     <lastmod>2026-12-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
@@ -2311,31 +2503,7 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://mouhac.github.io/door-waar/offres/ambassade-des-etats-unis-au-senegal-recrute-wp-concoursn-467722/</loc>
-    <lastmod>2026-12-17</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://mouhac.github.io/door-waar/offres/superviseur-e-des-ventes-indirectes-et-des-senjob-live-165519/</loc>
-    <lastmod>2026-12-24</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://mouhac.github.io/door-waar/offres/directeur-trice-de-la-planification-et-de-l-senjob-live-165535/</loc>
-    <lastmod>2026-12-24</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://mouhac.github.io/door-waar/offres/receptionniste-spa-senjob-live-165547/</loc>
-    <lastmod>2026-12-24</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://mouhac.github.io/door-waar/offres/jardinier-confirme-technicien-horticole-senjob-live-165523/</loc>
     <lastmod>2026-12-24</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
@@ -2347,49 +2515,7 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://mouhac.github.io/door-waar/offres/social-network-marketing-manager-senjob-live-165539/</loc>
-    <lastmod>2026-12-24</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://mouhac.github.io/door-waar/offres/comptable-senior-senior-accountant-senjob-live-165534/</loc>
-    <lastmod>2026-12-24</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://mouhac.github.io/door-waar/offres/managers-en-hotellerie-senjob-live-165530/</loc>
-    <lastmod>2026-12-24</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://mouhac.github.io/door-waar/offres/specialiste-en-gestion-de-projets-senjob-live-165506/</loc>
-    <lastmod>2026-12-24</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://mouhac.github.io/door-waar/offres/personnel-de-restauration-senjob-live-165528/</loc>
-    <lastmod>2026-12-24</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://mouhac.github.io/door-waar/offres/chef-comptable-senjob-live-165533/</loc>
-    <lastmod>2026-12-24</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://mouhac.github.io/door-waar/offres/analyste-gouvernance-de-la-facturation-it-senjob-live-165521/</loc>
-    <lastmod>2026-12-24</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://mouhac.github.io/door-waar/offres/specialiste-commercial-e-senjob-live-165516/</loc>
     <lastmod>2026-12-24</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
@@ -2407,7 +2533,7 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://mouhac.github.io/door-waar/offres/directeur-trice-de-l-acquisition-et-de-la-senjob-live-165505/</loc>
+    <loc>https://mouhac.github.io/door-waar/offres/specialiste-commercial-e-senjob-live-165516/</loc>
     <lastmod>2026-12-24</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
@@ -2419,14 +2545,38 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://mouhac.github.io/door-waar/offres/manager-hse-senjob-live-165414/</loc>
+    <loc>https://mouhac.github.io/door-waar/offres/ong-raes-conseiller-technique-centre-de-wp-concoursn-467744/</loc>
+    <lastmod>2026-12-17</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://mouhac.github.io/door-waar/offres/lateef-entreprise-machiniste-specialise-wp-concoursn-467740/</loc>
+    <lastmod>2026-12-17</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://mouhac.github.io/door-waar/offres/directeur-trice-de-l-acquisition-et-de-la-senjob-live-165505/</loc>
     <lastmod>2026-12-24</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://mouhac.github.io/door-waar/offres/ambassade-des-etats-unis-au-senegal-recrute-wp-concoursn-467722/</loc>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://mouhac.github.io/door-waar/offres/charge-de-communication-community-manager-jobspy-linkedin-5725226/</loc>
     <lastmod>2026-12-24</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://mouhac.github.io/door-waar/offres/agent-commercial-senior-junior-jobspy-linkedin-7549578/</loc>
+    <lastmod>2026-12-25</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -2443,19 +2593,13 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://mouhac.github.io/door-waar/offres/compliance-program-manager-jobicy-170305/</loc>
-    <lastmod>2026-12-21</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://mouhac.github.io/door-waar/offres/team-lead-talent-acquisition-m-f-d-arbeitnow-remote-team-lead-talent/</loc>
     <lastmod>2026-12-21</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://mouhac.github.io/door-waar/offres/product-counsel-jobicy-170299/</loc>
+    <loc>https://mouhac.github.io/door-waar/offres/compliance-program-manager-jobicy-170305/</loc>
     <lastmod>2026-12-21</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
@@ -2467,7 +2611,13 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://mouhac.github.io/door-waar/offres/senior-observability-architect-uk-remote-jobicy-170267/</loc>
+    <loc>https://mouhac.github.io/door-waar/offres/senior-it-recruiter-m-w-d-arbeitnow-remote-senior-it-recruiter/</loc>
+    <lastmod>2026-12-21</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://mouhac.github.io/door-waar/offres/product-counsel-jobicy-170299/</loc>
     <lastmod>2026-12-21</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
@@ -2479,13 +2629,7 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://mouhac.github.io/door-waar/offres/senior-it-recruiter-m-w-d-arbeitnow-remote-senior-it-recruiter/</loc>
-    <lastmod>2026-12-21</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://mouhac.github.io/door-waar/offres/tony-blair-institute-recrute-01-wp-concoursn-467925/</loc>
+    <loc>https://mouhac.github.io/door-waar/offres/senior-observability-architect-uk-remote-jobicy-170267/</loc>
     <lastmod>2026-12-21</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
@@ -2527,6 +2671,12 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://mouhac.github.io/door-waar/offres/tony-blair-institute-recrute-01-wp-concoursn-467925/</loc>
+    <lastmod>2026-12-21</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://mouhac.github.io/door-waar/offres/customer-service-representative-remotive-2091171/</loc>
     <lastmod>2026-12-11</lastmod>
     <changefreq>weekly</changefreq>
@@ -2539,13 +2689,13 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://mouhac.github.io/door-waar/offres/large-enterprise-account-executive-jobicy-169519/</loc>
+    <loc>https://mouhac.github.io/door-waar/offres/automation-engineer-jobicy-169517/</loc>
     <lastmod>2026-12-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://mouhac.github.io/door-waar/offres/automation-engineer-jobicy-169517/</loc>
+    <loc>https://mouhac.github.io/door-waar/offres/large-enterprise-account-executive-jobicy-169519/</loc>
     <lastmod>2026-12-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
@@ -2553,156 +2703,6 @@
   <url>
     <loc>https://mouhac.github.io/door-waar/offres/staff-software-engineer-cloud-platform-jobicy-169660/</loc>
     <lastmod>2026-12-17</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://mouhac.github.io/door-waar/offres/devops-engineer-m-f-d-cloud-kubernetes-arbeitnow-devops-engineer-cloud/</loc>
-    <lastmod>2026-12-17</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://mouhac.github.io/door-waar/offres/klaviyo-account-manager-d-w-m-e-mail-sms-arbeitnow-klaviyo-account-manager-e/</loc>
-    <lastmod>2026-12-17</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://mouhac.github.io/door-waar/offres/senior-account-executive-m-w-d-saas-arbeitnow-remote-senior-account/</loc>
-    <lastmod>2026-12-17</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://mouhac.github.io/door-waar/offres/senior-application-security-engineer-all-arbeitnow-remote-senior-application/</loc>
-    <lastmod>2026-12-17</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://mouhac.github.io/door-waar/offres/saas-senior-vertriebsmanager-b2b-m-w-d-50-arbeitnow-remote-saas-senior/</loc>
-    <lastmod>2026-12-17</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://mouhac.github.io/door-waar/offres/director-product-marketing-management-jobicy-169512/</loc>
-    <lastmod>2026-12-17</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://mouhac.github.io/door-waar/offres/technical-account-manager-dach-arbeitnow-remote-technical-account/</loc>
-    <lastmod>2026-12-17</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://mouhac.github.io/door-waar/offres/senior-software-engineer-agentic-customer-jobicy-169658/</loc>
-    <lastmod>2026-12-17</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://mouhac.github.io/door-waar/offres/e-commerce-performance-marketing-manager-m-arbeitnow-e-commerce-performance/</loc>
-    <lastmod>2026-12-17</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://mouhac.github.io/door-waar/offres/sr-product-marketing-manager-jobicy-169659/</loc>
-    <lastmod>2026-12-17</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://mouhac.github.io/door-waar/offres/la-giz-recrute-01-conseiller-ere-en-finance-wp-concoursn-467698/</loc>
-    <lastmod>2026-12-17</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://mouhac.github.io/door-waar/offres/help-logistics-recrute-01-supply-chain-wp-concoursn-467730/</loc>
-    <lastmod>2026-12-17</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://mouhac.github.io/door-waar/offres/software-engineer-observability-logging-jobicy-168288/</loc>
-    <lastmod>2026-12-10</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://mouhac.github.io/door-waar/offres/sif-recrute-01-assistant-du-directeur-dpoi-wp-concoursn-467778/</loc>
-    <lastmod>2026-12-17</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://mouhac.github.io/door-waar/offres/senior-finance-engineer-arbeitnow-remote-senior-finance/</loc>
-    <lastmod>2026-12-10</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://mouhac.github.io/door-waar/offres/gie-rabalma-charge-e-de-marketing-digital-wp-concoursn-467719/</loc>
-    <lastmod>2026-12-17</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://mouhac.github.io/door-waar/offres/ai-native-account-executive-compute-arbeitnow-remote-ai-native-account/</loc>
-    <lastmod>2026-12-10</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://mouhac.github.io/door-waar/offres/gtm-engineer-jobicy-168283/</loc>
-    <lastmod>2026-12-10</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://mouhac.github.io/door-waar/offres/terrou-bi-resort-06-employes-d-etage-wp-concoursn-467736/</loc>
-    <lastmod>2026-12-17</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://mouhac.github.io/door-waar/offres/france-terre-d-asile-recrute-01-chef-de-wp-concoursn-467327/</loc>
-    <lastmod>2026-12-10</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://mouhac.github.io/door-waar/offres/dakar-dem-dikk-cadre-superieur-en-wp-concoursn-468073/</loc>
-    <lastmod>2026-12-23</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://mouhac.github.io/door-waar/offres/lead-architekt-platform-engineer-m-w-d-arbeitnow-remote-lead-architekt/</loc>
-    <lastmod>2026-12-21</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://mouhac.github.io/door-waar/offres/personaler-m-w-d-fur-die-eisenbahn-gesucht-arbeitnow-personaler-fur-die-eisenbahn/</loc>
-    <lastmod>2026-12-21</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://mouhac.github.io/door-waar/offres/werkstudent-m-w-d-finance-beratung-arbeitnow-remote-werkstudent-finance/</loc>
-    <lastmod>2026-12-21</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://mouhac.github.io/door-waar/offres/enterprise-account-executive-fr-bnl-se-m-f-x-arbeitnow-remote-enterprise-account/</loc>
-    <lastmod>2026-12-21</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
