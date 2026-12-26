@@ -6,7 +6,7 @@
     <atom:link href="https://mouhac.github.io/door-waar/feed.xml" rel="self" type="application/rss+xml" />
     <description>Flux RSS gratuit des dernières offres vérifiées au Sénégal (Dakar) et en télétravail international, agrégées par Door Waar.</description>
     <language>fr-sn</language>
-    <lastBuildDate>Sat, 26 Dec 2026 12:05:00 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 26 Dec 2026 21:13:02 GMT</lastBuildDate>
     <item>
       <title>Coursiers livreurs- Dakar - moto fourni — Entreprise De Livraison (Medina, Dakar, Sénégal)</title>
       <link>https://mouhac.github.io/door-waar/offres/coursiers-livreurs-dakar-moto-fourni-coinafrique-live-6071710/</link>
@@ -107,13 +107,13 @@
       <description>Cherche une personne passionnée par la couture. stage de 3 mois et plus si confirmee. habitant les alentours de yoof .</description>
     </item>
     <item>
-      <title>Senior Product Manager, Federal — Armada (USA)</title>
-      <link>https://mouhac.github.io/door-waar/offres/senior-product-manager-federal-jobicy-171785/</link>
-      <guid isPermaLink="true">https://mouhac.github.io/door-waar/offres/senior-product-manager-federal-jobicy-171785/</guid>
+      <title>Calendrier Officiel 2027 : Examens, Concours Professionnels et Certifications au Sénégal (Session 2027) — Entreprise via Concoursn (Dakar, Sénégal)</title>
+      <link>https://mouhac.github.io/door-waar/offres/calendrier-officiel-2027-examens-concours-wp-concoursn-468245/</link>
+      <guid isPermaLink="true">https://mouhac.github.io/door-waar/offres/calendrier-officiel-2027-examens-concours-wp-concoursn-468245/</guid>
       <pubDate>Sat, 26 Dec 2026 00:00:00 GMT</pubDate>
-      <category>Jobicy</category>
-      <category>services-polyvalent</category>
-      <description>Armada recrute un(e) Senior Product Manager, Federal (en 100% télétravail, Full-Time). Compétences clés repérées : Services, Sécurité &amp; Polyvalent. Profil orienté compétences pratiques et expérience terrain bienvenu.</description>
+      <category>Concoursn</category>
+      <category>btp-artisanat</category>
+      <description>Le Ministère de la Formation Professionnelle, de l&apos;Apprentissage et de l&apos;Insertion (MFPAI), à travers la Direction des Examens et Concours (DECPC), publie la programmation officielle des examens, concours professionnels et certifications pour la session 2027 .</description>
     </item>
     <item>
       <title>Billing Engineer — Tailscale (USA)</title>
@@ -125,6 +125,15 @@
       <description>Thank you for considering Tailscale . If this job description resonates with you, please apply. Frequently cited statistics show that people who identify with historically marginalized groups are likely to apply to jobs only if they meet 100% of the qualifications.</description>
     </item>
     <item>
+      <title>Senior Product Manager, Federal — Armada (USA)</title>
+      <link>https://mouhac.github.io/door-waar/offres/senior-product-manager-federal-jobicy-171785/</link>
+      <guid isPermaLink="true">https://mouhac.github.io/door-waar/offres/senior-product-manager-federal-jobicy-171785/</guid>
+      <pubDate>Sat, 26 Dec 2026 00:00:00 GMT</pubDate>
+      <category>Jobicy</category>
+      <category>services-polyvalent</category>
+      <description>Armada recrute un(e) Senior Product Manager, Federal (en 100% télétravail, Full-Time). Compétences clés repérées : Services, Sécurité &amp; Polyvalent. Profil orienté compétences pratiques et expérience terrain bienvenu.</description>
+    </item>
+    <item>
       <title>Product Manager, ZoneProcure — Zone &amp;#038; Co (USA)</title>
       <link>https://mouhac.github.io/door-waar/offres/product-manager-zoneprocure-jobicy-171781/</link>
       <guid isPermaLink="true">https://mouhac.github.io/door-waar/offres/product-manager-zoneprocure-jobicy-171781/</guid>
@@ -132,15 +141,6 @@
       <category>Jobicy</category>
       <category>services-polyvalent</category>
       <description>Zone &amp; Company Software Consulting LLC (“Zone”) is the ERP-native AI platform for financial operations, purpose-built for organizations running on Oracle NetSuite.</description>
-    </item>
-    <item>
-      <title>Longevity Physician (MD/DO) — Lifeforce (USA)</title>
-      <link>https://mouhac.github.io/door-waar/offres/longevity-physician-md-do-jobicy-171779/</link>
-      <guid isPermaLink="true">https://mouhac.github.io/door-waar/offres/longevity-physician-md-do-jobicy-171779/</guid>
-      <pubDate>Sat, 26 Dec 2026 00:00:00 GMT</pubDate>
-      <category>Jobicy</category>
-      <category>services-polyvalent</category>
-      <description>JOIN THE WORLD LEADER IN LONGEVITY MEDICINE We are in the early stages of a generational shift in how people approach their health. No longer satisfied with the reactive, fragmented care offered by the traditional healthcare system, millions of people are taking a more proactive approach.</description>
     </item>
     <item>
       <title>Software Engineer Intern — ShopBack (USA)</title>
@@ -152,6 +152,15 @@
       <description>Our Journey The ShopBack Group is Asia-Pacific&apos;s leading shopping and rewards platform, trusted by over 20 million active members across 13 markets, including Germany and the United States.</description>
     </item>
     <item>
+      <title>Longevity Physician (MD/DO) — Lifeforce (USA)</title>
+      <link>https://mouhac.github.io/door-waar/offres/longevity-physician-md-do-jobicy-171779/</link>
+      <guid isPermaLink="true">https://mouhac.github.io/door-waar/offres/longevity-physician-md-do-jobicy-171779/</guid>
+      <pubDate>Sat, 26 Dec 2026 00:00:00 GMT</pubDate>
+      <category>Jobicy</category>
+      <category>services-polyvalent</category>
+      <description>JOIN THE WORLD LEADER IN LONGEVITY MEDICINE We are in the early stages of a generational shift in how people approach their health. No longer satisfied with the reactive, fragmented care offered by the traditional healthcare system, millions of people are taking a more proactive approach.</description>
+    </item>
+    <item>
       <title>Senior Program Manager, Hardware Engineering — iFIT (USA)</title>
       <link>https://mouhac.github.io/door-waar/offres/senior-program-manager-hardware-engineering-jobicy-171684/</link>
       <guid isPermaLink="true">https://mouhac.github.io/door-waar/offres/senior-program-manager-hardware-engineering-jobicy-171684/</guid>
@@ -159,15 +168,6 @@
       <category>Jobicy</category>
       <category>services-polyvalent</category>
       <description>iFIT ’s vision is to create the world&apos;s most holistic health and fitness platform, integrating all elements of health - physical fitness, mental health, nutrition and active recovery - into a seamless interactive experience.</description>
-    </item>
-    <item>
-      <title>Solutions Consultant — Rillet (USA)</title>
-      <link>https://mouhac.github.io/door-waar/offres/solutions-consultant-jobicy-171681/</link>
-      <guid isPermaLink="true">https://mouhac.github.io/door-waar/offres/solutions-consultant-jobicy-171681/</guid>
-      <pubDate>Sat, 26 Dec 2026 00:00:00 GMT</pubDate>
-      <category>Jobicy</category>
-      <category>services-polyvalent</category>
-      <description>What We Do Rillet serves accounting and finance teams, the financial brains of their companies. Our job is to help them run the numbers with impossible speed, accuracy, and insight. Rillet is the Agentic ERP built for modern finance teams.</description>
     </item>
     <item>
       <title>Account Executive — Rillet (USA)</title>
@@ -182,6 +182,15 @@
       <title>Deployment Lead - Accounting Solutions — Rillet (USA)</title>
       <link>https://mouhac.github.io/door-waar/offres/deployment-lead-accounting-solutions-jobicy-171677/</link>
       <guid isPermaLink="true">https://mouhac.github.io/door-waar/offres/deployment-lead-accounting-solutions-jobicy-171677/</guid>
+      <pubDate>Sat, 26 Dec 2026 00:00:00 GMT</pubDate>
+      <category>Jobicy</category>
+      <category>services-polyvalent</category>
+      <description>What We Do Rillet serves accounting and finance teams, the financial brains of their companies. Our job is to help them run the numbers with impossible speed, accuracy, and insight. Rillet is the Agentic ERP built for modern finance teams.</description>
+    </item>
+    <item>
+      <title>Solutions Consultant — Rillet (USA)</title>
+      <link>https://mouhac.github.io/door-waar/offres/solutions-consultant-jobicy-171681/</link>
+      <guid isPermaLink="true">https://mouhac.github.io/door-waar/offres/solutions-consultant-jobicy-171681/</guid>
       <pubDate>Sat, 26 Dec 2026 00:00:00 GMT</pubDate>
       <category>Jobicy</category>
       <category>services-polyvalent</category>
@@ -297,6 +306,51 @@
       <description>Sk alu sarl est une entreprise spécialisée dans la menuiserie aluminium, pour renforcer notre équipe et soutenir notre croissance, nous recrutons un chargé d&apos;affaires menuiserie h/f.1. développement commercial gérer et développer un portefeuille clients (particuliers, promoteurs, entreprises, architectes).</description>
     </item>
     <item>
+      <title>Senior Technical Project Manager - VPC — Nebius (Europe)</title>
+      <link>https://mouhac.github.io/door-waar/offres/senior-technical-project-manager-vpc-jobicy-171911/</link>
+      <guid isPermaLink="true">https://mouhac.github.io/door-waar/offres/senior-technical-project-manager-vpc-jobicy-171911/</guid>
+      <pubDate>Sat, 26 Dec 2026 00:00:00 GMT</pubDate>
+      <category>Jobicy</category>
+      <category>services-polyvalent</category>
+      <description>About Nebius : Nebius is leading a new era in cloud infrastructure for the global AI economy.</description>
+    </item>
+    <item>
+      <title>Senior Technical Project Manager - Token Factory — Nebius (Europe)</title>
+      <link>https://mouhac.github.io/door-waar/offres/senior-technical-project-manager-token-jobicy-171910/</link>
+      <guid isPermaLink="true">https://mouhac.github.io/door-waar/offres/senior-technical-project-manager-token-jobicy-171910/</guid>
+      <pubDate>Sat, 26 Dec 2026 00:00:00 GMT</pubDate>
+      <category>Jobicy</category>
+      <category>services-polyvalent</category>
+      <description>About Nebius : Nebius is leading a new era in cloud infrastructure for the global AI economy.</description>
+    </item>
+    <item>
+      <title>Senior Technical Project Manager (Base Infra) — Nebius (Europe)</title>
+      <link>https://mouhac.github.io/door-waar/offres/senior-technical-project-manager-base-infra-jobicy-171909/</link>
+      <guid isPermaLink="true">https://mouhac.github.io/door-waar/offres/senior-technical-project-manager-base-infra-jobicy-171909/</guid>
+      <pubDate>Sat, 26 Dec 2026 00:00:00 GMT</pubDate>
+      <category>Jobicy</category>
+      <category>services-polyvalent</category>
+      <description>About Nebius : Nebius is leading a new era in cloud infrastructure for the global AI economy.</description>
+    </item>
+    <item>
+      <title>Senior/Staff Site Reliability Engineer (Server Infrastructure) — Nebius (Czechia, Finland, Germany, Netherlands, UK)</title>
+      <link>https://mouhac.github.io/door-waar/offres/senior-staff-site-reliability-engineer-jobicy-171906/</link>
+      <guid isPermaLink="true">https://mouhac.github.io/door-waar/offres/senior-staff-site-reliability-engineer-jobicy-171906/</guid>
+      <pubDate>Sat, 26 Dec 2026 00:00:00 GMT</pubDate>
+      <category>Jobicy</category>
+      <category>services-polyvalent</category>
+      <description>About Nebius : Nebius is leading a new era in cloud infrastructure for the global AI economy.</description>
+    </item>
+    <item>
+      <title>Senior IT Recruiter (m/w/d) — virtual7 GmbH (Homeoffice (Remote))</title>
+      <link>https://mouhac.github.io/door-waar/offres/senior-it-recruiter-m-w-d-arbeitnow-remote-senior-it-recruiter/</link>
+      <guid isPermaLink="true">https://mouhac.github.io/door-waar/offres/senior-it-recruiter-m-w-d-arbeitnow-remote-senior-it-recruiter/</guid>
+      <pubDate>Sat, 26 Dec 2026 00:00:00 GMT</pubDate>
+      <category>Arbeitnow</category>
+      <category>services-polyvalent</category>
+      <description>Als IT-Dienstleister treiben wir die Digitalisierung des öffentlichen Sektors voran und schaffen echten Mehrwert für Millionen Menschen in Deutschland. Wir können vieles richtig gut, aber eben noch nicht alles.</description>
+    </item>
+    <item>
       <title>Underwriter, Mortgages — Neo Financial (Canada)</title>
       <link>https://mouhac.github.io/door-waar/offres/underwriter-mortgages-jobicy-171782/</link>
       <guid isPermaLink="true">https://mouhac.github.io/door-waar/offres/underwriter-mortgages-jobicy-171782/</guid>
@@ -313,15 +367,6 @@
       <category>Jobicy</category>
       <category>services-polyvalent</category>
       <description>We&apos;re seeking a strategic, driven, and innovative Executive Director for Ambulatory to help build the zero-to-one sales motion for Regard . They will report directly to the VP of Outpatient and work closely with the VP Sales, CEO, and President.</description>
-    </item>
-    <item>
-      <title>Senior IT Recruiter (m/w/d) — virtual7 GmbH (Homeoffice (Remote))</title>
-      <link>https://mouhac.github.io/door-waar/offres/senior-it-recruiter-m-w-d-arbeitnow-remote-senior-it-recruiter/</link>
-      <guid isPermaLink="true">https://mouhac.github.io/door-waar/offres/senior-it-recruiter-m-w-d-arbeitnow-remote-senior-it-recruiter/</guid>
-      <pubDate>Sat, 26 Dec 2026 00:00:00 GMT</pubDate>
-      <category>Arbeitnow</category>
-      <category>services-polyvalent</category>
-      <description>Als IT-Dienstleister treiben wir die Digitalisierung des öffentlichen Sektors voran und schaffen echten Mehrwert für Millionen Menschen in Deutschland. Wir können vieles richtig gut, aber eben noch nicht alles.</description>
     </item>
     <item>
       <title>Recrutement agent de nettoyage — Annonceur CoinAfrique (Mermoz-Sacré Coeur, Dakar, Sénégal)</title>
@@ -369,15 +414,6 @@
       <description>Type d&apos;emploi contrat configuration du travail télécommande responsabilités votre mission _ exécution des commandes via la plate-forme ~rechercher de nouveaux partenaire. exigences et compétences maîtrise des réseau sociaux (whatsapp, facebook, tiktok...).</description>
     </item>
     <item>
-      <title>Chauffeur yango — Annonceur CoinAfrique (Medina, Dakar, Sénégal)</title>
-      <link>https://mouhac.github.io/door-waar/offres/chauffeur-yango-coinafrique-live-6095056/</link>
-      <guid isPermaLink="true">https://mouhac.github.io/door-waar/offres/chauffeur-yango-coinafrique-live-6095056/</guid>
-      <pubDate>Sat, 26 Dec 2026 00:00:00 GMT</pubDate>
-      <category>CoinAfrique</category>
-      <category>transport-logistique</category>
-      <description>nous proposons un salaire mais il est possible d&apos;opter pour un versement par jour. vous pouvez m&apos;envoyer un sms au 839487</description>
-    </item>
-    <item>
       <title>Offre d&apos;emploi - Technicien informatique (h/f), siège de dakar — Annonceur CoinAfrique (Almadies, Dakar, Sénégal)</title>
       <link>https://mouhac.github.io/door-waar/offres/technicien-informatique-siege-de-dakar-coinafrique-live-6096607/</link>
       <guid isPermaLink="true">https://mouhac.github.io/door-waar/offres/technicien-informatique-siege-de-dakar-coinafrique-live-6096607/</guid>
@@ -385,6 +421,15 @@
       <category>CoinAfrique</category>
       <category>tech-dev-ia</category>
       <description>Rattaché(e) au responsable it sites afrique, vous assurez le support informatique de proximité et le bon fonctionnement des équipements et services it du siège de dakar, en lien avec l’équipe groupe.</description>
+    </item>
+    <item>
+      <title>Chauffeur yango — Annonceur CoinAfrique (Medina, Dakar, Sénégal)</title>
+      <link>https://mouhac.github.io/door-waar/offres/chauffeur-yango-coinafrique-live-6095056/</link>
+      <guid isPermaLink="true">https://mouhac.github.io/door-waar/offres/chauffeur-yango-coinafrique-live-6095056/</guid>
+      <pubDate>Sat, 26 Dec 2026 00:00:00 GMT</pubDate>
+      <category>CoinAfrique</category>
+      <category>transport-logistique</category>
+      <description>nous proposons un salaire mais il est possible d&apos;opter pour un versement par jour. vous pouvez m&apos;envoyer un sms au 839487</description>
     </item>
     <item>
       <title>Femme de ménage — Annonceur CoinAfrique (Yoff, Dakar, Sénégal)</title>
@@ -412,52 +457,6 @@
       <category>CoinAfrique</category>
       <category>education-formation</category>
       <description>**amnacours recrute** nous recherchons une ** femme enseignante maîtrisant parfaitement l’anglais** pour dispenser des cours à domicile à un élève du primaire, dans le secteur **ouest-foire**. **profil recherché :** * être une enseignante * maîtriser parfaitement l’anglais.</description>
-    </item>
-    <item>
-      <title>Offre d&apos;emploi- Téléopérateur / téléopératrice b2b expérimenté(e) – marché suisse — Annonceur CoinAfrique (Ngor, Dakar, Sénégal)</title>
-      <link>https://mouhac.github.io/door-waar/offres/teleoperateur-teleoperatrice-b2b-coinafrique-live-6066958/</link>
-      <guid isPermaLink="true">https://mouhac.github.io/door-waar/offres/teleoperateur-teleoperatrice-b2b-coinafrique-live-6066958/</guid>
-      <pubDate>Sat, 26 Dec 2026 00:00:00 GMT</pubDate>
-      <category>CoinAfrique</category>
-      <category>commerce-vente</category>
-      <description>Vous avez le sens du contact, une excellente aisance à l’oral et une véritable expérience commerciale en b2b ? rejoignez-nous et donnez un nouvel élan à votre carrière !</description>
-    </item>
-    <item>
-      <title>Offre d&apos;emploi - Commerciale — Annonceur CoinAfrique (Medina, Dakar, Sénégal)</title>
-      <link>https://mouhac.github.io/door-waar/offres/commerciale-coinafrique-live-6050979/</link>
-      <guid isPermaLink="true">https://mouhac.github.io/door-waar/offres/commerciale-coinafrique-live-6050979/</guid>
-      <pubDate>Sat, 26 Dec 2026 00:00:00 GMT</pubDate>
-      <category>CoinAfrique</category>
-      <category>commerce-vente</category>
-      <category>marketing-media</category>
-      <description>Nous recherchons une personne dynamique, créative et motivée pour rejoindre notre équipe.</description>
-    </item>
-    <item>
-      <title>Emploi dame de ménage — Annonceur CoinAfrique (Fass, Dakar, Sénégal)</title>
-      <link>https://mouhac.github.io/door-waar/offres/emploi-dame-de-menage-coinafrique-live-6041406/</link>
-      <guid isPermaLink="true">https://mouhac.github.io/door-waar/offres/emploi-dame-de-menage-coinafrique-live-6041406/</guid>
-      <pubDate>Sat, 26 Dec 2026 00:00:00 GMT</pubDate>
-      <category>CoinAfrique</category>
-      <category>services-polyvalent</category>
-      <description>Besoin d’une femme de ménage pour nettoyage dans un appartement 1 fois / semaine fass canal 4 si intéressée, envoyez nom prénom et adresse par sms ou whatsapp</description>
-    </item>
-    <item>
-      <title>Offfre d&apos;emlplo - chauffeur vtc — Annonceur CoinAfrique (Almadies, Dakar, Sénégal)</title>
-      <link>https://mouhac.github.io/door-waar/offres/offfre-d-emlplo-chauffeur-vtc-coinafrique-live-5994244/</link>
-      <guid isPermaLink="true">https://mouhac.github.io/door-waar/offres/offfre-d-emlplo-chauffeur-vtc-coinafrique-live-5994244/</guid>
-      <pubDate>Sat, 26 Dec 2026 00:00:00 GMT</pubDate>
-      <category>CoinAfrique</category>
-      <category>transport-logistique</category>
-      <description>Nous sommes à la recherche de chauffeurs professionnels vtc travailleurs expérimentés dans le domaine et qui ont le sens de l’organisation</description>
-    </item>
-    <item>
-      <title>Offre d&apos;emploi- Agence de nettoyage recrute — Agence de nettoyage (Dakar, Sénégal)</title>
-      <link>https://mouhac.github.io/door-waar/offres/agence-de-nettoyage-recrute-coinafrique-live-5989216/</link>
-      <guid isPermaLink="true">https://mouhac.github.io/door-waar/offres/agence-de-nettoyage-recrute-coinafrique-live-5989216/</guid>
-      <pubDate>Sat, 26 Dec 2026 00:00:00 GMT</pubDate>
-      <category>CoinAfrique</category>
-      <category>services-polyvalent</category>
-      <description>Agence de nettoyage recrute !!! nous recherchons des agents de nettoyage hommes et femmes très expérimentés, disponibles entièrement et immédiatement. salaire entre 80.000f et 90.000f.</description>
     </item>
   </channel>
 </rss>
