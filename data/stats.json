@@ -1,7 +1,7 @@
 {
   "platform": "Door Waar",
   "scraperVersion": "5.0",
-  "updatedAt": "2026-12-28T03:47:04.965Z",
+  "updatedAt": "2026-12-28T15:02:08.930Z",
   "totalJobs": 450,
   "liveFetchedCount": 0,
   "reprocessedOnly": true,
@@ -30,7 +30,7 @@
       "name": "Senjob",
       "tier": 1,
       "status": "ok",
-      "count": 26,
+      "count": 22,
       "liveCount": 45
     },
     {
@@ -44,28 +44,28 @@
       "name": "Jobicy",
       "tier": 2,
       "status": "ok",
-      "count": 172,
+      "count": 159,
       "liveCount": 10
     },
     {
       "name": "Concoursn",
       "tier": 2,
       "status": "ok",
-      "count": 125,
+      "count": 142,
       "liveCount": 30
     },
     {
       "name": "Arbeitnow",
       "tier": 2,
       "status": "ok",
-      "count": 73,
+      "count": 71,
       "liveCount": 8
     },
     {
       "name": "Linkedin (JobSpy)",
       "tier": 2,
       "status": "cached",
-      "count": 7,
+      "count": 9,
       "liveCount": 0
     },
     {
