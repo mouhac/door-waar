@@ -1,7 +1,7 @@
 {
   "platform": "Door Waar",
   "scraperVersion": "5.0",
-  "updatedAt": "2026-12-29T14:11:30.499Z",
+  "updatedAt": "2026-12-29T22:58:05.407Z",
   "totalJobs": 450,
   "liveFetchedCount": 0,
   "reprocessedOnly": true,
@@ -30,50 +30,43 @@
       "name": "Senjob",
       "tier": 1,
       "status": "ok",
-      "count": 25,
+      "count": 26,
       "liveCount": 45
     },
     {
       "name": "Concoursn",
       "tier": 2,
       "status": "ok",
-      "count": 157,
+      "count": 151,
       "liveCount": 30
     },
     {
       "name": "Jobicy",
       "tier": 2,
       "status": "ok",
-      "count": 149,
+      "count": 148,
       "liveCount": 10
     },
     {
       "name": "Arbeitnow",
       "tier": 2,
       "status": "ok",
-      "count": 67,
+      "count": 72,
       "liveCount": 8
     },
     {
       "name": "Linkedin (JobSpy)",
       "tier": 2,
       "status": "cached",
-      "count": 7,
+      "count": 9,
       "liveCount": 0
     },
     {
       "name": "EmploiDakar",
       "tier": 2,
-      "status": "fallback",
-      "count": 1,
-      "liveCount": 0
-    },
-    {
-      "name": "Remotive",
-      "tier": 2,
       "status": "ok",
       "count": 1,
-      "liveCount": 10
+      "liveCount": 30
     }
   ]
 }
