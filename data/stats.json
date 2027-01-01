@@ -1,7 +1,7 @@
 {
   "platform": "Door Waar",
   "scraperVersion": "5.0",
-  "updatedAt": "2027-01-01T14:11:30.953Z",
+  "updatedAt": "2027-01-01T23:03:28.401Z",
   "totalJobs": 450,
   "liveFetchedCount": 0,
   "reprocessedOnly": true,
@@ -23,35 +23,35 @@
       "name": "CoinAfrique",
       "tier": 1,
       "status": "ok",
-      "count": 44,
+      "count": 72,
       "liveCount": 45
     },
     {
       "name": "Senjob",
       "tier": 1,
       "status": "ok",
-      "count": 19,
-      "liveCount": 45
+      "count": 14,
+      "liveCount": 0
     },
     {
       "name": "Jobicy",
       "tier": 2,
       "status": "ok",
-      "count": 161,
+      "count": 156,
       "liveCount": 10
     },
     {
       "name": "Concoursn",
       "tier": 2,
       "status": "ok",
-      "count": 158,
+      "count": 145,
       "liveCount": 30
     },
     {
       "name": "Arbeitnow",
       "tier": 2,
       "status": "ok",
-      "count": 62,
+      "count": 58,
       "liveCount": 8
     },
     {
@@ -67,13 +67,6 @@
       "status": "ok",
       "count": 2,
       "liveCount": 30
-    },
-    {
-      "name": "Remotive",
-      "tier": 2,
-      "status": "ok",
-      "count": 1,
-      "liveCount": 9
     }
   ]
 }
